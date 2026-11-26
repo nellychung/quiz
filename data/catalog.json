@@ -1,0 +1,3949 @@
+{
+ "title": "國中全科刷題網",
+ "subjects": [
+  {
+   "id": "chinese",
+   "name": "國文",
+   "icon": "📖",
+   "vols": [
+    {
+     "id": "hanlin-1",
+     "pub": "hanlin",
+     "v": "1",
+     "name": "第一冊",
+     "grade": "七上",
+     "dir": "hanlin/1",
+     "units": [
+      {
+       "id": "l1",
+       "name": "第一課 夏夜",
+       "group": "課文",
+       "count": 295
+      },
+      {
+       "id": "l2",
+       "name": "第二課 無心的錯誤",
+       "group": "課文",
+       "count": 248
+      },
+      {
+       "id": "l3",
+       "name": "第三課 母親的教誨",
+       "group": "課文",
+       "count": 273
+      },
+      {
+       "id": "yw1",
+       "name": "語文常識（一）標點符號使用法",
+       "group": "語文常識",
+       "count": 109
+      },
+      {
+       "id": "l4",
+       "name": "第四課 論語選（一）子游問孝（二）譬如為山（三）三省吾身",
+       "group": "課文",
+       "count": 316
+      },
+      {
+       "id": "l5",
+       "name": "第五課 背影",
+       "group": "課文",
+       "count": 264
+      },
+      {
+       "id": "l6",
+       "name": "第六課 心囚",
+       "group": "課文",
+       "count": 293
+      },
+      {
+       "id": "yw2",
+       "name": "語文常識（二）閱讀導航－－策略運用與資訊檢索",
+       "group": "語文常識",
+       "count": 133
+      },
+      {
+       "id": "l7",
+       "name": "第七課 兒時記趣",
+       "group": "課文",
+       "count": 301
+      },
+      {
+       "id": "l8",
+       "name": "第八課 朋友相交",
+       "group": "課文",
+       "count": 288
+      },
+      {
+       "id": "l9",
+       "name": "第九課 音樂家與職籃巨星",
+       "group": "課文",
+       "count": 296
+      },
+      {
+       "id": "l10",
+       "name": "第十課 玫瑰淚",
+       "group": "課文",
+       "count": 297
+      },
+      {
+       "id": "zxh2549a4",
+       "name": "自學選文 貪睡的長頸鹿",
+       "group": "自學選文",
+       "count": 74
+      },
+      {
+       "id": "zxh36e5f5",
+       "name": "自學選文 穿越時空讀故事─古代神話與寓言選",
+       "group": "自學選文",
+       "count": 118
+      },
+      {
+       "id": "zxh9bfab7",
+       "name": "自學選文 行動的水滴才能匯流成大河",
+       "group": "自學選文",
+       "count": 78
+      }
+     ]
+    },
+    {
+     "id": "hanlin-2",
+     "pub": "hanlin",
+     "v": "2",
+     "name": "第二冊",
+     "grade": "七下",
+     "dir": "hanlin/2",
+     "units": [
+      {
+       "id": "l1",
+       "name": "第一課 聲音鐘",
+       "group": "課文",
+       "count": 276
+      },
+      {
+       "id": "l2",
+       "name": "第二課 孩子的鐘塔",
+       "group": "課文",
+       "count": 231
+      },
+      {
+       "id": "l3",
+       "name": "第三課 紙船印象",
+       "group": "課文",
+       "count": 247
+      },
+      {
+       "id": "yw1",
+       "name": "語文常識（一）漢字的結構",
+       "group": "語文常識",
+       "count": 115
+      },
+      {
+       "id": "l4",
+       "name": "第四課 小詩選：跳水、風箏",
+       "group": "課文",
+       "count": 265
+      },
+      {
+       "id": "l5",
+       "name": "第五課 近體詩選：登鸛雀樓、聞官軍收河南河北、過華清宮其一",
+       "group": "課文",
+       "count": 306
+      },
+      {
+       "id": "l6",
+       "name": "第六課 石虎是我們的龍貓",
+       "group": "課文",
+       "count": 254
+      },
+      {
+       "id": "yw2",
+       "name": "語文常識（二）漢字的流變與書法欣賞",
+       "group": "語文常識",
+       "count": 103
+      },
+      {
+       "id": "l7",
+       "name": "第七課 五柳先生傳",
+       "group": "課文",
+       "count": 241
+      },
+      {
+       "id": "l8",
+       "name": "第八課 摩登土產鳳梨酥",
+       "group": "課文",
+       "count": 251
+      },
+      {
+       "id": "l9",
+       "name": "第九課 謝天",
+       "group": "課文",
+       "count": 256
+      },
+      {
+       "id": "l10",
+       "name": "第十課 貓的天堂",
+       "group": "課文",
+       "count": 239
+      },
+      {
+       "id": "zxh02d19f",
+       "name": "自學選文 搜神抓鬼趣─六朝志怪小說選",
+       "group": "自學選文",
+       "count": 104
+      },
+      {
+       "id": "zxh6ebefa",
+       "name": "自學選文 越南安妮：新移民的歌仔戲人生",
+       "group": "自學選文",
+       "count": 59
+      },
+      {
+       "id": "zxhf504f6",
+       "name": "自學選文 放天燈是傳統，還是為山林製造更多垃圾？",
+       "group": "自學選文",
+       "count": 79
+      }
+     ]
+    },
+    {
+     "id": "hanlin-3",
+     "pub": "hanlin",
+     "v": "3",
+     "name": "第三冊",
+     "grade": "八上",
+     "dir": "hanlin/3",
+     "units": [
+      {
+       "id": "l1",
+       "name": "第一課 田園之秋選",
+       "group": "課文",
+       "count": 282
+      },
+      {
+       "id": "l2",
+       "name": "第二課 古詩選：迢迢牽牛星、慈烏夜啼",
+       "group": "課文",
+       "count": 293
+      },
+      {
+       "id": "l3",
+       "name": "第三課 下雨天，真好",
+       "group": "課文",
+       "count": 262
+      },
+      {
+       "id": "yw1",
+       "name": "語文常識（一）語法（上）詞類",
+       "group": "語文常識",
+       "count": 253
+      },
+      {
+       "id": "l4",
+       "name": "第四課 愛蓮說",
+       "group": "課文",
+       "count": 281
+      },
+      {
+       "id": "l5",
+       "name": "第五課 生命中的碎珠",
+       "group": "課文",
+       "count": 256
+      },
+      {
+       "id": "l6",
+       "name": "第六課 鳥",
+       "group": "課文",
+       "count": 269
+      },
+      {
+       "id": "yw2",
+       "name": "語文常識（二）語法（下）句子",
+       "group": "語文常識",
+       "count": 199
+      },
+      {
+       "id": "l7",
+       "name": "第七課 張釋之執法",
+       "group": "課文",
+       "count": 294
+      },
+      {
+       "id": "l8",
+       "name": "第八課 找尋失落的水源",
+       "group": "課文",
+       "count": 249
+      },
+      {
+       "id": "l9",
+       "name": "第九課 一棵開花的樹",
+       "group": "課文",
+       "count": 312
+      },
+      {
+       "id": "l10",
+       "name": "第十課 畫的哀傷",
+       "group": "課文",
+       "count": 284
+      },
+      {
+       "id": "zx1",
+       "name": "自學選文 六朝名士畫廊－世說新語選：坦腹東床、王藍田食雞子",
+       "group": "自學選文",
+       "count": 261
+      },
+      {
+       "id": "zx2",
+       "name": "自學選文 一團人生",
+       "group": "自學選文",
+       "count": 75
+      },
+      {
+       "id": "zx3",
+       "name": "自學選文 安藤忠雄：孤獨，也要讓夢想開花",
+       "group": "自學選文",
+       "count": 74
+      }
+     ]
+    },
+    {
+     "id": "hanlin-4",
+     "pub": "hanlin",
+     "v": "4",
+     "name": "第四冊",
+     "grade": "八下",
+     "dir": "hanlin/4",
+     "units": [
+      {
+       "id": "l1",
+       "name": "第一課 運動家的風度",
+       "group": "課文",
+       "count": 240
+      },
+      {
+       "id": "l2",
+       "name": "第二課 木蘭詩",
+       "group": "課文",
+       "count": 269
+      },
+      {
+       "id": "l3",
+       "name": "第三課 管好舌頭",
+       "group": "課文",
+       "count": 261
+      },
+      {
+       "id": "yw1",
+       "name": "語文常識（一）應用文－書信、便條",
+       "group": "語文常識",
+       "count": 151
+      },
+      {
+       "id": "l4",
+       "name": "第四課 我所知道的康橋",
+       "group": "課文",
+       "count": 274
+      },
+      {
+       "id": "l5",
+       "name": "第五課 陋室銘",
+       "group": "課文",
+       "count": 297
+      },
+      {
+       "id": "l6",
+       "name": "第六課 森林最優美的一天",
+       "group": "課文",
+       "count": 259
+      },
+      {
+       "id": "yw2",
+       "name": "語文常識（二）應用文－題辭、柬帖",
+       "group": "語文常識",
+       "count": 145
+      },
+      {
+       "id": "l7",
+       "name": "第七課 飛魚",
+       "group": "課文",
+       "count": 257
+      },
+      {
+       "id": "l8",
+       "name": "第八課 空城計",
+       "group": "課文",
+       "count": 295
+      },
+      {
+       "id": "l9",
+       "name": "第九課 汨羅江神",
+       "group": "課文",
+       "count": 261
+      },
+      {
+       "id": "l10",
+       "name": "第十課 科幻極短篇選：深藍的憂鬱、替代死刑",
+       "group": "課文",
+       "count": 235
+      },
+      {
+       "id": "zxh0feb5e",
+       "name": "自學選文 面對假訊息，其實我可以這麼做！",
+       "group": "自學選文",
+       "count": 84
+      },
+      {
+       "id": "zxh10626d",
+       "name": "自學選文 軼事瑣聞大觀園－－唐宋筆記選",
+       "group": "自學選文",
+       "count": 178
+      },
+      {
+       "id": "zxha60cb6",
+       "name": "自學選文 進軍葛萊美的華人設計師－－蕭青陽",
+       "group": "自學選文",
+       "count": 78
+      }
+     ]
+    },
+    {
+     "id": "hanlin-5",
+     "pub": "hanlin",
+     "v": "5",
+     "name": "第五冊",
+     "grade": "九上",
+     "dir": "hanlin/5",
+     "units": [
+      {
+       "id": "l1",
+       "name": "第一課 土",
+       "group": "課文",
+       "count": 324
+      },
+      {
+       "id": "l2",
+       "name": "第二課 詞選(一)虞美人(二)南鄉子",
+       "group": "課文",
+       "count": 291
+      },
+      {
+       "id": "l3",
+       "name": "第三課 與921說再見：20年的生命練習題",
+       "group": "課文",
+       "count": 247
+      },
+      {
+       "id": "l4",
+       "name": "第四課 黃州突圍",
+       "group": "課文",
+       "count": 261
+      },
+      {
+       "id": "l5",
+       "name": "第五課 與宋元思書",
+       "group": "課文",
+       "count": 309
+      },
+      {
+       "id": "l6",
+       "name": "第六課 一家手語餐廳的誕生",
+       "group": "課文",
+       "count": 293
+      },
+      {
+       "id": "l7",
+       "name": "第七課 我們的饕餮時代",
+       "group": "課文",
+       "count": 277
+      },
+      {
+       "id": "l8",
+       "name": "第八課 生於憂患死於安樂",
+       "group": "課文",
+       "count": 281
+      },
+      {
+       "id": "l9",
+       "name": "第九課 射鵰英雄傳──智鬥書生",
+       "group": "課文",
+       "count": 278
+      },
+      {
+       "id": "ywb82df",
+       "name": "語文常識 應用文—對聯",
+       "group": "語文常識",
+       "count": 178
+      },
+      {
+       "id": "zxh797dbf",
+       "name": "自學選文 活著，只為病人而生的醫師－－范鳳龍",
+       "group": "自學選文",
+       "count": 85
+      },
+      {
+       "id": "zxhb6a5e9",
+       "name": "自學選文 大明湖──清代章回小說",
+       "group": "自學選文",
+       "count": 247
+      },
+      {
+       "id": "zxhfe7048",
+       "name": "自學選文 有關氣候變遷的難題",
+       "group": "自學選文",
+       "count": 82
+      }
+     ]
+    },
+    {
+     "id": "hanlin-6",
+     "pub": "hanlin",
+     "v": "6",
+     "name": "第六冊",
+     "grade": "九下",
+     "dir": "hanlin/6",
+     "units": [
+      {
+       "id": "l1",
+       "name": "第一課 元曲選(一)天淨沙．秋思(二)沉醉東風．漁父詞",
+       "group": "課文",
+       "count": 316
+      },
+      {
+       "id": "l2",
+       "name": "第二課 石滬",
+       "group": "課文",
+       "count": 261
+      },
+      {
+       "id": "l3",
+       "name": "第三課 人不可以無癖",
+       "group": "課文",
+       "count": 255
+      },
+      {
+       "id": "l4",
+       "name": "第四課 鄒忌諷齊王納諫",
+       "group": "課文",
+       "count": 336
+      },
+      {
+       "id": "l5",
+       "name": "第五課 永不滿足，長保傻勁－－賈伯斯的人生三堂課",
+       "group": "課文",
+       "count": 290
+      },
+      {
+       "id": "l6",
+       "name": "第六課 羅密歐與茱麗葉樓臺會",
+       "group": "課文",
+       "count": 249
+      },
+      {
+       "id": "zxha09d7f",
+       "name": "自學選文 來龍去脈探掌故─歷代小品文賞讀",
+       "group": "自學選文",
+       "count": 114
+      },
+      {
+       "id": "zxhdd3773",
+       "name": "自學選文 來自西方的舶來品－博．物．館",
+       "group": "自學選文",
+       "count": 81
+      },
+      {
+       "id": "zxhee4bf5",
+       "name": "自學選文 捍衛性別平權的鬥士─金斯伯格",
+       "group": "自學選文",
+       "count": 76
+      }
+     ]
+    },
+    {
+     "id": "hanlin-6x",
+     "pub": "hanlin",
+     "v": "6x",
+     "name": "第六冊（超進度）",
+     "grade": "",
+     "dir": "hanlin/6x",
+     "units": []
+    },
+    {
+     "id": "kangxuan-1",
+     "pub": "kangxuan",
+     "v": "1",
+     "name": "第一冊",
+     "grade": "七上",
+     "dir": "kangxuan/1",
+     "units": []
+    },
+    {
+     "id": "kangxuan-2",
+     "pub": "kangxuan",
+     "v": "2",
+     "name": "第二冊",
+     "grade": "七下",
+     "dir": "kangxuan/2",
+     "units": []
+    },
+    {
+     "id": "kangxuan-3",
+     "pub": "kangxuan",
+     "v": "3",
+     "name": "第三冊",
+     "grade": "八上",
+     "dir": "kangxuan/3",
+     "units": []
+    },
+    {
+     "id": "kangxuan-4",
+     "pub": "kangxuan",
+     "v": "4",
+     "name": "第四冊",
+     "grade": "八下",
+     "dir": "kangxuan/4",
+     "units": []
+    },
+    {
+     "id": "kangxuan-5",
+     "pub": "kangxuan",
+     "v": "5",
+     "name": "第五冊",
+     "grade": "九上",
+     "dir": "kangxuan/5",
+     "units": []
+    },
+    {
+     "id": "kangxuan-6",
+     "pub": "kangxuan",
+     "v": "6",
+     "name": "第六冊",
+     "grade": "九下",
+     "dir": "kangxuan/6",
+     "units": []
+    },
+    {
+     "id": "kangxuan-6x",
+     "pub": "kangxuan",
+     "v": "6x",
+     "name": "第六冊（超進度）",
+     "grade": "",
+     "dir": "kangxuan/6x",
+     "units": []
+    },
+    {
+     "id": "nani-1",
+     "pub": "nani",
+     "v": "1",
+     "name": "第一冊",
+     "grade": "七上",
+     "dir": "nani/1",
+     "units": []
+    },
+    {
+     "id": "nani-2",
+     "pub": "nani",
+     "v": "2",
+     "name": "第二冊",
+     "grade": "七下",
+     "dir": "nani/2",
+     "units": []
+    },
+    {
+     "id": "nani-3",
+     "pub": "nani",
+     "v": "3",
+     "name": "第三冊",
+     "grade": "八上",
+     "dir": "nani/3",
+     "units": []
+    },
+    {
+     "id": "nani-4",
+     "pub": "nani",
+     "v": "4",
+     "name": "第四冊",
+     "grade": "八下",
+     "dir": "nani/4",
+     "units": []
+    },
+    {
+     "id": "nani-5",
+     "pub": "nani",
+     "v": "5",
+     "name": "第五冊",
+     "grade": "九上",
+     "dir": "nani/5",
+     "units": []
+    },
+    {
+     "id": "nani-6",
+     "pub": "nani",
+     "v": "6",
+     "name": "第六冊",
+     "grade": "九下",
+     "dir": "nani/6",
+     "units": []
+    },
+    {
+     "id": "nani-6x",
+     "pub": "nani",
+     "v": "6x",
+     "name": "第六冊（超進度）",
+     "grade": "",
+     "dir": "nani/6x",
+     "units": []
+    },
+    {
+     "id": "exam-bc",
+     "pub": "exam",
+     "v": "bc",
+     "name": "基測（分年度）",
+     "grade": "",
+     "dir": "exam/bc",
+     "units": [
+      {
+       "id": "y102",
+       "name": "102年基測",
+       "group": "基測",
+       "count": 48
+      },
+      {
+       "id": "y101",
+       "name": "101年基測",
+       "group": "基測",
+       "count": 48
+      },
+      {
+       "id": "y100-1",
+       "name": "100年第一次基測",
+       "group": "基測",
+       "count": 48
+      },
+      {
+       "id": "y100-1796",
+       "name": "100年基測（北北基）",
+       "group": "基測",
+       "count": 48
+      },
+      {
+       "id": "y100-2",
+       "name": "100年第二次基測",
+       "group": "基測",
+       "count": 48
+      },
+      {
+       "id": "y99-1",
+       "name": "99年第一次基測",
+       "group": "基測",
+       "count": 48
+      },
+      {
+       "id": "y99-2",
+       "name": "99年第二次基測",
+       "group": "基測",
+       "count": 48
+      },
+      {
+       "id": "y98-1",
+       "name": "98年第一次基測",
+       "group": "基測",
+       "count": 48
+      },
+      {
+       "id": "y98-2",
+       "name": "98年第二次基測",
+       "group": "基測",
+       "count": 48
+      },
+      {
+       "id": "y97-1",
+       "name": "97年第一次基測",
+       "group": "基測",
+       "count": 48
+      },
+      {
+       "id": "y97-2",
+       "name": "97年第二次基測",
+       "group": "基測",
+       "count": 48
+      },
+      {
+       "id": "y96-1",
+       "name": "96年第一次基測",
+       "group": "基測",
+       "count": 48
+      },
+      {
+       "id": "y96-2",
+       "name": "96年第二次基測",
+       "group": "基測",
+       "count": 48
+      },
+      {
+       "id": "y95-1",
+       "name": "95年第一次基測",
+       "group": "基測",
+       "count": 48
+      },
+      {
+       "id": "y95-2",
+       "name": "95年第二次基測",
+       "group": "基測",
+       "count": 48
+      },
+      {
+       "id": "y94-1",
+       "name": "94年第一次基測",
+       "group": "基測",
+       "count": 48
+      },
+      {
+       "id": "y94-2",
+       "name": "94年第二次基測",
+       "group": "基測",
+       "count": 48
+      },
+      {
+       "id": "y93-1",
+       "name": "93年第一次基測",
+       "group": "基測",
+       "count": 47
+      },
+      {
+       "id": "y93-2",
+       "name": "93年第二次基測",
+       "group": "基測",
+       "count": 48
+      },
+      {
+       "id": "y92-1",
+       "name": "92年第一次基測",
+       "group": "基測",
+       "count": 48
+      },
+      {
+       "id": "y92-2",
+       "name": "92年第二次基測",
+       "group": "基測",
+       "count": 48
+      },
+      {
+       "id": "y91-1",
+       "name": "91年第一次基測",
+       "group": "基測",
+       "count": 50
+      },
+      {
+       "id": "y91-2",
+       "name": "91年第二次基測",
+       "group": "基測",
+       "count": 50
+      },
+      {
+       "id": "y90-1",
+       "name": "90年第一次基測",
+       "group": "基測",
+       "count": 46
+      },
+      {
+       "id": "y90-2",
+       "name": "90年第二次基測",
+       "group": "基測",
+       "count": 47
+      }
+     ]
+    },
+    {
+     "id": "exam-cap",
+     "pub": "exam",
+     "v": "cap",
+     "name": "會考（分年度）",
+     "grade": "",
+     "dir": "exam/cap",
+     "units": [
+      {
+       "id": "y115",
+       "name": "115年會考",
+       "group": "會考",
+       "count": 42
+      },
+      {
+       "id": "y114",
+       "name": "114年會考",
+       "group": "會考",
+       "count": 42
+      },
+      {
+       "id": "y113",
+       "name": "113年會考",
+       "group": "會考",
+       "count": 42
+      },
+      {
+       "id": "y112",
+       "name": "112年會考",
+       "group": "會考",
+       "count": 42
+      },
+      {
+       "id": "y112-l",
+       "name": "112年會考（陸考）",
+       "group": "會考",
+       "count": 42
+      },
+      {
+       "id": "y111",
+       "name": "111年會考",
+       "group": "會考",
+       "count": 42
+      },
+      {
+       "id": "y111-b",
+       "name": "111年會考補考",
+       "group": "會考",
+       "count": 42
+      },
+      {
+       "id": "y110",
+       "name": "110年會考",
+       "group": "會考",
+       "count": 48
+      },
+      {
+       "id": "y110-b",
+       "name": "110年會考補考",
+       "group": "會考",
+       "count": 48
+      },
+      {
+       "id": "y109",
+       "name": "109年會考",
+       "group": "會考",
+       "count": 48
+      },
+      {
+       "id": "y109-b",
+       "name": "109年會考補考",
+       "group": "會考",
+       "count": 48
+      },
+      {
+       "id": "y108",
+       "name": "108年會考",
+       "group": "會考",
+       "count": 48
+      },
+      {
+       "id": "y107",
+       "name": "107年會考",
+       "group": "會考",
+       "count": 48
+      },
+      {
+       "id": "y106",
+       "name": "106年會考",
+       "group": "會考",
+       "count": 48
+      },
+      {
+       "id": "y105",
+       "name": "105年會考",
+       "group": "會考",
+       "count": 48
+      },
+      {
+       "id": "y104",
+       "name": "104年會考",
+       "group": "會考",
+       "count": 48
+      },
+      {
+       "id": "y103",
+       "name": "103年會考",
+       "group": "會考",
+       "count": 48
+      },
+      {
+       "id": "y103-t",
+       "name": "103年特招",
+       "group": "特招",
+       "count": 38
+      }
+     ]
+    }
+   ],
+   "pubs": [
+    {
+     "id": "hanlin",
+     "name": "翰林"
+    },
+    {
+     "id": "kangxuan",
+     "name": "康軒"
+    },
+    {
+     "id": "nani",
+     "name": "南一"
+    },
+    {
+     "id": "exam",
+     "name": "會考・基測"
+    }
+   ],
+   "defaultPub": "hanlin"
+  },
+  {
+   "id": "english",
+   "name": "英語",
+   "icon": "🔤",
+   "vols": [
+    {
+     "id": "hanlin-1",
+     "pub": "hanlin",
+     "v": "1",
+     "name": "第一冊",
+     "grade": "七上",
+     "dir": "hanlin/1",
+     "units": []
+    },
+    {
+     "id": "hanlin-2",
+     "pub": "hanlin",
+     "v": "2",
+     "name": "第二冊",
+     "grade": "七下",
+     "dir": "hanlin/2",
+     "units": []
+    },
+    {
+     "id": "hanlin-3",
+     "pub": "hanlin",
+     "v": "3",
+     "name": "第三冊",
+     "grade": "八上",
+     "dir": "hanlin/3",
+     "units": [
+      {
+       "id": "u3",
+       "name": "Unit 3 Mom Was Doing the Dishes at Half Past Twelve",
+       "count": 248
+      },
+      {
+       "id": "u4",
+       "name": "Unit 4 What Do You Want to Be in the Future?",
+       "count": 248
+      }
+     ]
+    },
+    {
+     "id": "hanlin-4",
+     "pub": "hanlin",
+     "v": "4",
+     "name": "第四冊",
+     "grade": "八下",
+     "dir": "hanlin/4",
+     "units": []
+    },
+    {
+     "id": "hanlin-5",
+     "pub": "hanlin",
+     "v": "5",
+     "name": "第五冊",
+     "grade": "九上",
+     "dir": "hanlin/5",
+     "units": []
+    },
+    {
+     "id": "hanlin-6",
+     "pub": "hanlin",
+     "v": "6",
+     "name": "第六冊",
+     "grade": "九下",
+     "dir": "hanlin/6",
+     "units": []
+    },
+    {
+     "id": "hanlin-6x",
+     "pub": "hanlin",
+     "v": "6x",
+     "name": "第六冊（超進度）",
+     "grade": "",
+     "dir": "hanlin/6x",
+     "units": []
+    },
+    {
+     "id": "kangxuan-1",
+     "pub": "kangxuan",
+     "v": "1",
+     "name": "第一冊",
+     "grade": "七上",
+     "dir": "kangxuan/1",
+     "units": []
+    },
+    {
+     "id": "kangxuan-2",
+     "pub": "kangxuan",
+     "v": "2",
+     "name": "第二冊",
+     "grade": "七下",
+     "dir": "kangxuan/2",
+     "units": []
+    },
+    {
+     "id": "kangxuan-3",
+     "pub": "kangxuan",
+     "v": "3",
+     "name": "第三冊",
+     "grade": "八上",
+     "dir": "kangxuan/3",
+     "units": []
+    },
+    {
+     "id": "kangxuan-4",
+     "pub": "kangxuan",
+     "v": "4",
+     "name": "第四冊",
+     "grade": "八下",
+     "dir": "kangxuan/4",
+     "units": []
+    },
+    {
+     "id": "kangxuan-5",
+     "pub": "kangxuan",
+     "v": "5",
+     "name": "第五冊",
+     "grade": "九上",
+     "dir": "kangxuan/5",
+     "units": []
+    },
+    {
+     "id": "kangxuan-6",
+     "pub": "kangxuan",
+     "v": "6",
+     "name": "第六冊",
+     "grade": "九下",
+     "dir": "kangxuan/6",
+     "units": []
+    },
+    {
+     "id": "kangxuan-6x",
+     "pub": "kangxuan",
+     "v": "6x",
+     "name": "第六冊（超進度）",
+     "grade": "",
+     "dir": "kangxuan/6x",
+     "units": []
+    },
+    {
+     "id": "nani-1",
+     "pub": "nani",
+     "v": "1",
+     "name": "第一冊",
+     "grade": "七上",
+     "dir": "nani/1",
+     "units": []
+    },
+    {
+     "id": "nani-2",
+     "pub": "nani",
+     "v": "2",
+     "name": "第二冊",
+     "grade": "七下",
+     "dir": "nani/2",
+     "units": []
+    },
+    {
+     "id": "nani-3",
+     "pub": "nani",
+     "v": "3",
+     "name": "第三冊",
+     "grade": "八上",
+     "dir": "nani/3",
+     "units": []
+    },
+    {
+     "id": "nani-4",
+     "pub": "nani",
+     "v": "4",
+     "name": "第四冊",
+     "grade": "八下",
+     "dir": "nani/4",
+     "units": []
+    },
+    {
+     "id": "nani-5",
+     "pub": "nani",
+     "v": "5",
+     "name": "第五冊",
+     "grade": "九上",
+     "dir": "nani/5",
+     "units": []
+    },
+    {
+     "id": "nani-6",
+     "pub": "nani",
+     "v": "6",
+     "name": "第六冊",
+     "grade": "九下",
+     "dir": "nani/6",
+     "units": []
+    },
+    {
+     "id": "nani-6x",
+     "pub": "nani",
+     "v": "6x",
+     "name": "第六冊（超進度）",
+     "grade": "",
+     "dir": "nani/6x",
+     "units": []
+    },
+    {
+     "id": "exam-bc",
+     "pub": "exam",
+     "v": "bc",
+     "name": "基測（分年度）",
+     "grade": "",
+     "dir": "exam/bc",
+     "units": [
+      {
+       "id": "y102",
+       "name": "102年基測",
+       "group": "基測",
+       "count": 45
+      },
+      {
+       "id": "y101",
+       "name": "101年基測",
+       "group": "基測",
+       "count": 44
+      },
+      {
+       "id": "y100-1",
+       "name": "100年第一次基測",
+       "group": "基測",
+       "count": 45
+      },
+      {
+       "id": "y100-1796",
+       "name": "100年基測（北北基）",
+       "group": "基測",
+       "count": 45
+      },
+      {
+       "id": "y100-2",
+       "name": "100年第二次基測",
+       "group": "基測",
+       "count": 45
+      },
+      {
+       "id": "y99-1",
+       "name": "99年第一次基測",
+       "group": "基測",
+       "count": 45
+      },
+      {
+       "id": "y99-2",
+       "name": "99年第二次基測",
+       "group": "基測",
+       "count": 45
+      },
+      {
+       "id": "y98-1",
+       "name": "98年第一次基測",
+       "group": "基測",
+       "count": 45
+      },
+      {
+       "id": "y98-2",
+       "name": "98年第二次基測",
+       "group": "基測",
+       "count": 45
+      },
+      {
+       "id": "y97-1",
+       "name": "97年第一次基測",
+       "group": "基測",
+       "count": 45
+      },
+      {
+       "id": "y97-2",
+       "name": "97年第二次基測",
+       "group": "基測",
+       "count": 45
+      },
+      {
+       "id": "y96-1",
+       "name": "96年第一次基測",
+       "group": "基測",
+       "count": 45
+      },
+      {
+       "id": "y96-2",
+       "name": "96年第二次基測",
+       "group": "基測",
+       "count": 45
+      },
+      {
+       "id": "y95-1",
+       "name": "95年第一次基測",
+       "group": "基測",
+       "count": 45
+      },
+      {
+       "id": "y95-2",
+       "name": "95年第二次基測",
+       "group": "基測",
+       "count": 45
+      },
+      {
+       "id": "y94-1",
+       "name": "94年第一次基測",
+       "group": "基測",
+       "count": 45
+      },
+      {
+       "id": "y94-2",
+       "name": "94年第二次基測",
+       "group": "基測",
+       "count": 45
+      },
+      {
+       "id": "y93-1",
+       "name": "93年第一次基測",
+       "group": "基測",
+       "count": 45
+      },
+      {
+       "id": "y93-2",
+       "name": "93年第二次基測",
+       "group": "基測",
+       "count": 45
+      },
+      {
+       "id": "y92-1",
+       "name": "92年第一次基測",
+       "group": "基測",
+       "count": 45
+      },
+      {
+       "id": "y92-2",
+       "name": "92年第二次基測",
+       "group": "基測",
+       "count": 45
+      },
+      {
+       "id": "y91-1",
+       "name": "91年第一次基測",
+       "group": "基測",
+       "count": 45
+      },
+      {
+       "id": "y91-2",
+       "name": "91年第二次基測",
+       "group": "基測",
+       "count": 45
+      },
+      {
+       "id": "y90-1",
+       "name": "90年第一次基測",
+       "group": "基測",
+       "count": 44
+      },
+      {
+       "id": "y90-2",
+       "name": "90年第二次基測",
+       "group": "基測",
+       "count": 45
+      }
+     ]
+    },
+    {
+     "id": "exam-cap",
+     "pub": "exam",
+     "v": "cap",
+     "name": "會考（分年度）",
+     "grade": "",
+     "dir": "exam/cap",
+     "units": [
+      {
+       "id": "y115-li",
+       "name": "115年會考 聽力",
+       "group": "會考",
+       "count": 21
+      },
+      {
+       "id": "y115-rd",
+       "name": "115年會考 閱讀",
+       "group": "會考",
+       "count": 43
+      },
+      {
+       "id": "y114-li",
+       "name": "114年會考 聽力",
+       "group": "會考",
+       "count": 21
+      },
+      {
+       "id": "y114-rd",
+       "name": "114年會考 閱讀",
+       "group": "會考",
+       "count": 43
+      },
+      {
+       "id": "y113-li",
+       "name": "113年會考 聽力",
+       "group": "會考",
+       "count": 21
+      },
+      {
+       "id": "y113-rd",
+       "name": "113年會考 閱讀",
+       "group": "會考",
+       "count": 43
+      },
+      {
+       "id": "y112-l-li",
+       "name": "112年會考（大陸考場） 聽力（看稿作答）",
+       "group": "會考",
+       "count": 21
+      },
+      {
+       "id": "y112-l-rd",
+       "name": "112年會考（大陸考場） 閱讀",
+       "group": "會考",
+       "count": 43
+      },
+      {
+       "id": "y112-li",
+       "name": "112年會考 聽力",
+       "group": "會考",
+       "count": 21
+      },
+      {
+       "id": "y112-rd",
+       "name": "112年會考 閱讀",
+       "group": "會考",
+       "count": 43
+      },
+      {
+       "id": "y111-b-li",
+       "name": "111年會考 補考 聽力（看稿作答）",
+       "group": "會考",
+       "count": 21
+      },
+      {
+       "id": "y111-b-rd",
+       "name": "111年會考 補考 閱讀",
+       "group": "會考",
+       "count": 43
+      },
+      {
+       "id": "y111-li",
+       "name": "111年會考 聽力",
+       "group": "會考",
+       "count": 21
+      },
+      {
+       "id": "y111-rd",
+       "name": "111年會考 閱讀",
+       "group": "會考",
+       "count": 43
+      },
+      {
+       "id": "y110-b-li",
+       "name": "110年會考 補考 聽力（看稿作答）",
+       "group": "會考",
+       "count": 21
+      },
+      {
+       "id": "y110-b-rd",
+       "name": "110年會考 補考 閱讀",
+       "group": "會考",
+       "count": 41
+      },
+      {
+       "id": "y110-li",
+       "name": "110年會考 聽力",
+       "group": "會考",
+       "count": 21
+      },
+      {
+       "id": "y110-rd",
+       "name": "110年會考 閱讀",
+       "group": "會考",
+       "count": 41
+      },
+      {
+       "id": "y109",
+       "name": "109年會考",
+       "group": "會考",
+       "count": 41
+      },
+      {
+       "id": "y109-b",
+       "name": "109年會考 補考",
+       "group": "會考",
+       "count": 41
+      },
+      {
+       "id": "y108-li",
+       "name": "108年會考 聽力",
+       "group": "會考",
+       "count": 21
+      },
+      {
+       "id": "y108-rd",
+       "name": "108年會考 閱讀",
+       "group": "會考",
+       "count": 41
+      },
+      {
+       "id": "y107-li",
+       "name": "107年會考 聽力",
+       "group": "會考",
+       "count": 21
+      },
+      {
+       "id": "y107-rd",
+       "name": "107年會考 閱讀",
+       "group": "會考",
+       "count": 41
+      },
+      {
+       "id": "y106-li",
+       "name": "106年會考 聽力",
+       "group": "會考",
+       "count": 21
+      },
+      {
+       "id": "y106-rd",
+       "name": "106年會考 閱讀",
+       "group": "會考",
+       "count": 41
+      },
+      {
+       "id": "y105-li",
+       "name": "105年會考 聽力",
+       "group": "會考",
+       "count": 21
+      },
+      {
+       "id": "y105-rd",
+       "name": "105年會考 閱讀",
+       "group": "會考",
+       "count": 41
+      },
+      {
+       "id": "y104-li",
+       "name": "104年會考 聽力",
+       "group": "會考",
+       "count": 21
+      },
+      {
+       "id": "y104-rd",
+       "name": "104年會考 閱讀",
+       "group": "會考",
+       "count": 39
+      },
+      {
+       "id": "y103-li",
+       "name": "103年會考 聽力",
+       "group": "會考",
+       "count": 20
+      },
+      {
+       "id": "y103-rd",
+       "name": "103年會考 閱讀",
+       "group": "會考",
+       "count": 40
+      },
+      {
+       "id": "y103-t",
+       "name": "103年特招",
+       "group": "特招",
+       "count": 37
+      }
+     ]
+    }
+   ],
+   "pubs": [
+    {
+     "id": "hanlin",
+     "name": "翰林"
+    },
+    {
+     "id": "kangxuan",
+     "name": "康軒"
+    },
+    {
+     "id": "nani",
+     "name": "南一"
+    },
+    {
+     "id": "exam",
+     "name": "會考・基測"
+    }
+   ],
+   "defaultPub": "hanlin"
+  },
+  {
+   "id": "math",
+   "name": "數學",
+   "icon": "📐",
+   "vols": [
+    {
+     "id": "hanlin-1",
+     "pub": "hanlin",
+     "v": "1",
+     "name": "第一冊",
+     "grade": "七上",
+     "dir": "hanlin/1",
+     "units": []
+    },
+    {
+     "id": "hanlin-2",
+     "pub": "hanlin",
+     "v": "2",
+     "name": "第二冊",
+     "grade": "七下",
+     "dir": "hanlin/2",
+     "units": []
+    },
+    {
+     "id": "hanlin-3",
+     "pub": "hanlin",
+     "v": "3",
+     "name": "第三冊",
+     "grade": "八上",
+     "dir": "hanlin/3",
+     "units": [
+      {
+       "id": "1-1",
+       "name": "1-1 乘法公式",
+       "group": "第一章 乘法公式與多項式",
+       "count": 122
+      },
+      {
+       "id": "1-2",
+       "name": "1-2 多項式的加減",
+       "group": "第一章 乘法公式與多項式",
+       "count": 134
+      },
+      {
+       "id": "1-3",
+       "name": "1-3 多項式的乘除",
+       "group": "第一章 乘法公式與多項式",
+       "count": 205
+      },
+      {
+       "id": "2-1",
+       "name": "2-1 平方根的意義",
+       "group": "第二章 平方根與畢氏定理",
+       "count": 142
+      },
+      {
+       "id": "2-2",
+       "name": "2-2 根式的運算",
+       "group": "第二章 平方根與畢氏定理",
+       "count": 134
+      },
+      {
+       "id": "2-3",
+       "name": "2-3 畢氏定理",
+       "group": "第二章 平方根與畢氏定理",
+       "count": 128
+      },
+      {
+       "id": "3-1",
+       "name": "3-1 提公因式與乘法公式作因式分解",
+       "group": "第三章 因式分解",
+       "count": 207
+      },
+      {
+       "id": "3-2",
+       "name": "3-2 利用十字交乘法因式分解",
+       "group": "第三章 因式分解",
+       "count": 145
+      },
+      {
+       "id": "4-1",
+       "name": "4-1 因式分解法解一元二次方程式",
+       "group": "第四章 一元二次方程式",
+       "count": 157
+      },
+      {
+       "id": "4-2",
+       "name": "4-2 配方法與公式解",
+       "group": "第四章 一元二次方程式",
+       "count": 192
+      },
+      {
+       "id": "4-3",
+       "name": "4-3 應用問題",
+       "group": "第四章 一元二次方程式",
+       "count": 100
+      },
+      {
+       "id": "5",
+       "name": "5 統計資料處理",
+       "group": "第五章 統計資料處理",
+       "count": 126
+      },
+      {
+       "id": "su1",
+       "name": "第一次段考素養題",
+       "group": "素養題專區",
+       "count": 12
+      },
+      {
+       "id": "su2",
+       "name": "第二次段考素養題",
+       "group": "素養題專區",
+       "count": 12
+      },
+      {
+       "id": "su3",
+       "name": "第三次段考素養題",
+       "group": "素養題專區",
+       "count": 10
+      }
+     ]
+    },
+    {
+     "id": "hanlin-4",
+     "pub": "hanlin",
+     "v": "4",
+     "name": "第四冊",
+     "grade": "八下",
+     "dir": "hanlin/4",
+     "units": []
+    },
+    {
+     "id": "hanlin-5",
+     "pub": "hanlin",
+     "v": "5",
+     "name": "第五冊",
+     "grade": "九上",
+     "dir": "hanlin/5",
+     "units": []
+    },
+    {
+     "id": "hanlin-6",
+     "pub": "hanlin",
+     "v": "6",
+     "name": "第六冊",
+     "grade": "九下",
+     "dir": "hanlin/6",
+     "units": []
+    },
+    {
+     "id": "hanlin-6x",
+     "pub": "hanlin",
+     "v": "6x",
+     "name": "第六冊（超進度）",
+     "grade": "",
+     "dir": "hanlin/6x",
+     "units": []
+    },
+    {
+     "id": "kangxuan-1",
+     "pub": "kangxuan",
+     "v": "1",
+     "name": "第一冊",
+     "grade": "七上",
+     "dir": "kangxuan/1",
+     "units": []
+    },
+    {
+     "id": "kangxuan-2",
+     "pub": "kangxuan",
+     "v": "2",
+     "name": "第二冊",
+     "grade": "七下",
+     "dir": "kangxuan/2",
+     "units": []
+    },
+    {
+     "id": "kangxuan-3",
+     "pub": "kangxuan",
+     "v": "3",
+     "name": "第三冊",
+     "grade": "八上",
+     "dir": "kangxuan/3",
+     "units": []
+    },
+    {
+     "id": "kangxuan-4",
+     "pub": "kangxuan",
+     "v": "4",
+     "name": "第四冊",
+     "grade": "八下",
+     "dir": "kangxuan/4",
+     "units": []
+    },
+    {
+     "id": "kangxuan-5",
+     "pub": "kangxuan",
+     "v": "5",
+     "name": "第五冊",
+     "grade": "九上",
+     "dir": "kangxuan/5",
+     "units": []
+    },
+    {
+     "id": "kangxuan-6",
+     "pub": "kangxuan",
+     "v": "6",
+     "name": "第六冊",
+     "grade": "九下",
+     "dir": "kangxuan/6",
+     "units": []
+    },
+    {
+     "id": "kangxuan-6x",
+     "pub": "kangxuan",
+     "v": "6x",
+     "name": "第六冊（超進度）",
+     "grade": "",
+     "dir": "kangxuan/6x",
+     "units": []
+    },
+    {
+     "id": "nani-1",
+     "pub": "nani",
+     "v": "1",
+     "name": "第一冊",
+     "grade": "七上",
+     "dir": "nani/1",
+     "units": []
+    },
+    {
+     "id": "nani-2",
+     "pub": "nani",
+     "v": "2",
+     "name": "第二冊",
+     "grade": "七下",
+     "dir": "nani/2",
+     "units": []
+    },
+    {
+     "id": "nani-3",
+     "pub": "nani",
+     "v": "3",
+     "name": "第三冊",
+     "grade": "八上",
+     "dir": "nani/3",
+     "units": []
+    },
+    {
+     "id": "nani-4",
+     "pub": "nani",
+     "v": "4",
+     "name": "第四冊",
+     "grade": "八下",
+     "dir": "nani/4",
+     "units": []
+    },
+    {
+     "id": "nani-5",
+     "pub": "nani",
+     "v": "5",
+     "name": "第五冊",
+     "grade": "九上",
+     "dir": "nani/5",
+     "units": []
+    },
+    {
+     "id": "nani-6",
+     "pub": "nani",
+     "v": "6",
+     "name": "第六冊",
+     "grade": "九下",
+     "dir": "nani/6",
+     "units": []
+    },
+    {
+     "id": "nani-6x",
+     "pub": "nani",
+     "v": "6x",
+     "name": "第六冊（超進度）",
+     "grade": "",
+     "dir": "nani/6x",
+     "units": []
+    },
+    {
+     "id": "exam-bc",
+     "pub": "exam",
+     "v": "bc",
+     "name": "基測（分年度）",
+     "grade": "",
+     "dir": "exam/bc",
+     "units": [
+      {
+       "id": "y102",
+       "name": "102年基測",
+       "group": "基測",
+       "count": 34
+      },
+      {
+       "id": "y101",
+       "name": "101年基測",
+       "group": "基測",
+       "count": 34
+      },
+      {
+       "id": "y100-1",
+       "name": "100年第一次基測",
+       "group": "基測",
+       "count": 34
+      },
+      {
+       "id": "y100-1796",
+       "name": "100年基測（北北基）",
+       "group": "基測",
+       "count": 34
+      },
+      {
+       "id": "y100-2",
+       "name": "100年第二次基測",
+       "group": "基測",
+       "count": 34
+      },
+      {
+       "id": "y99-1",
+       "name": "99年第一次基測",
+       "group": "基測",
+       "count": 34
+      },
+      {
+       "id": "y99-2",
+       "name": "99年第二次基測",
+       "group": "基測",
+       "count": 34
+      },
+      {
+       "id": "y98-1",
+       "name": "98年第一次基測",
+       "group": "基測",
+       "count": 34
+      },
+      {
+       "id": "y98-2",
+       "name": "98年第二次基測",
+       "group": "基測",
+       "count": 34
+      },
+      {
+       "id": "y97-1",
+       "name": "97年第一次基測",
+       "group": "基測",
+       "count": 34
+      },
+      {
+       "id": "y97-2",
+       "name": "97年第二次基測",
+       "group": "基測",
+       "count": 34
+      },
+      {
+       "id": "y96-1",
+       "name": "96年第一次基測",
+       "group": "基測",
+       "count": 33
+      },
+      {
+       "id": "y96-2",
+       "name": "96年第二次基測",
+       "group": "基測",
+       "count": 33
+      },
+      {
+       "id": "y95-1",
+       "name": "95年第一次基測",
+       "group": "基測",
+       "count": 33
+      },
+      {
+       "id": "y95-2",
+       "name": "95年第二次基測",
+       "group": "基測",
+       "count": 33
+      },
+      {
+       "id": "y94-1",
+       "name": "94年第一次基測",
+       "group": "基測",
+       "count": 33
+      },
+      {
+       "id": "y94-2",
+       "name": "94年第二次基測",
+       "group": "基測",
+       "count": 33
+      },
+      {
+       "id": "y93-1",
+       "name": "93年第一次基測",
+       "group": "基測",
+       "count": 31
+      },
+      {
+       "id": "y93-2",
+       "name": "93年第二次基測",
+       "group": "基測",
+       "count": 32
+      },
+      {
+       "id": "y92-1",
+       "name": "92年第一次基測",
+       "group": "基測",
+       "count": 30
+      },
+      {
+       "id": "y92-2",
+       "name": "92年第二次基測",
+       "group": "基測",
+       "count": 30
+      },
+      {
+       "id": "y91-1",
+       "name": "91年第一次基測",
+       "group": "基測",
+       "count": 31
+      },
+      {
+       "id": "y91-2",
+       "name": "91年第二次基測",
+       "group": "基測",
+       "count": 31
+      },
+      {
+       "id": "y90-1",
+       "name": "90年第一次基測",
+       "group": "基測",
+       "count": 32
+      },
+      {
+       "id": "y90-2",
+       "name": "90年第二次基測",
+       "group": "基測",
+       "count": 31
+      }
+     ]
+    },
+    {
+     "id": "exam-cap",
+     "pub": "exam",
+     "v": "cap",
+     "name": "會考（分年度）",
+     "grade": "",
+     "dir": "exam/cap",
+     "units": [
+      {
+       "id": "y115",
+       "name": "115年會考",
+       "group": "會考",
+       "count": 25
+      },
+      {
+       "id": "y114",
+       "name": "114年會考",
+       "group": "會考",
+       "count": 25
+      },
+      {
+       "id": "y113",
+       "name": "113年會考",
+       "group": "會考",
+       "count": 25
+      },
+      {
+       "id": "y112",
+       "name": "112年會考",
+       "group": "會考",
+       "count": 25
+      },
+      {
+       "id": "y111",
+       "name": "111年會考",
+       "group": "會考",
+       "count": 25
+      },
+      {
+       "id": "y111-b",
+       "name": "111年會考 補考",
+       "group": "會考",
+       "count": 25
+      },
+      {
+       "id": "y110",
+       "name": "110年會考",
+       "group": "會考",
+       "count": 26
+      },
+      {
+       "id": "y110-b",
+       "name": "110年會考 補考",
+       "group": "會考",
+       "count": 26
+      },
+      {
+       "id": "y109",
+       "name": "109年會考",
+       "group": "會考",
+       "count": 26
+      },
+      {
+       "id": "y109-b",
+       "name": "109年會考 補考",
+       "group": "會考",
+       "count": 26
+      },
+      {
+       "id": "y108",
+       "name": "108年會考",
+       "group": "會考",
+       "count": 25
+      },
+      {
+       "id": "y107",
+       "name": "107年會考",
+       "group": "會考",
+       "count": 26
+      },
+      {
+       "id": "y106",
+       "name": "106年會考",
+       "group": "會考",
+       "count": 27
+      },
+      {
+       "id": "y105",
+       "name": "105年會考",
+       "group": "會考",
+       "count": 25
+      },
+      {
+       "id": "y104",
+       "name": "104年會考",
+       "group": "會考",
+       "count": 25
+      },
+      {
+       "id": "y103",
+       "name": "103年會考",
+       "group": "會考",
+       "count": 27
+      },
+      {
+       "id": "y103-t",
+       "name": "103年特招",
+       "group": "特招",
+       "count": 29
+      }
+     ]
+    }
+   ],
+   "pubs": [
+    {
+     "id": "hanlin",
+     "name": "翰林"
+    },
+    {
+     "id": "kangxuan",
+     "name": "康軒"
+    },
+    {
+     "id": "nani",
+     "name": "南一"
+    },
+    {
+     "id": "exam",
+     "name": "會考・基測"
+    }
+   ],
+   "defaultPub": "hanlin"
+  },
+  {
+   "id": "nature",
+   "name": "自然",
+   "icon": "🔬",
+   "vols": [
+    {
+     "id": "hanlin-1",
+     "pub": "hanlin",
+     "v": "1",
+     "name": "第一冊",
+     "grade": "七上・生物",
+     "dir": "hanlin/1",
+     "units": [
+      {
+       "id": "1-1",
+       "name": "1-1 多彩多姿的生命世界",
+       "group": "第一章 生命世界與科學方法",
+       "count": 116
+      },
+      {
+       "id": "1-2",
+       "name": "1-2 探究自然的科學方法",
+       "group": "第一章 生命世界與科學方法",
+       "count": 83
+      },
+      {
+       "id": "1-3",
+       "name": "1-3 進入實驗室",
+       "group": "第一章 生命世界與科學方法",
+       "count": 141
+      },
+      {
+       "id": "2-1",
+       "name": "2-1 生物體的基本單位",
+       "group": "第二章 生物體的組成",
+       "count": 60
+      },
+      {
+       "id": "2-2",
+       "name": "2-2 細胞的構造",
+       "group": "第二章 生物體的組成",
+       "count": 190
+      },
+      {
+       "id": "2-3",
+       "name": "2-3 物質進出細胞的方式",
+       "group": "第二章 生物體的組成",
+       "count": 131
+      },
+      {
+       "id": "2-4",
+       "name": "2-4 生物體的組成層次",
+       "group": "第二章 生物體的組成",
+       "count": 191
+      },
+      {
+       "id": "3-1",
+       "name": "3-1 食物中的養分與能量",
+       "group": "第三章 生物體的營養",
+       "count": 111
+      },
+      {
+       "id": "3-2",
+       "name": "3-2 酵素",
+       "group": "第三章 生物體的營養",
+       "count": 142
+      },
+      {
+       "id": "3-3",
+       "name": "3-3 植物如何製造養分",
+       "group": "第三章 生物體的營養",
+       "count": 176
+      },
+      {
+       "id": "3-4",
+       "name": "3-4 人體如何獲得養分",
+       "group": "第三章 生物體的營養",
+       "count": 206
+      },
+      {
+       "id": "4-1",
+       "name": "4-1 植物的運輸構造",
+       "group": "第四章 生物體的運輸作用",
+       "count": 122
+      },
+      {
+       "id": "4-2",
+       "name": "4-2 植物體內物質的運輸",
+       "group": "第四章 生物體的運輸作用",
+       "count": 191
+      },
+      {
+       "id": "4-3",
+       "name": "4-3 人體心血管系統的組成",
+       "group": "第四章 生物體的運輸作用",
+       "count": 196
+      },
+      {
+       "id": "4-4",
+       "name": "4-4 人體的循環系統",
+       "group": "第四章 生物體的運輸作用",
+       "count": 189
+      },
+      {
+       "id": "5-1",
+       "name": "5-1 刺激與反應",
+       "group": "第五章 生物體的協調作用",
+       "count": 97
+      },
+      {
+       "id": "5-2",
+       "name": "5-2 神經系統",
+       "group": "第五章 生物體的協調作用",
+       "count": 268
+      },
+      {
+       "id": "5-3",
+       "name": "5-3 內分泌系統",
+       "group": "第五章 生物體的協調作用",
+       "count": 206
+      },
+      {
+       "id": "5-4",
+       "name": "5-4 行為與感應",
+       "group": "第五章 生物體的協調作用",
+       "count": 117
+      },
+      {
+       "id": "6-1",
+       "name": "6-1 呼吸與氣體的恆定",
+       "group": "第六章 生物體的恆定",
+       "count": 232
+      },
+      {
+       "id": "6-2",
+       "name": "6-2 排泄與水分的恆定",
+       "group": "第六章 生物體的恆定",
+       "count": 171
+      },
+      {
+       "id": "6-3",
+       "name": "6-3 體溫的恆定與血糖的恆定",
+       "group": "第六章 生物體的恆定",
+       "count": 213
+      },
+      {
+       "id": "kkdd552",
+       "name": "跨科主題 尺度",
+       "group": "跨科主題",
+       "count": 68
+      }
+     ]
+    },
+    {
+     "id": "hanlin-2",
+     "pub": "hanlin",
+     "v": "2",
+     "name": "第二冊",
+     "grade": "七下・生物",
+     "dir": "hanlin/2",
+     "units": [
+      {
+       "id": "1-1",
+       "name": "1-1 細胞的分裂",
+       "group": "第一章 生殖",
+       "count": 137
+      },
+      {
+       "id": "1-2",
+       "name": "1-2 無性生殖",
+       "group": "第一章 生殖",
+       "count": 118
+      },
+      {
+       "id": "1-3",
+       "name": "1-3 有性生殖",
+       "group": "第一章 生殖",
+       "count": 190
+      },
+      {
+       "id": "2-1",
+       "name": "2-1 遺傳、染色體與基因",
+       "group": "第二章 遺傳",
+       "count": 188
+      },
+      {
+       "id": "2-2",
+       "name": "2-2 人類的遺傳",
+       "group": "第二章 遺傳",
+       "count": 113
+      },
+      {
+       "id": "2-3",
+       "name": "2-3 突變與遺傳疾病",
+       "group": "第二章 遺傳",
+       "count": 103
+      },
+      {
+       "id": "2-4",
+       "name": "2-4 生物技術",
+       "group": "第二章 遺傳",
+       "count": 109
+      },
+      {
+       "id": "3-1",
+       "name": "3-1 化石與演化",
+       "group": "第三章 生物的演化與分類",
+       "count": 79
+      },
+      {
+       "id": "3-2",
+       "name": "3-2 生物的命名與分類",
+       "group": "第三章 生物的演化與分類",
+       "count": 150
+      },
+      {
+       "id": "3-3",
+       "name": "3-3 原核、原生生物及真菌界",
+       "group": "第三章 生物的演化與分類",
+       "count": 118
+      },
+      {
+       "id": "3-4",
+       "name": "3-4 植物界",
+       "group": "第三章 生物的演化與分類",
+       "count": 149
+      },
+      {
+       "id": "3-5",
+       "name": "3-5 動物界",
+       "group": "第三章 生物的演化與分類",
+       "count": 166
+      },
+      {
+       "id": "4-1",
+       "name": "4-1 族群、群集與演替",
+       "group": "第四章 生物與環境",
+       "count": 101
+      },
+      {
+       "id": "4-2",
+       "name": "4-2 生物間的互動關係",
+       "group": "第四章 生物與環境",
+       "count": 102
+      },
+      {
+       "id": "4-3",
+       "name": "4-3 生態系",
+       "group": "第四章 生物與環境",
+       "count": 209
+      },
+      {
+       "id": "4-4",
+       "name": "4-4 生態系的類型",
+       "group": "第四章 生物與環境",
+       "count": 97
+      },
+      {
+       "id": "5-1",
+       "name": "5-1 生物多樣性",
+       "group": "第五章 生物多樣性與保育",
+       "count": 78
+      },
+      {
+       "id": "5-2",
+       "name": "5-2 生物多樣性面臨的危機",
+       "group": "第五章 生物多樣性與保育",
+       "count": 142
+      },
+      {
+       "id": "5-3",
+       "name": "5-3 保育的落實",
+       "group": "第五章 生物多樣性與保育",
+       "count": 86
+      },
+      {
+       "id": "kk121b5",
+       "name": "跨科主題 環境的永續發展",
+       "group": "跨科主題",
+       "count": 66
+      },
+      {
+       "id": "su1",
+       "name": "第一次段考素養題",
+       "group": "素養題專區",
+       "count": 25
+      },
+      {
+       "id": "su2",
+       "name": "第二次段考素養題",
+       "group": "素養題專區",
+       "count": 25
+      }
+     ]
+    },
+    {
+     "id": "hanlin-3",
+     "pub": "hanlin",
+     "v": "3",
+     "name": "第三冊",
+     "grade": "八上・理化",
+     "dir": "hanlin/3",
+     "units": []
+    },
+    {
+     "id": "hanlin-4",
+     "pub": "hanlin",
+     "v": "4",
+     "name": "第四冊",
+     "grade": "八下・理化",
+     "dir": "hanlin/4",
+     "units": []
+    },
+    {
+     "id": "hanlin-5",
+     "pub": "hanlin",
+     "v": "5",
+     "name": "第五冊",
+     "grade": "九上",
+     "dir": "hanlin/5",
+     "units": []
+    },
+    {
+     "id": "hanlin-6",
+     "pub": "hanlin",
+     "v": "6",
+     "name": "第六冊",
+     "grade": "九下",
+     "dir": "hanlin/6",
+     "units": []
+    },
+    {
+     "id": "hanlin-6x",
+     "pub": "hanlin",
+     "v": "6x",
+     "name": "第六冊（超進度）",
+     "grade": "",
+     "dir": "hanlin/6x",
+     "units": []
+    },
+    {
+     "id": "kangxuan-1",
+     "pub": "kangxuan",
+     "v": "1",
+     "name": "第一冊",
+     "grade": "七上・生物",
+     "dir": "kangxuan/1",
+     "units": []
+    },
+    {
+     "id": "kangxuan-2",
+     "pub": "kangxuan",
+     "v": "2",
+     "name": "第二冊",
+     "grade": "七下・生物",
+     "dir": "kangxuan/2",
+     "units": []
+    },
+    {
+     "id": "kangxuan-3",
+     "pub": "kangxuan",
+     "v": "3",
+     "name": "第三冊",
+     "grade": "八上・理化",
+     "dir": "kangxuan/3",
+     "units": [
+      {
+       "id": "2-3",
+       "name": "2-3 空氣的組成",
+       "group": "理化",
+       "count": 90
+      },
+      {
+       "id": "3-1",
+       "name": "3-1 波的傳播",
+       "group": "理化",
+       "count": 150
+      },
+      {
+       "id": "3-2",
+       "name": "3-2 聲波的產生與傳播",
+       "group": "理化",
+       "count": 97
+      },
+      {
+       "id": "3-3",
+       "name": "3-3 聲波的反射與超聲波",
+       "group": "理化",
+       "count": 114
+      },
+      {
+       "id": "3-4",
+       "name": "3-4 多變的聲音",
+       "group": "理化",
+       "count": 91
+      },
+      {
+       "id": "4-1",
+       "name": "4-1 光的傳播與光速",
+       "group": "理化",
+       "count": 74
+      },
+      {
+       "id": "4-2",
+       "name": "4-2 光的反射與面鏡",
+       "group": "理化",
+       "count": 110
+      },
+      {
+       "id": "4-3",
+       "name": "4-3 光的折射",
+       "group": "理化",
+       "count": 54
+      }
+     ]
+    },
+    {
+     "id": "kangxuan-4",
+     "pub": "kangxuan",
+     "v": "4",
+     "name": "第四冊",
+     "grade": "八下・理化",
+     "dir": "kangxuan/4",
+     "units": []
+    },
+    {
+     "id": "kangxuan-5",
+     "pub": "kangxuan",
+     "v": "5",
+     "name": "第五冊",
+     "grade": "九上",
+     "dir": "kangxuan/5",
+     "units": []
+    },
+    {
+     "id": "kangxuan-6",
+     "pub": "kangxuan",
+     "v": "6",
+     "name": "第六冊",
+     "grade": "九下",
+     "dir": "kangxuan/6",
+     "units": []
+    },
+    {
+     "id": "kangxuan-6x",
+     "pub": "kangxuan",
+     "v": "6x",
+     "name": "第六冊（超進度）",
+     "grade": "",
+     "dir": "kangxuan/6x",
+     "units": []
+    },
+    {
+     "id": "nani-1",
+     "pub": "nani",
+     "v": "1",
+     "name": "第一冊",
+     "grade": "七上・生物",
+     "dir": "nani/1",
+     "units": []
+    },
+    {
+     "id": "nani-2",
+     "pub": "nani",
+     "v": "2",
+     "name": "第二冊",
+     "grade": "七下・生物",
+     "dir": "nani/2",
+     "units": []
+    },
+    {
+     "id": "nani-3",
+     "pub": "nani",
+     "v": "3",
+     "name": "第三冊",
+     "grade": "八上・理化",
+     "dir": "nani/3",
+     "units": []
+    },
+    {
+     "id": "nani-4",
+     "pub": "nani",
+     "v": "4",
+     "name": "第四冊",
+     "grade": "八下・理化",
+     "dir": "nani/4",
+     "units": []
+    },
+    {
+     "id": "nani-5",
+     "pub": "nani",
+     "v": "5",
+     "name": "第五冊",
+     "grade": "九上",
+     "dir": "nani/5",
+     "units": []
+    },
+    {
+     "id": "nani-6",
+     "pub": "nani",
+     "v": "6",
+     "name": "第六冊",
+     "grade": "九下",
+     "dir": "nani/6",
+     "units": []
+    },
+    {
+     "id": "nani-6x",
+     "pub": "nani",
+     "v": "6x",
+     "name": "第六冊（超進度）",
+     "grade": "",
+     "dir": "nani/6x",
+     "units": []
+    },
+    {
+     "id": "exam-bc",
+     "pub": "exam",
+     "v": "bc",
+     "name": "基測（分年度）",
+     "grade": "",
+     "dir": "exam/bc",
+     "units": [
+      {
+       "id": "y102",
+       "name": "102年基測",
+       "group": "基測",
+       "count": 58
+      },
+      {
+       "id": "y101",
+       "name": "101年基測",
+       "group": "基測",
+       "count": 58
+      },
+      {
+       "id": "y100-1",
+       "name": "100年第一次基測",
+       "group": "基測",
+       "count": 58
+      },
+      {
+       "id": "y100-1796",
+       "name": "100年基測（北北基）",
+       "group": "基測",
+       "count": 58
+      },
+      {
+       "id": "y100-2",
+       "name": "100年第二次基測",
+       "group": "基測",
+       "count": 58
+      },
+      {
+       "id": "y99-1",
+       "name": "99年第一次基測",
+       "group": "基測",
+       "count": 56
+      },
+      {
+       "id": "y99-2",
+       "name": "99年第二次基測",
+       "group": "基測",
+       "count": 58
+      },
+      {
+       "id": "y98-1",
+       "name": "98年第一次基測",
+       "group": "基測",
+       "count": 58
+      },
+      {
+       "id": "y98-2",
+       "name": "98年第二次基測",
+       "group": "基測",
+       "count": 57
+      },
+      {
+       "id": "y97-1",
+       "name": "97年第一次基測",
+       "group": "基測",
+       "count": 58
+      },
+      {
+       "id": "y97-2",
+       "name": "97年第二次基測",
+       "group": "基測",
+       "count": 58
+      },
+      {
+       "id": "y96-1",
+       "name": "96年第一次基測",
+       "group": "基測",
+       "count": 58
+      },
+      {
+       "id": "y96-2",
+       "name": "96年第二次基測",
+       "group": "基測",
+       "count": 58
+      },
+      {
+       "id": "y95-1",
+       "name": "95年第一次基測",
+       "group": "基測",
+       "count": 58
+      },
+      {
+       "id": "y95-2",
+       "name": "95年第二次基測",
+       "group": "基測",
+       "count": 57
+      },
+      {
+       "id": "y94-1",
+       "name": "94年第一次基測",
+       "group": "基測",
+       "count": 57
+      },
+      {
+       "id": "y94-2",
+       "name": "94年第二次基測",
+       "group": "基測",
+       "count": 58
+      },
+      {
+       "id": "y93-1",
+       "name": "93年第一次基測",
+       "group": "基測",
+       "count": 52
+      },
+      {
+       "id": "y93-2",
+       "name": "93年第二次基測",
+       "group": "基測",
+       "count": 50
+      },
+      {
+       "id": "y92-1",
+       "name": "92年第一次基測",
+       "group": "基測",
+       "count": 52
+      },
+      {
+       "id": "y92-2",
+       "name": "92年第二次基測",
+       "group": "基測",
+       "count": 53
+      },
+      {
+       "id": "y91-1",
+       "name": "91年第一次基測",
+       "group": "基測",
+       "count": 49
+      },
+      {
+       "id": "y91-2",
+       "name": "91年第二次基測",
+       "group": "基測",
+       "count": 50
+      },
+      {
+       "id": "y90-1",
+       "name": "90年第一次基測",
+       "group": "基測",
+       "count": 53
+      },
+      {
+       "id": "y90-2",
+       "name": "90年第二次基測",
+       "group": "基測",
+       "count": 49
+      }
+     ]
+    },
+    {
+     "id": "exam-cap",
+     "pub": "exam",
+     "v": "cap",
+     "name": "會考（分年度）",
+     "grade": "",
+     "dir": "exam/cap",
+     "units": [
+      {
+       "id": "y115",
+       "name": "115年會考",
+       "group": "會考",
+       "count": 50
+      },
+      {
+       "id": "y114",
+       "name": "114年會考",
+       "group": "會考",
+       "count": 50
+      },
+      {
+       "id": "y113",
+       "name": "113年會考",
+       "group": "會考",
+       "count": 50
+      },
+      {
+       "id": "y112",
+       "name": "112年會考",
+       "group": "會考",
+       "count": 50
+      },
+      {
+       "id": "y111",
+       "name": "111年會考",
+       "group": "會考",
+       "count": 50
+      },
+      {
+       "id": "y111-b",
+       "name": "111年會考 補考",
+       "group": "會考",
+       "count": 50
+      },
+      {
+       "id": "y110",
+       "name": "110年會考",
+       "group": "會考",
+       "count": 54
+      },
+      {
+       "id": "y110-b",
+       "name": "110年會考 補考",
+       "group": "會考",
+       "count": 54
+      },
+      {
+       "id": "y109",
+       "name": "109年會考",
+       "group": "會考",
+       "count": 54
+      },
+      {
+       "id": "y109-b",
+       "name": "109年會考 補考",
+       "group": "會考",
+       "count": 54
+      },
+      {
+       "id": "y108",
+       "name": "108年會考",
+       "group": "會考",
+       "count": 54
+      },
+      {
+       "id": "y107",
+       "name": "107年會考",
+       "group": "會考",
+       "count": 54
+      },
+      {
+       "id": "y106",
+       "name": "106年會考",
+       "group": "會考",
+       "count": 54
+      },
+      {
+       "id": "y105",
+       "name": "105年會考",
+       "group": "會考",
+       "count": 54
+      },
+      {
+       "id": "y104",
+       "name": "104年會考",
+       "group": "會考",
+       "count": 54
+      },
+      {
+       "id": "y103",
+       "name": "103年會考",
+       "group": "會考",
+       "count": 54
+      },
+      {
+       "id": "y103-t",
+       "name": "103年特招",
+       "group": "特招",
+       "count": 41
+      }
+     ]
+    }
+   ],
+   "pubs": [
+    {
+     "id": "hanlin",
+     "name": "翰林"
+    },
+    {
+     "id": "kangxuan",
+     "name": "康軒"
+    },
+    {
+     "id": "nani",
+     "name": "南一"
+    },
+    {
+     "id": "exam",
+     "name": "會考・基測"
+    }
+   ],
+   "defaultPub": "kangxuan"
+  },
+  {
+   "id": "social",
+   "name": "社會",
+   "icon": "🌏",
+   "vols": [
+    {
+     "id": "hanlin-1",
+     "pub": "hanlin",
+     "v": "1",
+     "name": "第一冊",
+     "grade": "七上",
+     "dir": "hanlin/1",
+     "units": []
+    },
+    {
+     "id": "hanlin-2",
+     "pub": "hanlin",
+     "v": "2",
+     "name": "第二冊",
+     "grade": "七下",
+     "dir": "hanlin/2",
+     "units": []
+    },
+    {
+     "id": "hanlin-3",
+     "pub": "hanlin",
+     "v": "3",
+     "name": "第三冊",
+     "grade": "八上",
+     "dir": "hanlin/3",
+     "units": [
+      {
+       "id": "p1-1-1",
+       "name": "1-1 位置與地形特徵",
+       "group": "地理・第一篇 中國大地",
+       "count": 261
+      },
+      {
+       "id": "p1-1-2",
+       "name": "1-2 地形的區域差異",
+       "group": "地理・第一篇 中國大地",
+       "count": 103
+      },
+      {
+       "id": "p1-2-1",
+       "name": "2-1 氣候特徵",
+       "group": "地理・第一篇 中國大地",
+       "count": 207
+      },
+      {
+       "id": "p1-2-2",
+       "name": "2-2 氣候類型",
+       "group": "地理・第一篇 中國大地",
+       "count": 157
+      },
+      {
+       "id": "p1-3-1",
+       "name": "3-1 傳統維生方式",
+       "group": "地理・第一篇 中國大地",
+       "count": 109
+      },
+      {
+       "id": "p1-3-2",
+       "name": "3-2 人口分布與遷移",
+       "group": "地理・第一篇 中國大地",
+       "count": 99
+      },
+      {
+       "id": "p1-3-3",
+       "name": "3-3 人口成長與問題",
+       "group": "地理・第一篇 中國大地",
+       "count": 157
+      },
+      {
+       "id": "p1-4-1",
+       "name": "4-1 農業發展與轉型",
+       "group": "地理・第一篇 中國大地",
+       "count": 67
+      },
+      {
+       "id": "p1-4-2",
+       "name": "4-2 工商業發展與區域差異",
+       "group": "地理・第一篇 中國大地",
+       "count": 287
+      },
+      {
+       "id": "p1-4-3",
+       "name": "4-3 經濟發展與全球關連",
+       "group": "地理・第一篇 中國大地",
+       "count": 100
+      },
+      {
+       "id": "p2-1-1",
+       "name": "1-1 自然環境",
+       "group": "地理・第二篇 世界風情（上）",
+       "count": 165
+      },
+      {
+       "id": "p2-1-2",
+       "name": "1-2 傳統農業與文化特色",
+       "group": "地理・第二篇 世界風情（上）",
+       "count": 79
+      },
+      {
+       "id": "p2-2-1",
+       "name": "2-1 日本群島的經濟發展",
+       "group": "地理・第二篇 世界風情（上）",
+       "count": 108
+      },
+      {
+       "id": "p2-2-2",
+       "name": "2-2 朝鮮半島的經濟發展",
+       "group": "地理・第二篇 世界風情（上）",
+       "count": 98
+      },
+      {
+       "id": "p3-1-1",
+       "name": "1-1 從封建到郡縣",
+       "group": "歷史・第三篇 中國與東亞（上）",
+       "count": 176
+      },
+      {
+       "id": "p3-1-2",
+       "name": "1-2 政權維繫與選才制度",
+       "group": "歷史・第三篇 中國與東亞（上）",
+       "count": 117
+      },
+      {
+       "id": "p3-2-1",
+       "name": "2-1 商周至隋唐的民族關係",
+       "group": "歷史・第三篇 中國與東亞（上）",
+       "count": 153
+      },
+      {
+       "id": "p3-2-2",
+       "name": "2-2 各民族文化的交流與影響",
+       "group": "歷史・第三篇 中國與東亞（上）",
+       "count": 152
+      },
+      {
+       "id": "p3-3-1",
+       "name": "3-1 宋元時期國際的對抗與征服",
+       "group": "歷史・第三篇 中國與東亞（上）",
+       "count": 195
+      },
+      {
+       "id": "p3-3-2",
+       "name": "3-2 宋元時期的經濟貿易",
+       "group": "歷史・第三篇 中國與東亞（上）",
+       "count": 69
+      },
+      {
+       "id": "p3-3-3",
+       "name": "3-3 宋元時期的文化交流",
+       "group": "歷史・第三篇 中國與東亞（上）",
+       "count": 85
+      },
+      {
+       "id": "p3-4-1",
+       "name": "4-1 明清帝國的建立與擴張",
+       "group": "歷史・第三篇 中國與東亞（上）",
+       "count": 84
+      },
+      {
+       "id": "p3-4-2",
+       "name": "4-2 明清的經濟與全球貿易",
+       "group": "歷史・第三篇 中國與東亞（上）",
+       "count": 122
+      },
+      {
+       "id": "p3-4-3",
+       "name": "4-3 東亞世界與西方的文化交流",
+       "group": "歷史・第三篇 中國與東亞（上）",
+       "count": 78
+      },
+      {
+       "id": "p3-5-1",
+       "name": "5-1 西力對東亞世界的衝擊",
+       "group": "歷史・第三篇 中國與東亞（上）",
+       "count": 152
+      },
+      {
+       "id": "p3-5-2",
+       "name": "5-2 中日對西力衝擊的回應",
+       "group": "歷史・第三篇 中國與東亞（上）",
+       "count": 88
+      },
+      {
+       "id": "p3-6-1",
+       "name": "6-1 甲午戰爭後的變局",
+       "group": "歷史・第三篇 中國與東亞（上）",
+       "count": 218
+      },
+      {
+       "id": "p3-6-2",
+       "name": "6-2 城市風貌與社會文化變遷",
+       "group": "歷史・第三篇 中國與東亞（上）",
+       "count": 90
+      },
+      {
+       "id": "p4-1-1",
+       "name": "1-1 什麼是國家？",
+       "group": "公民・第四篇 民主政治的運作",
+       "count": 131
+      },
+      {
+       "id": "p4-1-2",
+       "name": "1-2 民主政治的特色",
+       "group": "公民・第四篇 民主政治的運作",
+       "count": 169
+      },
+      {
+       "id": "p4-2-1",
+       "name": "2-1 法律的位階",
+       "group": "公民・第四篇 民主政治的運作",
+       "count": 203
+      },
+      {
+       "id": "p4-2-2",
+       "name": "2-2 憲法保障的基本權利",
+       "group": "公民・第四篇 民主政治的運作",
+       "count": 158
+      },
+      {
+       "id": "p4-3-1",
+       "name": "3-1 人治與法治",
+       "group": "公民・第四篇 民主政治的運作",
+       "count": 71
+      },
+      {
+       "id": "p4-3-2",
+       "name": "3-2 為什麼政府的體制需要權力分立？",
+       "group": "公民・第四篇 民主政治的運作",
+       "count": 107
+      },
+      {
+       "id": "p4-4-1",
+       "name": "4-1 中央政府的組成",
+       "group": "公民・第四篇 民主政治的運作",
+       "count": 186
+      },
+      {
+       "id": "p4-4-2",
+       "name": "4-2 我國中央政府的互動關係",
+       "group": "公民・第四篇 民主政治的運作",
+       "count": 112
+      },
+      {
+       "id": "p4-5-1",
+       "name": "5-1 地方政府的組成",
+       "group": "公民・第四篇 民主政治的運作",
+       "count": 98
+      },
+      {
+       "id": "p4-5-2",
+       "name": "5-2 地方政府的職權",
+       "group": "公民・第四篇 民主政治的運作",
+       "count": 198
+      },
+      {
+       "id": "p4-6-1",
+       "name": "6-1 為什麼要政治參與？",
+       "group": "公民・第四篇 民主政治的運作",
+       "count": 66
+      },
+      {
+       "id": "p4-6-2",
+       "name": "6-2 為什麼投票是重要的參與形式？",
+       "group": "公民・第四篇 民主政治的運作",
+       "count": 79
+      },
+      {
+       "id": "p4-6-3",
+       "name": "6-3 如何落實公平投票？",
+       "group": "公民・第四篇 民主政治的運作",
+       "count": 163
+      }
+     ]
+    },
+    {
+     "id": "hanlin-4",
+     "pub": "hanlin",
+     "v": "4",
+     "name": "第四冊",
+     "grade": "八下",
+     "dir": "hanlin/4",
+     "units": []
+    },
+    {
+     "id": "hanlin-5",
+     "pub": "hanlin",
+     "v": "5",
+     "name": "第五冊",
+     "grade": "九上",
+     "dir": "hanlin/5",
+     "units": []
+    },
+    {
+     "id": "hanlin-6",
+     "pub": "hanlin",
+     "v": "6",
+     "name": "第六冊",
+     "grade": "九下",
+     "dir": "hanlin/6",
+     "units": []
+    },
+    {
+     "id": "hanlin-6x",
+     "pub": "hanlin",
+     "v": "6x",
+     "name": "第六冊（超進度）",
+     "grade": "",
+     "dir": "hanlin/6x",
+     "units": []
+    },
+    {
+     "id": "kangxuan-1",
+     "pub": "kangxuan",
+     "v": "1",
+     "name": "第一冊",
+     "grade": "七上",
+     "dir": "kangxuan/1",
+     "units": []
+    },
+    {
+     "id": "kangxuan-2",
+     "pub": "kangxuan",
+     "v": "2",
+     "name": "第二冊",
+     "grade": "七下",
+     "dir": "kangxuan/2",
+     "units": []
+    },
+    {
+     "id": "kangxuan-3",
+     "pub": "kangxuan",
+     "v": "3",
+     "name": "第三冊",
+     "grade": "八上",
+     "dir": "kangxuan/3",
+     "units": []
+    },
+    {
+     "id": "kangxuan-4",
+     "pub": "kangxuan",
+     "v": "4",
+     "name": "第四冊",
+     "grade": "八下",
+     "dir": "kangxuan/4",
+     "units": []
+    },
+    {
+     "id": "kangxuan-5",
+     "pub": "kangxuan",
+     "v": "5",
+     "name": "第五冊",
+     "grade": "九上",
+     "dir": "kangxuan/5",
+     "units": []
+    },
+    {
+     "id": "kangxuan-6",
+     "pub": "kangxuan",
+     "v": "6",
+     "name": "第六冊",
+     "grade": "九下",
+     "dir": "kangxuan/6",
+     "units": []
+    },
+    {
+     "id": "kangxuan-6x",
+     "pub": "kangxuan",
+     "v": "6x",
+     "name": "第六冊（超進度）",
+     "grade": "",
+     "dir": "kangxuan/6x",
+     "units": []
+    },
+    {
+     "id": "nani-1",
+     "pub": "nani",
+     "v": "1",
+     "name": "第一冊",
+     "grade": "七上",
+     "dir": "nani/1",
+     "units": []
+    },
+    {
+     "id": "nani-2",
+     "pub": "nani",
+     "v": "2",
+     "name": "第二冊",
+     "grade": "七下",
+     "dir": "nani/2",
+     "units": []
+    },
+    {
+     "id": "nani-3",
+     "pub": "nani",
+     "v": "3",
+     "name": "第三冊",
+     "grade": "八上",
+     "dir": "nani/3",
+     "units": []
+    },
+    {
+     "id": "nani-4",
+     "pub": "nani",
+     "v": "4",
+     "name": "第四冊",
+     "grade": "八下",
+     "dir": "nani/4",
+     "units": []
+    },
+    {
+     "id": "nani-5",
+     "pub": "nani",
+     "v": "5",
+     "name": "第五冊",
+     "grade": "九上",
+     "dir": "nani/5",
+     "units": []
+    },
+    {
+     "id": "nani-6",
+     "pub": "nani",
+     "v": "6",
+     "name": "第六冊",
+     "grade": "九下",
+     "dir": "nani/6",
+     "units": []
+    },
+    {
+     "id": "nani-6x",
+     "pub": "nani",
+     "v": "6x",
+     "name": "第六冊（超進度）",
+     "grade": "",
+     "dir": "nani/6x",
+     "units": []
+    },
+    {
+     "id": "exam-bc",
+     "pub": "exam",
+     "v": "bc",
+     "name": "基測（分年度）",
+     "grade": "",
+     "dir": "exam/bc",
+     "units": [
+      {
+       "id": "y102",
+       "name": "102年基測",
+       "group": "基測",
+       "count": 62
+      },
+      {
+       "id": "y101",
+       "name": "101年基測",
+       "group": "基測",
+       "count": 62
+      },
+      {
+       "id": "y100-1",
+       "name": "100年第一次基測",
+       "group": "基測",
+       "count": 62
+      },
+      {
+       "id": "y100-1796",
+       "name": "100年基測（北北基）",
+       "group": "基測",
+       "count": 63
+      },
+      {
+       "id": "y100-2",
+       "name": "100年第二次基測",
+       "group": "基測",
+       "count": 63
+      },
+      {
+       "id": "y99-1",
+       "name": "99年第一次基測",
+       "group": "基測",
+       "count": 63
+      },
+      {
+       "id": "y99-2",
+       "name": "99年第二次基測",
+       "group": "基測",
+       "count": 63
+      },
+      {
+       "id": "y98-1",
+       "name": "98年第一次基測",
+       "group": "基測",
+       "count": 63
+      },
+      {
+       "id": "y98-2",
+       "name": "98年第二次基測",
+       "group": "基測",
+       "count": 63
+      },
+      {
+       "id": "y97-1",
+       "name": "97年第一次基測",
+       "group": "基測",
+       "count": 63
+      },
+      {
+       "id": "y97-2",
+       "name": "97年第二次基測",
+       "group": "基測",
+       "count": 62
+      },
+      {
+       "id": "y96-1",
+       "name": "96年第一次基測",
+       "group": "基測",
+       "count": 63
+      },
+      {
+       "id": "y96-2",
+       "name": "96年第二次基測",
+       "group": "基測",
+       "count": 63
+      },
+      {
+       "id": "y95-1",
+       "name": "95年第一次基測",
+       "group": "基測",
+       "count": 61
+      },
+      {
+       "id": "y95-2",
+       "name": "95年第二次基測",
+       "group": "基測",
+       "count": 63
+      },
+      {
+       "id": "y94-1",
+       "name": "94年第一次基測",
+       "group": "基測",
+       "count": 60
+      },
+      {
+       "id": "y94-2",
+       "name": "94年第二次基測",
+       "group": "基測",
+       "count": 61
+      },
+      {
+       "id": "y93-1",
+       "name": "93年第一次基測",
+       "group": "基測",
+       "count": 62
+      },
+      {
+       "id": "y93-2",
+       "name": "93年第二次基測",
+       "group": "基測",
+       "count": 63
+      },
+      {
+       "id": "y92-1",
+       "name": "92年第一次基測",
+       "group": "基測",
+       "count": 62
+      },
+      {
+       "id": "y92-2",
+       "name": "92年第二次基測",
+       "group": "基測",
+       "count": 60
+      },
+      {
+       "id": "y91-1",
+       "name": "91年第一次基測",
+       "group": "基測",
+       "count": 63
+      },
+      {
+       "id": "y91-2",
+       "name": "91年第二次基測",
+       "group": "基測",
+       "count": 62
+      },
+      {
+       "id": "y90-1",
+       "name": "90年第一次基測",
+       "group": "基測",
+       "count": 65
+      },
+      {
+       "id": "y90-2",
+       "name": "90年第二次基測",
+       "group": "基測",
+       "count": 63
+      }
+     ]
+    },
+    {
+     "id": "exam-cap",
+     "pub": "exam",
+     "v": "cap",
+     "name": "會考（分年度）",
+     "grade": "",
+     "dir": "exam/cap",
+     "units": [
+      {
+       "id": "y115",
+       "name": "115年會考",
+       "group": "會考",
+       "count": 54
+      },
+      {
+       "id": "y114",
+       "name": "114年會考",
+       "group": "會考",
+       "count": 54
+      },
+      {
+       "id": "y113",
+       "name": "113年會考",
+       "group": "會考",
+       "count": 54
+      },
+      {
+       "id": "y112",
+       "name": "112年會考",
+       "group": "會考",
+       "count": 54
+      },
+      {
+       "id": "y112-l",
+       "name": "112年會考 陸考",
+       "group": "會考",
+       "count": 54
+      },
+      {
+       "id": "y111",
+       "name": "111年會考",
+       "group": "會考",
+       "count": 54
+      },
+      {
+       "id": "y111-b",
+       "name": "111年會考 補考",
+       "group": "會考",
+       "count": 54
+      },
+      {
+       "id": "y110",
+       "name": "110年會考",
+       "group": "會考",
+       "count": 63
+      },
+      {
+       "id": "y110-b",
+       "name": "110年會考 補考",
+       "group": "會考",
+       "count": 63
+      },
+      {
+       "id": "y109",
+       "name": "109年會考",
+       "group": "會考",
+       "count": 62
+      },
+      {
+       "id": "y109-b",
+       "name": "109年會考 補考",
+       "group": "會考",
+       "count": 62
+      },
+      {
+       "id": "y108",
+       "name": "108年會考",
+       "group": "會考",
+       "count": 63
+      },
+      {
+       "id": "y107",
+       "name": "107年會考",
+       "group": "會考",
+       "count": 63
+      },
+      {
+       "id": "y106",
+       "name": "106年會考",
+       "group": "會考",
+       "count": 63
+      },
+      {
+       "id": "y105",
+       "name": "105年會考",
+       "group": "會考",
+       "count": 63
+      },
+      {
+       "id": "y104",
+       "name": "104年會考",
+       "group": "會考",
+       "count": 63
+      },
+      {
+       "id": "y103",
+       "name": "103年會考",
+       "group": "會考",
+       "count": 63
+      },
+      {
+       "id": "y103-t",
+       "name": "103年特招",
+       "group": "特招",
+       "count": 48
+      }
+     ]
+    }
+   ],
+   "pubs": [
+    {
+     "id": "hanlin",
+     "name": "翰林"
+    },
+    {
+     "id": "kangxuan",
+     "name": "康軒"
+    },
+    {
+     "id": "nani",
+     "name": "南一"
+    },
+    {
+     "id": "exam",
+     "name": "會考・基測"
+    }
+   ],
+   "defaultPub": "hanlin"
+  },
+  {
+   "id": "health",
+   "name": "健體",
+   "icon": "⚽",
+   "vols": [
+    {
+     "id": "hanlin-1",
+     "pub": "hanlin",
+     "v": "1",
+     "name": "第一冊",
+     "grade": "七上",
+     "dir": "hanlin/1",
+     "units": []
+    },
+    {
+     "id": "hanlin-2",
+     "pub": "hanlin",
+     "v": "2",
+     "name": "第二冊",
+     "grade": "七下",
+     "dir": "hanlin/2",
+     "units": []
+    },
+    {
+     "id": "hanlin-3",
+     "pub": "hanlin",
+     "v": "3",
+     "name": "第三冊",
+     "grade": "八上",
+     "dir": "hanlin/3",
+     "units": []
+    },
+    {
+     "id": "hanlin-4",
+     "pub": "hanlin",
+     "v": "4",
+     "name": "第四冊",
+     "grade": "八下",
+     "dir": "hanlin/4",
+     "units": []
+    },
+    {
+     "id": "hanlin-5",
+     "pub": "hanlin",
+     "v": "5",
+     "name": "第五冊",
+     "grade": "九上",
+     "dir": "hanlin/5",
+     "units": []
+    },
+    {
+     "id": "hanlin-6",
+     "pub": "hanlin",
+     "v": "6",
+     "name": "第六冊",
+     "grade": "九下",
+     "dir": "hanlin/6",
+     "units": []
+    },
+    {
+     "id": "hanlin-6x",
+     "pub": "hanlin",
+     "v": "6x",
+     "name": "第六冊（超進度）",
+     "grade": "",
+     "dir": "hanlin/6x",
+     "units": []
+    },
+    {
+     "id": "kangxuan-1",
+     "pub": "kangxuan",
+     "v": "1",
+     "name": "第一冊",
+     "grade": "七上",
+     "dir": "kangxuan/1",
+     "units": []
+    },
+    {
+     "id": "kangxuan-2",
+     "pub": "kangxuan",
+     "v": "2",
+     "name": "第二冊",
+     "grade": "七下",
+     "dir": "kangxuan/2",
+     "units": []
+    },
+    {
+     "id": "kangxuan-3",
+     "pub": "kangxuan",
+     "v": "3",
+     "name": "第三冊",
+     "grade": "八上",
+     "dir": "kangxuan/3",
+     "units": []
+    },
+    {
+     "id": "kangxuan-4",
+     "pub": "kangxuan",
+     "v": "4",
+     "name": "第四冊",
+     "grade": "八下",
+     "dir": "kangxuan/4",
+     "units": []
+    },
+    {
+     "id": "kangxuan-5",
+     "pub": "kangxuan",
+     "v": "5",
+     "name": "第五冊",
+     "grade": "九上",
+     "dir": "kangxuan/5",
+     "units": []
+    },
+    {
+     "id": "kangxuan-6",
+     "pub": "kangxuan",
+     "v": "6",
+     "name": "第六冊",
+     "grade": "九下",
+     "dir": "kangxuan/6",
+     "units": []
+    },
+    {
+     "id": "kangxuan-6x",
+     "pub": "kangxuan",
+     "v": "6x",
+     "name": "第六冊（超進度）",
+     "grade": "",
+     "dir": "kangxuan/6x",
+     "units": []
+    },
+    {
+     "id": "nani-1",
+     "pub": "nani",
+     "v": "1",
+     "name": "第一冊",
+     "grade": "七上",
+     "dir": "nani/1",
+     "units": []
+    },
+    {
+     "id": "nani-2",
+     "pub": "nani",
+     "v": "2",
+     "name": "第二冊",
+     "grade": "七下",
+     "dir": "nani/2",
+     "units": []
+    },
+    {
+     "id": "nani-3",
+     "pub": "nani",
+     "v": "3",
+     "name": "第三冊",
+     "grade": "八上",
+     "dir": "nani/3",
+     "units": []
+    },
+    {
+     "id": "nani-4",
+     "pub": "nani",
+     "v": "4",
+     "name": "第四冊",
+     "grade": "八下",
+     "dir": "nani/4",
+     "units": []
+    },
+    {
+     "id": "nani-5",
+     "pub": "nani",
+     "v": "5",
+     "name": "第五冊",
+     "grade": "九上",
+     "dir": "nani/5",
+     "units": []
+    },
+    {
+     "id": "nani-6",
+     "pub": "nani",
+     "v": "6",
+     "name": "第六冊",
+     "grade": "九下",
+     "dir": "nani/6",
+     "units": []
+    },
+    {
+     "id": "nani-6x",
+     "pub": "nani",
+     "v": "6x",
+     "name": "第六冊（超進度）",
+     "grade": "",
+     "dir": "nani/6x",
+     "units": []
+    },
+    {
+     "id": "exam-bc",
+     "pub": "exam",
+     "v": "bc",
+     "name": "基測（分年度）",
+     "grade": "",
+     "dir": "exam/bc",
+     "units": []
+    },
+    {
+     "id": "exam-cap",
+     "pub": "exam",
+     "v": "cap",
+     "name": "會考（分年度）",
+     "grade": "",
+     "dir": "exam/cap",
+     "units": []
+    }
+   ],
+   "pubs": [
+    {
+     "id": "hanlin",
+     "name": "翰林"
+    },
+    {
+     "id": "kangxuan",
+     "name": "康軒"
+    },
+    {
+     "id": "nani",
+     "name": "南一"
+    },
+    {
+     "id": "exam",
+     "name": "會考・基測"
+    }
+   ],
+   "defaultPub": "hanlin"
+  }
+ ]
+}
