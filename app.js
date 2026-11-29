@@ -205,11 +205,14 @@ function hud() {
 }
 function toggleSound() { const p = player(); p.sound = !p.sound; savePlayer(p); hud(); }
 
+// 各出版社題目放在各自的 GitHub 網站（同一個網域，不影響存檔）
+const DATA_HOME = {hanlin: '/quiz-hanlin/data/', kangxuan: '/quiz-kangxuan/data/', nani: '/quiz-nani/data/'};
+const dataBase = dir => DATA_HOME[dir.split('/')[1]] || 'data/';
 async function loadUnit(sid, vid, uid) {
   const V = vol(subj(sid), vid), dir = sid + '/' + (V ? V.dir : vid);
   const k = dir + '/' + uid;
-  if (!CACHE[k]) CACHE[k] = fetch('data/' + k + '.json', {cache: 'no-cache'}).then(r => { if (!r.ok) throw 0; return r.json(); })
-    .then(a => a.map(q => Object.assign(q, {_s: sid, _v: vid, _u: uid, _d: dir, _img: q.img ? 'data/' + dir + '/' + q.img : ''})))
+  if (!CACHE[k]) CACHE[k] = fetch(dataBase(dir) + k + '.json', {cache: 'no-cache'}).then(r => { if (!r.ok) throw 0; return r.json(); })
+    .then(a => a.map(q => Object.assign(q, {_s: sid, _v: vid, _u: uid, _d: dir, _img: q.img ? dataBase(dir) + dir + '/' + q.img : ''})))
     .catch(() => { delete CACHE[k]; return []; });
   return CACHE[k];
 }
@@ -446,7 +449,7 @@ function weakIntro() {
   scrollTo(0, 0);
 }
 /* 題目內容：有 html 旗標的題庫（Word 轉來）保留附圖與表格 */
-const fixH = (q, h) => String(h || '').replace(/src="img\//g, `loading="lazy" src="data/${q._d}/img/`).replace(/ width="(\d+)"/g, (m, w) => ` style="width:${Math.round(w * 1.15)}px"`);
+const fixH = (q, h) => String(h || '').replace(/src="img\//g, `loading="lazy" src="${dataBase(q._d)}${q._d}/img/`).replace(/ width="(\d+)"/g, (m, w) => ` style="width:${Math.round(w * 1.15)}px"`);
 const R = (q, t) => q.html ? fixH(q, t) : esc(t);
 const txt = h => { const d = document.createElement('div'); d.innerHTML = String(h || '').replace(/<br>/g, ' '); return d.textContent; };
 function qHtml(q) {

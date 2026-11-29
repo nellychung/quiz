@@ -13,6 +13,11 @@ ROOT = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'data')
 cat_path = os.path.join(ROOT, 'catalog.json')
 cat = json.load(open(cat_path, encoding='utf-8'))
 errors, total = [], 0
+# 翰林／康軒／南一的題目放在旁邊的 quiz-hanlin、quiz-kangxuan、quiz-nani 資料夾（各自一個 GitHub 網站）
+PUB_ROOT = lambda pub: os.path.join(ROOT, '..', '..', 'quiz-' + pub, 'data')
+def data_root(dir_):
+    pub = dir_.split('/')[0]
+    return PUB_ROOT(pub) if pub in ('hanlin', 'kangxuan', 'nani') else ROOT
 
 def check(q, where):
     for k in ('id', 'a'):
@@ -27,7 +32,7 @@ def check(q, where):
 
 for s in cat['subjects']:
     for v in s['vols']:
-        folder = os.path.join(ROOT, s['id'], v.get('dir', v['id']))
+        d = v.get('dir', v['id']); folder = os.path.join(data_root(d), s['id'], d)
         files = sorted(f[:-5] for f in os.listdir(folder) if f.endswith('.json')) if os.path.isdir(folder) else []
         known = {u['id'] for u in v['units']}
         for f in files:
