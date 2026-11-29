@@ -1248,7 +1248,80 @@
      "name": "第三冊",
      "grade": "八上",
      "dir": "kangxuan/3",
-     "units": []
+     "units": [
+      {
+       "id": "L1",
+       "name": "Lesson 1",
+       "group": "課次",
+       "count": 95
+      },
+      {
+       "id": "L2",
+       "name": "Lesson 2",
+       "group": "課次",
+       "count": 104
+      },
+      {
+       "id": "R1",
+       "name": "Review 1",
+       "group": "複習",
+       "count": 37
+      },
+      {
+       "id": "L3",
+       "name": "Lesson 3",
+       "group": "課次",
+       "count": 109
+      },
+      {
+       "id": "L4",
+       "name": "Lesson 4",
+       "group": "課次",
+       "count": 113
+      },
+      {
+       "id": "R2",
+       "name": "Review 2",
+       "group": "複習",
+       "count": 39
+      },
+      {
+       "id": "L5",
+       "name": "Lesson 5",
+       "group": "課次",
+       "count": 119
+      },
+      {
+       "id": "L6",
+       "name": "Lesson 6",
+       "group": "課次",
+       "count": 97
+      },
+      {
+       "id": "R3",
+       "name": "Review 3",
+       "group": "複習",
+       "count": 38
+      },
+      {
+       "id": "T1",
+       "name": "第一次段考",
+       "group": "段考卷",
+       "count": 16
+      },
+      {
+       "id": "T2",
+       "name": "第二次段考",
+       "group": "段考卷",
+       "count": 16
+      },
+      {
+       "id": "T3",
+       "name": "第三次段考",
+       "group": "段考卷",
+       "count": 16
+      }
+     ]
     },
     {
      "id": "kangxuan-4",
