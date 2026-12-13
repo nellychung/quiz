@@ -728,7 +728,98 @@
      "name": "第一冊",
      "grade": "七上",
      "dir": "nani/1",
-     "units": []
+     "units": [
+      {
+       "id": "L01",
+       "name": "第1課 夏夜",
+       "group": "課文",
+       "count": 273
+      },
+      {
+       "id": "L02",
+       "name": "第2課 老師的十二樣見面禮",
+       "group": "課文",
+       "count": 234
+      },
+      {
+       "id": "L03",
+       "name": "第3課 鮭魚產卵，力爭上游",
+       "group": "課文",
+       "count": 238
+      },
+      {
+       "id": "L04",
+       "name": "第4課 吃冰的滋味",
+       "group": "課文",
+       "count": 279
+      },
+      {
+       "id": "L05",
+       "name": "第5課 絕句選",
+       "group": "課文",
+       "count": 255
+      },
+      {
+       "id": "L06",
+       "name": "第6課 飛翔的舞者",
+       "group": "課文",
+       "count": 222
+      },
+      {
+       "id": "L07",
+       "name": "第7課 牛背上的呀喝",
+       "group": "課文",
+       "count": 224
+      },
+      {
+       "id": "L08",
+       "name": "第8課 論語選",
+       "group": "課文",
+       "count": 289
+      },
+      {
+       "id": "L09",
+       "name": "第9課 紙船印象",
+       "group": "課文",
+       "count": 258
+      },
+      {
+       "id": "L10",
+       "name": "第10課 閱讀課 故鄉的桂花雨",
+       "group": "課文",
+       "count": 191
+      },
+      {
+       "id": "L11",
+       "name": "第11課 自學選文 暑假作業",
+       "group": "自學選文",
+       "count": 169
+      },
+      {
+       "id": "L12",
+       "name": "第12課 自學選文 茶葉的分類",
+       "group": "自學選文",
+       "count": 156
+      },
+      {
+       "id": "L13",
+       "name": "第13課 自學選文 值得記憶的小事：日記",
+       "group": "自學選文",
+       "count": 64
+      },
+      {
+       "id": "L14",
+       "name": "第14課 語文常識一 標點符號使用法",
+       "group": "課文",
+       "count": 53
+      },
+      {
+       "id": "L15",
+       "name": "第15課 語文常識二 資料檢索與閱讀策略",
+       "group": "課文",
+       "count": 152
+      }
+     ]
     },
     {
      "id": "nani-2",
@@ -837,7 +928,98 @@
      "name": "第三冊",
      "grade": "八上",
      "dir": "nani/3",
-     "units": []
+     "units": [
+      {
+       "id": "L01",
+       "name": "第1課 新詩選",
+       "group": "課文",
+       "count": 281
+      },
+      {
+       "id": "L02",
+       "name": "第2課 五柳先生傳",
+       "group": "課文",
+       "count": 278
+      },
+      {
+       "id": "L03",
+       "name": "第3課 生之歌選 (一",
+       "group": "課文",
+       "count": 225
+      },
+      {
+       "id": "L04",
+       "name": "第4課 我所知道的康橋",
+       "group": "課文",
+       "count": 273
+      },
+      {
+       "id": "L05",
+       "name": "第5課 張釋之執法",
+       "group": "課文",
+       "count": 313
+      },
+      {
+       "id": "L06",
+       "name": "第6課 蜜蜂的讚美",
+       "group": "課文",
+       "count": 228
+      },
+      {
+       "id": "L07",
+       "name": "第7課 差不多先生傳",
+       "group": "課文",
+       "count": 315
+      },
+      {
+       "id": "L08",
+       "name": "第8課 愛蓮說",
+       "group": "課文",
+       "count": 296
+      },
+      {
+       "id": "L09",
+       "name": "第9課 聲音鐘",
+       "group": "課文",
+       "count": 220
+      },
+      {
+       "id": "L10",
+       "name": "第10課 油桐花編織的祕徑",
+       "group": "課文",
+       "count": 223
+      },
+      {
+       "id": "L11",
+       "name": "第11課 自學一 王藍田食雞子",
+       "group": "自學選文",
+       "count": 233
+      },
+      {
+       "id": "L12",
+       "name": "第12課 自學二 王冕的少年時代",
+       "group": "自學選文",
+       "count": 272
+      },
+      {
+       "id": "L13",
+       "name": "第13課 自學三 指尖上的故事：簡報",
+       "group": "自學選文",
+       "count": 62
+      },
+      {
+       "id": "L14",
+       "name": "第14課 語文常識一 語法（上）詞類",
+       "group": "課文",
+       "count": 101
+      },
+      {
+       "id": "L15",
+       "name": "第15課 語文常識二 語法（下）句型",
+       "group": "課文",
+       "count": 99
+      }
+     ]
     },
     {
      "id": "nani-4",
@@ -946,7 +1128,86 @@
      "name": "第五冊",
      "grade": "九上",
      "dir": "nani/5",
-     "units": []
+     "units": [
+      {
+       "id": "L01",
+       "name": "第1課 臺北‧淡水",
+       "group": "課文",
+       "count": 223
+      },
+      {
+       "id": "L02",
+       "name": "第2課 詞選",
+       "group": "課文",
+       "count": 197
+      },
+      {
+       "id": "L03",
+       "name": "第3課 在錯誤中學習",
+       "group": "課文",
+       "count": 178
+      },
+      {
+       "id": "L04",
+       "name": "第4課 黑與白──虎鯨",
+       "group": "課文",
+       "count": 179
+      },
+      {
+       "id": "L05",
+       "name": "第5課 與宋元思書",
+       "group": "課文",
+       "count": 194
+      },
+      {
+       "id": "L06",
+       "name": "第6課 人生逆境",
+       "group": "課文",
+       "count": 131
+      },
+      {
+       "id": "L07",
+       "name": "第7課 余光中詩選",
+       "group": "課文",
+       "count": 218
+      },
+      {
+       "id": "L08",
+       "name": "第8課 生於憂患死於安樂",
+       "group": "課文",
+       "count": 239
+      },
+      {
+       "id": "L09",
+       "name": "第9課 我的太魯閣",
+       "group": "課文",
+       "count": 219
+      },
+      {
+       "id": "L10",
+       "name": "第10課 自學選文 定伯賣鬼",
+       "group": "自學選文",
+       "count": 117
+      },
+      {
+       "id": "L11",
+       "name": "第11課 自學選文 大明湖",
+       "group": "自學選文",
+       "count": 199
+      },
+      {
+       "id": "L12",
+       "name": "第12課 自學選文 知識與表達的盛宴：專題報告",
+       "group": "自學選文",
+       "count": 62
+      },
+      {
+       "id": "L13",
+       "name": "第13課 語文常識 對聯",
+       "group": "課文",
+       "count": 47
+      }
+     ]
     },
     {
      "id": "nani-6",
@@ -1737,7 +1998,68 @@
      "name": "第一冊",
      "grade": "七上",
      "dir": "nani/1",
-     "units": []
+     "units": [
+      {
+       "id": "L00",
+       "name": "第0課 Starter",
+       "group": "課文",
+       "count": 67
+      },
+      {
+       "id": "L01",
+       "name": "第1課 What’s This？",
+       "group": "課文",
+       "count": 293
+      },
+      {
+       "id": "L02",
+       "name": "第2課 Where Is Annie From？",
+       "group": "課文",
+       "count": 285
+      },
+      {
+       "id": "L03",
+       "name": "第3課 Please Bring Your Favorite Dish",
+       "group": "課文",
+       "count": 260
+      },
+      {
+       "id": "L04",
+       "name": "第4課 There Are Some Animals in the Game",
+       "group": "課文",
+       "count": 287
+      },
+      {
+       "id": "L05",
+       "name": "第5課 My Friend Is Showing Me Around",
+       "group": "課文",
+       "count": 320
+      },
+      {
+       "id": "L06",
+       "name": "第6課 We Can Save the Earth",
+       "group": "課文",
+       "count": 234
+      },
+      {
+       "id": "L07",
+       "name": "第7課 Review 1",
+       "group": "課文",
+       "count": 36
+      },
+      {
+       "id": "L08",
+       "name": "第8課 Review 2",
+       "group": "課文",
+       "count": 72
+      },
+      {
+       "id": "L09",
+       "name": "第9課 Review 3",
+       "group": "課文",
+       "count": 99
+      }
+     ]
     },
     {
      "id": "nani-2",
@@ -1755,7 +2077,62 @@
      "name": "第三冊",
      "grade": "八上",
      "dir": "nani/3",
-     "units": []
+     "units": [
+      {
+       "id": "L01",
+       "name": "第1課 We Visited Our Relatives Yesterday",
+       "group": "課文",
+       "count": 227
+      },
+      {
+       "id": "L02",
+       "name": "第2課 I Read a Special Book Last Week",
+       "group": "課文",
+       "count": 171
+      },
+      {
+       "id": "L03",
+       "name": "第3課 All Animals Were Going to the Party",
+       "group": "課文",
+       "count": 180
+      },
+      {
+       "id": "L04",
+       "name": "第4課 I Want to Take a Working Holiday",
+       "group": "課文",
+       "count": 182
+      },
+      {
+       "id": "L05",
+       "name": "第5課 Spending Time in Taiwan Is a Wonderful Experience",
+       "group": "課文",
+       "count": 167
+      },
+      {
+       "id": "L06",
+       "name": "第6課 The Power Of AI Will Shape The Future",
+       "group": "課文",
+       "count": 162
+      },
+      {
+       "id": "L07",
+       "name": "第7課 Review 1",
+       "group": "課文",
+       "count": 50
+      },
+      {
+       "id": "L08",
+       "name": "第8課 Review 2",
+       "group": "課文",
+       "count": 52
+      },
+      {
+       "id": "L09",
+       "name": "第9課 Review 3",
+       "group": "課文",
+       "count": 50
+      }
+     ]
     },
     {
      "id": "nani-4",
@@ -1773,7 +2150,62 @@
      "name": "第五冊",
      "grade": "九上",
      "dir": "nani/5",
-     "units": []
+     "units": [
+      {
+       "id": "L01",
+       "name": "第1課 Have You Ever Been To A Concert？",
+       "group": "課文",
+       "count": 179
+      },
+      {
+       "id": "L02",
+       "name": "第2課 Fun Runs Are Held All Around the World",
+       "group": "課文",
+       "count": 199
+      },
+      {
+       "id": "L03",
+       "name": "第3課 The News Is Interesting, But Is It True？",
+       "group": "課文",
+       "count": 194
+      },
+      {
+       "id": "L04",
+       "name": "第4課 Taiwan’s Baseball Team Shows How Hard Work Pays Off",
+       "group": "課文",
+       "count": 154
+      },
+      {
+       "id": "L05",
+       "name": "第5課 Do You Know Any Animals That Are Color-blind？",
+       "group": "課文",
+       "count": 169
+      },
+      {
+       "id": "L06",
+       "name": "第6課 The Students Here Are Different from the Ones I Know in the US",
+       "group": "課文",
+       "count": 194
+      },
+      {
+       "id": "L07",
+       "name": "第7課 Review 1",
+       "group": "課文",
+       "count": 104
+      },
+      {
+       "id": "L08",
+       "name": "第8課 Review 2",
+       "group": "課文",
+       "count": 103
+      },
+      {
+       "id": "L09",
+       "name": "第9課 Review 3",
+       "group": "課文",
+       "count": 86
+      }
+     ]
     },
     {
      "id": "nani-6",
@@ -2843,7 +3275,74 @@
      "name": "第一冊",
      "grade": "七上",
      "dir": "nani/1",
-     "units": []
+     "units": [
+      {
+       "id": "1-1",
+       "name": "1-1 數與數線",
+       "group": "第1章 整數運算與科學記號",
+       "count": 180
+      },
+      {
+       "id": "1-2",
+       "name": "1-2 整數的加減運算",
+       "group": "第1章 整數運算與科學記號",
+       "count": 245
+      },
+      {
+       "id": "1-3",
+       "name": "1-3 整數的乘除運算",
+       "group": "第1章 整數運算與科學記號",
+       "count": 210
+      },
+      {
+       "id": "1-4",
+       "name": "1-4 指數記法與科學記號",
+       "group": "第1章 整數運算與科學記號",
+       "count": 160
+      },
+      {
+       "id": "2-1",
+       "name": "2-1 質因數分解",
+       "group": "第2章 因數分解與分數運算",
+       "count": 239
+      },
+      {
+       "id": "2-2",
+       "name": "2-2 公因數與公倍數",
+       "group": "第2章 因數分解與分數運算",
+       "count": 196
+      },
+      {
+       "id": "2-3",
+       "name": "2-3 分數的四則運算",
+       "group": "第2章 因數分解與分數運算",
+       "count": 312
+      },
+      {
+       "id": "2-4",
+       "name": "2-4 指數律",
+       "group": "第2章 因數分解與分數運算",
+       "count": 150
+      },
+      {
+       "id": "3-1",
+       "name": "3-1 以符號列式與運算",
+       "group": "第3章 一元一次方程式",
+       "count": 246
+      },
+      {
+       "id": "3-2",
+       "name": "3-2 一元一次方程式的列式與求解",
+       "group": "第3章 一元一次方程式",
+       "count": 167
+      },
+      {
+       "id": "3-3",
+       "name": "3-3 一元一次方程式的應用",
+       "group": "第3章 一元一次方程式",
+       "count": 161
+      }
+     ]
     },
     {
      "id": "nani-2",
@@ -2861,7 +3360,80 @@
      "name": "第三冊",
      "grade": "八上",
      "dir": "nani/3",
-     "units": []
+     "units": [
+      {
+       "id": "1-1",
+       "name": "1-1 乘法公式",
+       "group": "第1章 乘法公式與多項式",
+       "count": 199
+      },
+      {
+       "id": "1-2",
+       "name": "1-2 多項式的加法與減法",
+       "group": "第1章 乘法公式與多項式",
+       "count": 135
+      },
+      {
+       "id": "1-3",
+       "name": "1-3 多項式的乘法與除法",
+       "group": "第1章 乘法公式與多項式",
+       "count": 183
+      },
+      {
+       "id": "2-1",
+       "name": "2-1 平方根與近似值",
+       "group": "第2章 平方根與畢氏定理",
+       "count": 197
+      },
+      {
+       "id": "2-2",
+       "name": "2-2 根式的運算",
+       "group": "第2章 平方根與畢氏定理",
+       "count": 159
+      },
+      {
+       "id": "2-3",
+       "name": "2-3 畢氏定理",
+       "group": "第2章 平方根與畢氏定理",
+       "count": 149
+      },
+      {
+       "id": "3-1",
+       "name": "3-1 提公因式法與乘法公式因式分解",
+       "group": "第3章 因式分解",
+       "count": 193
+      },
+      {
+       "id": "3-2",
+       "name": "3-2 利用十字交乘法因式分解",
+       "group": "第3章 因式分解",
+       "count": 108
+      },
+      {
+       "id": "4-1",
+       "name": "4-1 因式分解法解一元二次方程式",
+       "group": "第4章 一元二次方程式",
+       "count": 188
+      },
+      {
+       "id": "4-2",
+       "name": "4-2 配方法與一元二次方程式的公式解",
+       "group": "第4章 一元二次方程式",
+       "count": 177
+      },
+      {
+       "id": "4-3",
+       "name": "4-3 一元二次方程式的應用",
+       "group": "第4章 一元二次方程式",
+       "count": 95
+      },
+      {
+       "id": "5-1",
+       "name": "5-1 相對與累積次數分配圖表",
+       "group": "第5章 統計資料處理與圖表",
+       "count": 73
+      }
+     ]
     },
     {
      "id": "nani-4",
@@ -2879,7 +3451,56 @@
      "name": "第五冊",
      "grade": "九上",
      "dir": "nani/5",
-     "units": []
+     "units": [
+      {
+       "id": "1-1",
+       "name": "1-1 連比",
+       "group": "第1章 比例線段與相似形",
+       "count": 136
+      },
+      {
+       "id": "1-2",
+       "name": "1-2 比例線段",
+       "group": "第1章 比例線段與相似形",
+       "count": 157
+      },
+      {
+       "id": "1-3",
+       "name": "1-3 相似形",
+       "group": "第1章 比例線段與相似形",
+       "count": 216
+      },
+      {
+       "id": "1-4",
+       "name": "1-4 相似三角形的應用",
+       "group": "第1章 比例線段與相似形",
+       "count": 105
+      },
+      {
+       "id": "2-1",
+       "name": "2-1 圓形及點、直線與圓之間的關係",
+       "group": "第2章 圓的性質",
+       "count": 230
+      },
+      {
+       "id": "2-2",
+       "name": "2-2 弧與圓周角",
+       "group": "第2章 圓的性質",
+       "count": 162
+      },
+      {
+       "id": "3-1",
+       "name": "3-1 推理與證明",
+       "group": "第3章 推理證明與三角形的心",
+       "count": 144
+      },
+      {
+       "id": "3-2",
+       "name": "3-2 三角形的外心、內心與重心",
+       "group": "第3章 推理證明與三角形的心",
+       "count": 274
+      }
+     ]
     },
     {
      "id": "nani-6",
@@ -5425,7 +6046,7 @@
        "id": "4-4",
        "name": "4-4 電阻",
        "group": "第4章 探索電的世界",
-       "count": 148
+       "count": 146
       },
       {
        "id": "5-1",
@@ -5473,7 +6094,7 @@
        "id": "7-1",
        "name": "7-1 綜觀宇宙",
        "group": "第7章 太空和地球",
-       "count": 148
+       "count": 147
       },
       {
        "id": "7-2",
