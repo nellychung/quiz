@@ -50,13 +50,14 @@ function inkDown(e) {
   if (e.pointerType === 'pen') INK.pen = true;
   // 用過觸控筆後，手指／手掌不畫；手指輕點 = 點下面的按鈕
   if (INK.pen && e.pointerType === 'touch') { INK.tap = {x: e.clientX, y: e.clientY, t: Date.now()}; return; }
-  e.preventDefault(); INK.cv.setPointerCapture(e.pointerId);
+  e.preventDefault(); try { INK.cv.setPointerCapture(e.pointerId); } catch (_) {}
   INK.cur = {c: INK.color, s: INK.erase ? 22 : INK.size, e: INK.erase, p: [inkPt(e)]};
   INK.strokes.push(INK.cur); inkRedraw();
 }
 function inkMove(e) {
   if (!INK.cur) return; e.preventDefault();
-  const ev = e.getCoalescedEvents ? e.getCoalescedEvents() : [e];
+  let ev = e.getCoalescedEvents ? e.getCoalescedEvents() : [];
+  if (!ev.length) ev = [e];
   for (const x of ev) INK.cur.p.push(inkPt(x));
   inkStroke(INK.cv.getContext('2d'), INK.cur, true);
 }
