@@ -478,14 +478,14 @@ function render() {
   crumb(`› <a href="#/s/${S.s.id}">${esc(S.s.name)}</a> › ${S.phase === 'round' ? S.label : '弱點特訓'}`);
   const nOpt = q.o ? q.o.length : (q.n || 4);
   $('app').innerHTML = `${arena()}<div class="qcard">
-    <div class="bar"><span class="pill">${esc(uName(q))}</span>${q.k ? `<span class="pill">${esc(q.k.join('、'))}</span>` : ''}${q.d ? `<span class="pill d${esc(q.d)}">${esc(q.d)}・${xpFor(q)} XP</span>` : ''}</div>
+    <div class="bar"><button id="inkbtn" class="inkbtn" onclick="inkToggle()">✏️ 手寫</button><span class="pill">${esc(uName(q))}</span>${q.k ? `<span class="pill">${esc(q.k.join('、'))}</span>` : ''}${q.d ? `<span class="pill d${esc(q.d)}">${esc(q.d)}・${xpFor(q)} XP</span>` : ''}</div>
     <div class="qgrid"><div class="qleft"><div class="stem">${qHtml(q)}</div>
     ${q.img && !q.o ? '<p class="note" style="margin:0">看圖作答，點選答案：</p>' : ''}</div>
     <div class="qright">${Array.from({length: nOpt}, (_, i) => `<button class="opt" id="o${i}" onclick="choose(${i})"><b>${L[i]}</b><span>${q.o ? R(q, q.o[i]) : ''}</span></button>`).join('')}
     <div id="sub" class="acts"><button class="btn gold" id="send" onclick="submitAns()" disabled>✔️ 送出答案</button><span class="note" id="subn">先點選一個答案，再按送出</span></div>
     <div id="fb"></div></div></div></div>
     <div class="acts"><button class="btn ghost" onclick="quit()">🏳️ 結束修練，看成果</button></div>`;
-  scrollTo(0, 0);
+  scrollTo(0, 0); inkInit();
   if (q.au) setTimeout(playAu, 400);
 }
 function record(q, ok) {
