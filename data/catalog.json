@@ -2004,37 +2004,72 @@
       {
        "id": "u0",
        "name": "Starter Unit",
-       "count": 102
+       "count": 102,
+       "tc": {
+        "in": 84,
+        "rd": 18,
+        "ls": 0
+       }
       },
       {
        "id": "u1",
        "name": "Unit 1 Who's That Handsome Boy?",
-       "count": 302
+       "count": 302,
+       "tc": {
+        "in": 154,
+        "rd": 148,
+        "ls": 0
+       }
       },
       {
        "id": "u2",
        "name": "Unit 2 Where Are My Pencils?",
-       "count": 288
+       "count": 288,
+       "tc": {
+        "in": 155,
+        "rd": 133,
+        "ls": 0
+       }
       },
       {
        "id": "u3",
        "name": "Unit 3 Open the Magic Door",
-       "count": 306
+       "count": 306,
+       "tc": {
+        "in": 165,
+        "rd": 141,
+        "ls": 0
+       }
       },
       {
        "id": "u4",
        "name": "Unit 4 What Time Is the Concert?",
-       "count": 316
+       "count": 316,
+       "tc": {
+        "in": 161,
+        "rd": 155,
+        "ls": 0
+       }
       },
       {
        "id": "u5",
        "name": "Unit 5 What's the Date?",
-       "count": 277
+       "count": 277,
+       "tc": {
+        "in": 156,
+        "rd": 121,
+        "ls": 0
+       }
       },
       {
        "id": "u6",
        "name": "Unit 6 There Are Some Elephants Over There",
-       "count": 298
+       "count": 298,
+       "tc": {
+        "in": 158,
+        "rd": 140,
+        "ls": 0
+       }
       }
      ]
     },
@@ -2049,37 +2084,72 @@
       {
        "id": "u1",
        "name": "Unit 1 What Do You Do in Your Free Time?",
-       "count": 272
+       "count": 272,
+       "tc": {
+        "in": 163,
+        "rd": 109,
+        "ls": 0
+       }
       },
       {
        "id": "u2",
        "name": "Unit 2 How Often Do You Go to the Library?",
-       "count": 268
+       "count": 268,
+       "tc": {
+        "in": 163,
+        "rd": 105,
+        "ls": 0
+       }
       },
       {
        "id": "u3",
        "name": "Unit 3 Which Painting Do You Like?",
-       "count": 270
+       "count": 270,
+       "tc": {
+        "in": 160,
+        "rd": 110,
+        "ls": 0
+       }
       },
       {
        "id": "u4",
        "name": "Unit 4 How Much Flour Do You Need?",
-       "count": 275
+       "count": 275,
+       "tc": {
+        "in": 162,
+        "rd": 113,
+        "ls": 0
+       }
       },
       {
        "id": "u5",
        "name": "Unit 5 There Was a Lot of Trash in the Sea",
-       "count": 295
+       "count": 295,
+       "tc": {
+        "in": 164,
+        "rd": 131,
+        "ls": 0
+       }
       },
       {
        "id": "u6",
        "name": "Unit 6 I Took a Trip to India Last Month",
-       "count": 285
+       "count": 285,
+       "tc": {
+        "in": 157,
+        "rd": 128,
+        "ls": 0
+       }
       },
       {
        "id": "cf",
        "name": "Culture & Festival 文化與節慶",
-       "count": 10
+       "count": 10,
+       "tc": {
+        "in": 10,
+        "rd": 0,
+        "ls": 0
+       }
       }
      ]
     },
@@ -2094,37 +2164,72 @@
       {
        "id": "u1",
        "name": "Unit 1 How Was the Weather in Australia?",
-       "count": 332
+       "count": 332,
+       "tc": {
+        "in": 180,
+        "rd": 152,
+        "ls": 0
+       }
       },
       {
        "id": "u2",
        "name": "Unit 2 You Can Learn About Game Design After You Join the Club",
-       "count": 318
+       "count": 318,
+       "tc": {
+        "in": 179,
+        "rd": 139,
+        "ls": 0
+       }
       },
       {
        "id": "u3",
        "name": "Unit 3 Mom Was Doing the Dishes at Half Past Twelve",
-       "count": 296
+       "count": 296,
+       "tc": {
+        "in": 165,
+        "rd": 131,
+        "ls": 0
+       }
       },
       {
        "id": "u4",
        "name": "Unit 4 What Do You Want to Be in the Future?",
-       "count": 298
+       "count": 298,
+       "tc": {
+        "in": 164,
+        "rd": 134,
+        "ls": 0
+       }
       },
       {
        "id": "u5",
        "name": "Unit 5 How Do We Go to the Hotel?",
-       "count": 298
+       "count": 298,
+       "tc": {
+        "in": 159,
+        "rd": 139,
+        "ls": 0
+       }
       },
       {
        "id": "u6",
        "name": "Unit 6 I'll Take Two Pairs of Gloves",
-       "count": 293
+       "count": 293,
+       "tc": {
+        "in": 156,
+        "rd": 137,
+        "ls": 0
+       }
       },
       {
        "id": "cf",
        "name": "Culture & Festival 文化與節慶",
-       "count": 10
+       "count": 10,
+       "tc": {
+        "in": 10,
+        "rd": 0,
+        "ls": 0
+       }
       }
      ]
     },
@@ -2139,37 +2244,72 @@
       {
        "id": "u1",
        "name": "Unit 1 The Steak Looks Yummy",
-       "count": 306
+       "count": 306,
+       "tc": {
+        "in": 174,
+        "rd": 132,
+        "ls": 0
+       }
       },
       {
        "id": "u2",
        "name": "Unit 2 Red Fire Ants Are the Most Dangerous Ants",
-       "count": 275
+       "count": 275,
+       "tc": {
+        "in": 162,
+        "rd": 113,
+        "ls": 0
+       }
       },
       {
        "id": "u3",
        "name": "Unit 3 The Animals Work Hard",
-       "count": 250
+       "count": 250,
+       "tc": {
+        "in": 155,
+        "rd": 95,
+        "ls": 0
+       }
       },
       {
        "id": "u4",
        "name": "Unit 4 I Can Hear the Wind Blow",
-       "count": 265
+       "count": 265,
+       "tc": {
+        "in": 157,
+        "rd": 108,
+        "ls": 0
+       }
       },
       {
        "id": "u5",
        "name": "Unit 5 All of the Food Stands Look Great",
-       "count": 257
+       "count": 257,
+       "tc": {
+        "in": 155,
+        "rd": 102,
+        "ls": 0
+       }
       },
       {
        "id": "u6",
        "name": "Unit 6 You Can Throw a Ball, Can't You?",
-       "count": 260
+       "count": 260,
+       "tc": {
+        "in": 152,
+        "rd": 108,
+        "ls": 0
+       }
       },
       {
        "id": "cf",
        "name": "Culture & Festival 文化與節慶",
-       "count": 10
+       "count": 10,
+       "tc": {
+        "in": 10,
+        "rd": 0,
+        "ls": 0
+       }
       }
      ]
     },
@@ -2184,37 +2324,72 @@
       {
        "id": "u1",
        "name": "Unit 1 Have You Had Breakfast Yet?",
-       "count": 290
+       "count": 290,
+       "tc": {
+        "in": 159,
+        "rd": 131,
+        "ls": 0
+       }
       },
       {
        "id": "u2",
        "name": "Unit 2 The Movie Looks Exciting",
-       "count": 285
+       "count": 285,
+       "tc": {
+        "in": 165,
+        "rd": 120,
+        "ls": 0
+       }
       },
       {
        "id": "u3",
        "name": "Unit 3 The Soldier Was Saved by a Dog",
-       "count": 274
+       "count": 274,
+       "tc": {
+        "in": 164,
+        "rd": 110,
+        "ls": 0
+       }
       },
       {
        "id": "u4",
        "name": "Unit 4 Do You Know Where the File Is?",
-       "count": 292
+       "count": 292,
+       "tc": {
+        "in": 165,
+        "rd": 127,
+        "ls": 0
+       }
       },
       {
        "id": "u5",
        "name": "Unit 5 The Man Who Shook Hands with Me Is My Favorite Star",
-       "count": 290
+       "count": 290,
+       "tc": {
+        "in": 164,
+        "rd": 126,
+        "ls": 0
+       }
       },
       {
        "id": "u6",
        "name": "Unit 6 The Sign Which You Used Is Not OK",
-       "count": 290
+       "count": 290,
+       "tc": {
+        "in": 162,
+        "rd": 128,
+        "ls": 0
+       }
       },
       {
        "id": "cf",
        "name": "Culture & Festival 文化與節慶",
-       "count": 10
+       "count": 10,
+       "tc": {
+        "in": 10,
+        "rd": 0,
+        "ls": 0
+       }
       }
      ]
     },
@@ -2229,27 +2404,52 @@
       {
        "id": "u1",
        "name": "Unit 1 I Feel Lost, and So Do My Friends",
-       "count": 243
+       "count": 243,
+       "tc": {
+        "in": 152,
+        "rd": 91,
+        "ls": 0
+       }
       },
       {
        "id": "u2",
        "name": "Unit 2 I Can Focus Neither in the Morning Nor at Night",
-       "count": 257
+       "count": 257,
+       "tc": {
+        "in": 151,
+        "rd": 106,
+        "ls": 0
+       }
       },
       {
        "id": "u3",
        "name": "Unit 3 Is AI Good for Learning?",
-       "count": 268
+       "count": 268,
+       "tc": {
+        "in": 157,
+        "rd": 111,
+        "ls": 0
+       }
       },
       {
        "id": "u4",
        "name": "Unit 4 Let's Vote",
-       "count": 303
+       "count": 303,
+       "tc": {
+        "in": 174,
+        "rd": 129,
+        "ls": 0
+       }
       },
       {
        "id": "cf",
        "name": "Culture & Festival 文化與節慶",
-       "count": 10
+       "count": 10,
+       "tc": {
+        "in": 10,
+        "rd": 0,
+        "ls": 0
+       }
       }
      ]
     },
@@ -2292,73 +2492,133 @@
        "id": "L1",
        "name": "Lesson 1",
        "group": "課次",
-       "count": 95
+       "count": 95,
+       "tc": {
+        "in": 59,
+        "rd": 36,
+        "ls": 0
+       }
       },
       {
        "id": "L2",
        "name": "Lesson 2",
        "group": "課次",
-       "count": 104
+       "count": 104,
+       "tc": {
+        "in": 68,
+        "rd": 36,
+        "ls": 0
+       }
       },
       {
        "id": "R1",
        "name": "Review 1",
        "group": "複習",
-       "count": 37
+       "count": 37,
+       "tc": {
+        "in": 20,
+        "rd": 17,
+        "ls": 0
+       }
       },
       {
        "id": "L3",
        "name": "Lesson 3",
        "group": "課次",
-       "count": 109
+       "count": 109,
+       "tc": {
+        "in": 61,
+        "rd": 48,
+        "ls": 0
+       }
       },
       {
        "id": "L4",
        "name": "Lesson 4",
        "group": "課次",
-       "count": 113
+       "count": 113,
+       "tc": {
+        "in": 77,
+        "rd": 36,
+        "ls": 0
+       }
       },
       {
        "id": "R2",
        "name": "Review 2",
        "group": "複習",
-       "count": 39
+       "count": 39,
+       "tc": {
+        "in": 25,
+        "rd": 14,
+        "ls": 0
+       }
       },
       {
        "id": "L5",
        "name": "Lesson 5",
        "group": "課次",
-       "count": 119
+       "count": 119,
+       "tc": {
+        "in": 82,
+        "rd": 37,
+        "ls": 0
+       }
       },
       {
        "id": "L6",
        "name": "Lesson 6",
        "group": "課次",
-       "count": 96
+       "count": 96,
+       "tc": {
+        "in": 59,
+        "rd": 37,
+        "ls": 0
+       }
       },
       {
        "id": "R3",
        "name": "Review 3",
        "group": "複習",
-       "count": 38
+       "count": 38,
+       "tc": {
+        "in": 22,
+        "rd": 16,
+        "ls": 0
+       }
       },
       {
        "id": "T1",
        "name": "第一次段考",
        "group": "段考卷",
-       "count": 16
+       "count": 16,
+       "tc": {
+        "in": 16,
+        "rd": 0,
+        "ls": 0
+       }
       },
       {
        "id": "T2",
        "name": "第二次段考",
        "group": "段考卷",
-       "count": 16
+       "count": 16,
+       "tc": {
+        "in": 16,
+        "rd": 0,
+        "ls": 0
+       }
       },
       {
        "id": "T3",
        "name": "第三次段考",
        "group": "段考卷",
-       "count": 16
+       "count": 16,
+       "tc": {
+        "in": 16,
+        "rd": 0,
+        "ls": 0
+       }
       }
      ]
     },
@@ -2410,61 +2670,111 @@
        "id": "L00",
        "name": "第0課 Starter",
        "group": "課文",
-       "count": 67
+       "count": 67,
+       "tc": {
+        "in": 67,
+        "rd": 0,
+        "ls": 0
+       }
       },
       {
        "id": "L01",
        "name": "第1課 What’s This？",
        "group": "課文",
-       "count": 293
+       "count": 293,
+       "tc": {
+        "in": 265,
+        "rd": 28,
+        "ls": 0
+       }
       },
       {
        "id": "L02",
        "name": "第2課 Where Is Annie From？",
        "group": "課文",
-       "count": 285
+       "count": 285,
+       "tc": {
+        "in": 154,
+        "rd": 131,
+        "ls": 0
+       }
       },
       {
        "id": "L03",
        "name": "第3課 Please Bring Your Favorite Dish",
        "group": "課文",
-       "count": 260
+       "count": 260,
+       "tc": {
+        "in": 199,
+        "rd": 61,
+        "ls": 0
+       }
       },
       {
        "id": "L04",
        "name": "第4課 There Are Some Animals in the Game",
        "group": "課文",
-       "count": 287
+       "count": 287,
+       "tc": {
+        "in": 203,
+        "rd": 84,
+        "ls": 0
+       }
       },
       {
        "id": "L05",
        "name": "第5課 My Friend Is Showing Me Around",
        "group": "課文",
-       "count": 320
+       "count": 320,
+       "tc": {
+        "in": 176,
+        "rd": 144,
+        "ls": 0
+       }
       },
       {
        "id": "L06",
        "name": "第6課 We Can Save the Earth",
        "group": "課文",
-       "count": 234
+       "count": 234,
+       "tc": {
+        "in": 186,
+        "rd": 48,
+        "ls": 0
+       }
       },
       {
        "id": "L07",
        "name": "第7課 Review 1",
        "group": "課文",
-       "count": 36
+       "count": 36,
+       "tc": {
+        "in": 25,
+        "rd": 11,
+        "ls": 0
+       }
       },
       {
        "id": "L08",
        "name": "第8課 Review 2",
        "group": "課文",
-       "count": 72
+       "count": 72,
+       "tc": {
+        "in": 56,
+        "rd": 16,
+        "ls": 0
+       }
       },
       {
        "id": "L09",
        "name": "第9課 Review 3",
        "group": "課文",
-       "count": 99
+       "count": 99,
+       "tc": {
+        "in": 75,
+        "rd": 24,
+        "ls": 0
+       }
       }
      ]
     },
@@ -2489,55 +2799,100 @@
        "id": "L01",
        "name": "第1課 We Visited Our Relatives Yesterday",
        "group": "課文",
-       "count": 227
+       "count": 227,
+       "tc": {
+        "in": 172,
+        "rd": 55,
+        "ls": 0
+       }
       },
       {
        "id": "L02",
        "name": "第2課 I Read a Special Book Last Week",
        "group": "課文",
-       "count": 171
+       "count": 171,
+       "tc": {
+        "in": 126,
+        "rd": 45,
+        "ls": 0
+       }
       },
       {
        "id": "L03",
        "name": "第3課 All Animals Were Going to the Party",
        "group": "課文",
-       "count": 180
+       "count": 180,
+       "tc": {
+        "in": 139,
+        "rd": 41,
+        "ls": 0
+       }
       },
       {
        "id": "L04",
        "name": "第4課 I Want to Take a Working Holiday",
        "group": "課文",
-       "count": 182
+       "count": 182,
+       "tc": {
+        "in": 143,
+        "rd": 39,
+        "ls": 0
+       }
       },
       {
        "id": "L05",
        "name": "第5課 Spending Time in Taiwan Is a Wonderful Experience",
        "group": "課文",
-       "count": 167
+       "count": 167,
+       "tc": {
+        "in": 135,
+        "rd": 32,
+        "ls": 0
+       }
       },
       {
        "id": "L06",
        "name": "第6課 The Power Of AI Will Shape The Future",
        "group": "課文",
-       "count": 162
+       "count": 162,
+       "tc": {
+        "in": 113,
+        "rd": 49,
+        "ls": 0
+       }
       },
       {
        "id": "L07",
        "name": "第7課 Review 1",
        "group": "課文",
-       "count": 50
+       "count": 50,
+       "tc": {
+        "in": 40,
+        "rd": 10,
+        "ls": 0
+       }
       },
       {
        "id": "L08",
        "name": "第8課 Review 2",
        "group": "課文",
-       "count": 52
+       "count": 52,
+       "tc": {
+        "in": 43,
+        "rd": 9,
+        "ls": 0
+       }
       },
       {
        "id": "L09",
        "name": "第9課 Review 3",
        "group": "課文",
-       "count": 50
+       "count": 50,
+       "tc": {
+        "in": 31,
+        "rd": 19,
+        "ls": 0
+       }
       }
      ]
     },
@@ -2562,55 +2917,100 @@
        "id": "L01",
        "name": "第1課 Have You Ever Been To A Concert？",
        "group": "課文",
-       "count": 179
+       "count": 179,
+       "tc": {
+        "in": 118,
+        "rd": 61,
+        "ls": 0
+       }
       },
       {
        "id": "L02",
        "name": "第2課 Fun Runs Are Held All Around the World",
        "group": "課文",
-       "count": 199
+       "count": 199,
+       "tc": {
+        "in": 146,
+        "rd": 53,
+        "ls": 0
+       }
       },
       {
        "id": "L03",
        "name": "第3課 The News Is Interesting, But Is It True？",
        "group": "課文",
-       "count": 194
+       "count": 194,
+       "tc": {
+        "in": 128,
+        "rd": 66,
+        "ls": 0
+       }
       },
       {
        "id": "L04",
        "name": "第4課 Taiwan’s Baseball Team Shows How Hard Work Pays Off",
        "group": "課文",
-       "count": 154
+       "count": 154,
+       "tc": {
+        "in": 108,
+        "rd": 46,
+        "ls": 0
+       }
       },
       {
        "id": "L05",
        "name": "第5課 Do You Know Any Animals That Are Color-blind？",
        "group": "課文",
-       "count": 169
+       "count": 169,
+       "tc": {
+        "in": 118,
+        "rd": 51,
+        "ls": 0
+       }
       },
       {
        "id": "L06",
        "name": "第6課 The Students Here Are Different from the Ones I Know in the US",
        "group": "課文",
-       "count": 194
+       "count": 194,
+       "tc": {
+        "in": 129,
+        "rd": 65,
+        "ls": 0
+       }
       },
       {
        "id": "L07",
        "name": "第7課 Review 1",
        "group": "課文",
-       "count": 104
+       "count": 104,
+       "tc": {
+        "in": 70,
+        "rd": 34,
+        "ls": 0
+       }
       },
       {
        "id": "L08",
        "name": "第8課 Review 2",
        "group": "課文",
-       "count": 103
+       "count": 103,
+       "tc": {
+        "in": 69,
+        "rd": 34,
+        "ls": 0
+       }
       },
       {
        "id": "L09",
        "name": "第9課 Review 3",
        "group": "課文",
-       "count": 86
+       "count": 86,
+       "tc": {
+        "in": 68,
+        "rd": 18,
+        "ls": 0
+       }
       }
      ]
     },
@@ -2644,151 +3044,276 @@
        "id": "y102",
        "name": "102年基測",
        "group": "基測",
-       "count": 45
+       "count": 45,
+       "tc": {
+        "in": 18,
+        "rd": 27,
+        "ls": 0
+       }
       },
       {
        "id": "y101",
        "name": "101年基測",
        "group": "基測",
-       "count": 44
+       "count": 44,
+       "tc": {
+        "in": 19,
+        "rd": 25,
+        "ls": 0
+       }
       },
       {
        "id": "y100-1",
        "name": "100年第一次基測",
        "group": "基測",
-       "count": 45
+       "count": 45,
+       "tc": {
+        "in": 20,
+        "rd": 25,
+        "ls": 0
+       }
       },
       {
        "id": "y100-1796",
        "name": "100年基測（北北基）",
        "group": "基測",
-       "count": 45
+       "count": 45,
+       "tc": {
+        "in": 20,
+        "rd": 25,
+        "ls": 0
+       }
       },
       {
        "id": "y100-2",
        "name": "100年第二次基測",
        "group": "基測",
-       "count": 45
+       "count": 45,
+       "tc": {
+        "in": 20,
+        "rd": 25,
+        "ls": 0
+       }
       },
       {
        "id": "y99-1",
        "name": "99年第一次基測",
        "group": "基測",
-       "count": 45
+       "count": 45,
+       "tc": {
+        "in": 18,
+        "rd": 27,
+        "ls": 0
+       }
       },
       {
        "id": "y99-2",
        "name": "99年第二次基測",
        "group": "基測",
-       "count": 45
+       "count": 45,
+       "tc": {
+        "in": 16,
+        "rd": 29,
+        "ls": 0
+       }
       },
       {
        "id": "y98-1",
        "name": "98年第一次基測",
        "group": "基測",
-       "count": 45
+       "count": 45,
+       "tc": {
+        "in": 20,
+        "rd": 25,
+        "ls": 0
+       }
       },
       {
        "id": "y98-2",
        "name": "98年第二次基測",
        "group": "基測",
-       "count": 45
+       "count": 45,
+       "tc": {
+        "in": 19,
+        "rd": 26,
+        "ls": 0
+       }
       },
       {
        "id": "y97-1",
        "name": "97年第一次基測",
        "group": "基測",
-       "count": 45
+       "count": 45,
+       "tc": {
+        "in": 18,
+        "rd": 27,
+        "ls": 0
+       }
       },
       {
        "id": "y97-2",
        "name": "97年第二次基測",
        "group": "基測",
-       "count": 45
+       "count": 45,
+       "tc": {
+        "in": 17,
+        "rd": 28,
+        "ls": 0
+       }
       },
       {
        "id": "y96-1",
        "name": "96年第一次基測",
        "group": "基測",
-       "count": 45
+       "count": 45,
+       "tc": {
+        "in": 18,
+        "rd": 27,
+        "ls": 0
+       }
       },
       {
        "id": "y96-2",
        "name": "96年第二次基測",
        "group": "基測",
-       "count": 45
+       "count": 45,
+       "tc": {
+        "in": 18,
+        "rd": 27,
+        "ls": 0
+       }
       },
       {
        "id": "y95-1",
        "name": "95年第一次基測",
        "group": "基測",
-       "count": 45
+       "count": 45,
+       "tc": {
+        "in": 20,
+        "rd": 25,
+        "ls": 0
+       }
       },
       {
        "id": "y95-2",
        "name": "95年第二次基測",
        "group": "基測",
-       "count": 45
+       "count": 45,
+       "tc": {
+        "in": 19,
+        "rd": 26,
+        "ls": 0
+       }
       },
       {
        "id": "y94-1",
        "name": "94年第一次基測",
        "group": "基測",
-       "count": 45
+       "count": 45,
+       "tc": {
+        "in": 19,
+        "rd": 26,
+        "ls": 0
+       }
       },
       {
        "id": "y94-2",
        "name": "94年第二次基測",
        "group": "基測",
-       "count": 45
+       "count": 45,
+       "tc": {
+        "in": 16,
+        "rd": 29,
+        "ls": 0
+       }
       },
       {
        "id": "y93-1",
        "name": "93年第一次基測",
        "group": "基測",
-       "count": 45
+       "count": 45,
+       "tc": {
+        "in": 18,
+        "rd": 27,
+        "ls": 0
+       }
       },
       {
        "id": "y93-2",
        "name": "93年第二次基測",
        "group": "基測",
-       "count": 45
+       "count": 45,
+       "tc": {
+        "in": 20,
+        "rd": 25,
+        "ls": 0
+       }
       },
       {
        "id": "y92-1",
        "name": "92年第一次基測",
        "group": "基測",
-       "count": 45
+       "count": 45,
+       "tc": {
+        "in": 20,
+        "rd": 25,
+        "ls": 0
+       }
       },
       {
        "id": "y92-2",
        "name": "92年第二次基測",
        "group": "基測",
-       "count": 45
+       "count": 45,
+       "tc": {
+        "in": 20,
+        "rd": 25,
+        "ls": 0
+       }
       },
       {
        "id": "y91-1",
        "name": "91年第一次基測",
        "group": "基測",
-       "count": 45
+       "count": 45,
+       "tc": {
+        "in": 15,
+        "rd": 30,
+        "ls": 0
+       }
       },
       {
        "id": "y91-2",
        "name": "91年第二次基測",
        "group": "基測",
-       "count": 45
+       "count": 45,
+       "tc": {
+        "in": 16,
+        "rd": 29,
+        "ls": 0
+       }
       },
       {
        "id": "y90-1",
        "name": "90年第一次基測",
        "group": "基測",
-       "count": 44
+       "count": 44,
+       "tc": {
+        "in": 17,
+        "rd": 27,
+        "ls": 0
+       }
       },
       {
        "id": "y90-2",
        "name": "90年第二次基測",
        "group": "基測",
-       "count": 45
+       "count": 45,
+       "tc": {
+        "in": 20,
+        "rd": 25,
+        "ls": 0
+       }
       }
      ]
     },
@@ -2804,199 +3329,364 @@
        "id": "y115-li",
        "name": "115年會考 聽力",
        "group": "會考",
-       "count": 21
+       "count": 21,
+       "tc": {
+        "in": 0,
+        "rd": 0,
+        "ls": 21
+       }
       },
       {
        "id": "y115-rd",
        "name": "115年會考 閱讀",
        "group": "會考",
-       "count": 43
+       "count": 43,
+       "tc": {
+        "in": 19,
+        "rd": 24,
+        "ls": 0
+       }
       },
       {
        "id": "y114-li",
        "name": "114年會考 聽力",
        "group": "會考",
-       "count": 21
+       "count": 21,
+       "tc": {
+        "in": 0,
+        "rd": 0,
+        "ls": 21
+       }
       },
       {
        "id": "y114-rd",
        "name": "114年會考 閱讀",
        "group": "會考",
-       "count": 43
+       "count": 43,
+       "tc": {
+        "in": 19,
+        "rd": 24,
+        "ls": 0
+       }
       },
       {
        "id": "y113-li",
        "name": "113年會考 聽力",
        "group": "會考",
-       "count": 21
+       "count": 21,
+       "tc": {
+        "in": 0,
+        "rd": 0,
+        "ls": 21
+       }
       },
       {
        "id": "y113-rd",
        "name": "113年會考 閱讀",
        "group": "會考",
-       "count": 43
+       "count": 43,
+       "tc": {
+        "in": 21,
+        "rd": 22,
+        "ls": 0
+       }
       },
       {
        "id": "y112-l-li",
        "name": "112年會考（大陸考場） 聽力（看稿作答）",
        "group": "會考",
-       "count": 21
+       "count": 21,
+       "tc": {
+        "in": 0,
+        "rd": 0,
+        "ls": 21
+       }
       },
       {
        "id": "y112-l-rd",
        "name": "112年會考（大陸考場） 閱讀",
        "group": "會考",
-       "count": 43
+       "count": 43,
+       "tc": {
+        "in": 22,
+        "rd": 21,
+        "ls": 0
+       }
       },
       {
        "id": "y112-li",
        "name": "112年會考 聽力",
        "group": "會考",
-       "count": 21
+       "count": 21,
+       "tc": {
+        "in": 0,
+        "rd": 0,
+        "ls": 21
+       }
       },
       {
        "id": "y112-rd",
        "name": "112年會考 閱讀",
        "group": "會考",
-       "count": 43
+       "count": 43,
+       "tc": {
+        "in": 23,
+        "rd": 20,
+        "ls": 0
+       }
       },
       {
        "id": "y111-b-li",
        "name": "111年會考 補考 聽力（看稿作答）",
        "group": "會考",
-       "count": 21
+       "count": 21,
+       "tc": {
+        "in": 0,
+        "rd": 0,
+        "ls": 21
+       }
       },
       {
        "id": "y111-b-rd",
        "name": "111年會考 補考 閱讀",
        "group": "會考",
-       "count": 43
+       "count": 43,
+       "tc": {
+        "in": 21,
+        "rd": 22,
+        "ls": 0
+       }
       },
       {
        "id": "y111-li",
        "name": "111年會考 聽力",
        "group": "會考",
-       "count": 21
+       "count": 21,
+       "tc": {
+        "in": 0,
+        "rd": 0,
+        "ls": 21
+       }
       },
       {
        "id": "y111-rd",
        "name": "111年會考 閱讀",
        "group": "會考",
-       "count": 43
+       "count": 43,
+       "tc": {
+        "in": 20,
+        "rd": 23,
+        "ls": 0
+       }
       },
       {
        "id": "y110-b-li",
        "name": "110年會考 補考 聽力（看稿作答）",
        "group": "會考",
-       "count": 21
+       "count": 21,
+       "tc": {
+        "in": 0,
+        "rd": 0,
+        "ls": 21
+       }
       },
       {
        "id": "y110-b-rd",
        "name": "110年會考 補考 閱讀",
        "group": "會考",
-       "count": 41
+       "count": 41,
+       "tc": {
+        "in": 15,
+        "rd": 26,
+        "ls": 0
+       }
       },
       {
        "id": "y110-li",
        "name": "110年會考 聽力",
        "group": "會考",
-       "count": 21
+       "count": 21,
+       "tc": {
+        "in": 0,
+        "rd": 0,
+        "ls": 21
+       }
       },
       {
        "id": "y110-rd",
        "name": "110年會考 閱讀",
        "group": "會考",
-       "count": 41
+       "count": 41,
+       "tc": {
+        "in": 14,
+        "rd": 27,
+        "ls": 0
+       }
       },
       {
        "id": "y109",
        "name": "109年會考",
        "group": "會考",
-       "count": 41
+       "count": 41,
+       "tc": {
+        "in": 15,
+        "rd": 26,
+        "ls": 0
+       }
       },
       {
        "id": "y109-b",
        "name": "109年會考 補考",
        "group": "會考",
-       "count": 41
+       "count": 41,
+       "tc": {
+        "in": 15,
+        "rd": 26,
+        "ls": 0
+       }
       },
       {
        "id": "y108-li",
        "name": "108年會考 聽力",
        "group": "會考",
-       "count": 21
+       "count": 21,
+       "tc": {
+        "in": 0,
+        "rd": 0,
+        "ls": 21
+       }
       },
       {
        "id": "y108-rd",
        "name": "108年會考 閱讀",
        "group": "會考",
-       "count": 41
+       "count": 41,
+       "tc": {
+        "in": 15,
+        "rd": 26,
+        "ls": 0
+       }
       },
       {
        "id": "y107-li",
        "name": "107年會考 聽力",
        "group": "會考",
-       "count": 21
+       "count": 21,
+       "tc": {
+        "in": 0,
+        "rd": 0,
+        "ls": 21
+       }
       },
       {
        "id": "y107-rd",
        "name": "107年會考 閱讀",
        "group": "會考",
-       "count": 41
+       "count": 41,
+       "tc": {
+        "in": 15,
+        "rd": 26,
+        "ls": 0
+       }
       },
       {
        "id": "y106-li",
        "name": "106年會考 聽力",
        "group": "會考",
-       "count": 21
+       "count": 21,
+       "tc": {
+        "in": 0,
+        "rd": 0,
+        "ls": 21
+       }
       },
       {
        "id": "y106-rd",
        "name": "106年會考 閱讀",
        "group": "會考",
-       "count": 41
+       "count": 41,
+       "tc": {
+        "in": 15,
+        "rd": 26,
+        "ls": 0
+       }
       },
       {
        "id": "y105-li",
        "name": "105年會考 聽力",
        "group": "會考",
-       "count": 21
+       "count": 21,
+       "tc": {
+        "in": 0,
+        "rd": 0,
+        "ls": 21
+       }
       },
       {
        "id": "y105-rd",
        "name": "105年會考 閱讀",
        "group": "會考",
-       "count": 41
+       "count": 41,
+       "tc": {
+        "in": 15,
+        "rd": 26,
+        "ls": 0
+       }
       },
       {
        "id": "y104-li",
        "name": "104年會考 聽力",
        "group": "會考",
-       "count": 21
+       "count": 21,
+       "tc": {
+        "in": 0,
+        "rd": 0,
+        "ls": 21
+       }
       },
       {
        "id": "y104-rd",
        "name": "104年會考 閱讀",
        "group": "會考",
-       "count": 39
+       "count": 39,
+       "tc": {
+        "in": 11,
+        "rd": 28,
+        "ls": 0
+       }
       },
       {
        "id": "y103-li",
        "name": "103年會考 聽力",
        "group": "會考",
-       "count": 20
+       "count": 20,
+       "tc": {
+        "in": 0,
+        "rd": 0,
+        "ls": 20
+       }
       },
       {
        "id": "y103-rd",
        "name": "103年會考 閱讀",
        "group": "會考",
-       "count": 40
+       "count": 40,
+       "tc": {
+        "in": 12,
+        "rd": 28,
+        "ls": 0
+       }
       },
       {
        "id": "y103-t",
        "name": "103年特招",
        "group": "特招",
-       "count": 37
+       "count": 37,
+       "tc": {
+        "in": 9,
+        "rd": 28,
+        "ls": 0
+       }
       }
      ]
     }

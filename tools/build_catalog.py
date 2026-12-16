@@ -19,6 +19,14 @@ def data_root(dir_):
     pub = dir_.split('/')[0]
     return PUB_ROOT(pub) if pub in ('hanlin', 'kangxuan', 'nani') else ROOT
 
+import re
+def etype(q, uid):
+    """英文題型（與 app.js 的 eType 相同規則）：聽力 ls／閱讀測驗 rd／課內 in"""
+    if q.get('au') or re.search(r'-li$', uid): return 'ls'
+    p = q.get('p') or ''
+    if p and ('<img' in p or len(re.sub(r'\s', '', re.sub(r'<[^>]+>', '', p))) >= 60): return 'rd'
+    return 'in'
+
 def check(q, where):
     for k in ('id', 'a'):
         if k not in q: errors.append(f'{where}: 缺少欄位 {k}')
@@ -52,6 +60,10 @@ for s in cat['subjects']:
                 if q.get('img') and not os.path.exists(os.path.join(folder, q['img'])):
                     errors.append(f'{u["id"]} 題 {q["id"]}: 找不到圖片 {q["img"]}')
             u['count'] = len(qs); total += len(qs)
+            if s['id'] == 'english':
+                tc = {'in': 0, 'rd': 0, 'ls': 0}
+                for q in qs: tc[etype(q, u['id'])] += 1
+                u['tc'] = tc
 
 json.dump(cat, open(cat_path, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
 print(f'完成：共 {total} 題')

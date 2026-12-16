@@ -17,6 +17,10 @@ const subj = id => CAT.subjects.find(s => s.id === id);
 const vol = (s, id) => s.vols.find(v => v.id === id);
 const qKey = q => q._v + '/' + q._u + '#' + q.id;
 const uKey = (v, u) => v + '/' + u;
+/* 英文分題型練：課內／閱讀測驗／聽力，一次只練一種 */
+const ETYPES = [['in', '📘 課內', '單字・文法・對話'], ['rd', '📖 閱讀測驗', '文章・圖表題組'], ['ls', '🎧 聽力', '會考聽力（有音檔）']];
+const eType = q => (q.au || /-li$/.test(q._u || '')) ? 'ls' : (q.p && (/<img/.test(q.p) || q.p.replace(/<[^>]+>/g, '').replace(/\s/g, '').length >= 60)) ? 'rd' : 'in';
+const eName = t => (ETYPES.find(x => x[0] === t) || ['', ''])[1].replace(/^\S+ /, '');
 
 /* ---------- 遊戲設定 ---------- */
 const MAPS = {chinese: ['📜', '藏經閣'], english: ['🐫', '西域商道'], math: ['🧮', '機關迷陣'], nature: ['🌿', '百草谷'], social: ['🏯', '江湖九州'], health: ['🥋', '林濤武場']};
@@ -305,7 +309,10 @@ function subjectPage(sid) {
   crumb(`› ${m[0]} ${esc(s.name)}`);
   const sel = store.get(sid + ':sel', null) || {pubs: [], vols: [], units: [], n: 10};
   sel.pubs = sel.pubs || [];
-  const cnt = v => v.units.reduce((n, u) => n + (u.count || 0), 0);
+  const typed = sid === 'english';
+  if (typed && !ETYPES.some(x => x[0] === sel.t)) sel.t = 'in';
+  const uc = u => typed ? ((u.tc || {})[sel.t] || 0) : (u.count || 0);
+  const cnt = v => v.units.reduce((n, u) => n + uc(u), 0);
   if (!sel.pubs.length) sel.pubs = [s.defaultPub || 'hanlin'];
   if (!sel.vols.length) { const a = s.vols.find(v => sel.pubs.includes(v.pub) && cnt(v)); if (a) sel.vols = [a.v]; }
   const stat = store.get(sid + ':stat', {});
@@ -316,17 +323,22 @@ function subjectPage(sid) {
     const vols = s.vols.filter(v => sel.pubs.includes(v.pub) && sel.vols.includes(v.v));
     const vkeys = VORDER.filter(k => s.vols.some(v => v.v === k && sel.pubs.includes(v.pub)));
     const allOn = vkeys.length && vkeys.every(k => sel.vols.includes(k));
-    const picked = vols.flatMap(v => v.units.filter(u => u.count && sel.units.includes(uKey(v.id, u.id))));
-    const nq = picked.reduce((n, u) => n + u.count, 0);
+    const picked = vols.flatMap(v => v.units.filter(u => uc(u) && sel.units.includes(uKey(v.id, u.id))));
+    const nq = picked.reduce((n, u) => n + uc(u), 0);
+    const lockTxt = typed && sel.t === 'ls' ? '沒有聽力題' : '🔒 準備中';
     const pubN = p => s.vols.filter(v => v.pub === p).reduce((n, v) => n + cnt(v), 0);
     $('app').innerHTML = `
     <div class="panel">
       <div class="lbl" style="margin-top:0">🏷️ 版本 <span class="note">可複選；準備會考可以把不同版本一起選來練</span></div>
       <div class="chips pubs">${(s.pubs || []).map(p => { const n = pubN(p.id);
-        return `<button class="chip pub ${sel.pubs.includes(p.id) ? 'on' : ''} ${n ? '' : 'lock'}" data-p="${p.id}">${esc(p.name)}<small>${n ? n + ' 題' : '🔒 準備中'}</small></button>`; }).join('')}</div>
+        return `<button class="chip pub ${sel.pubs.includes(p.id) ? 'on' : ''} ${n ? '' : 'lock'}" data-p="${p.id}">${esc(p.name)}<small>${n ? n + ' 題' : lockTxt}</small></button>`; }).join('')}</div>
       <div class="lbl">📚 冊次 <label class="chk"><input type="checkbox" id="va" ${allOn ? 'checked' : ''}> 全選</label></div>
       <div class="chips">${vkeys.map(k => { const vs = s.vols.filter(v => v.v === k && sel.pubs.includes(v.pub)), n = vs.reduce((a, v) => a + cnt(v), 0), v0 = vs[0];
-        return `<button class="chip vchip ${sel.vols.includes(k) ? 'on' : ''} ${n ? '' : 'lock'}" data-v="${k}">${esc(v0.name)}<small>${[v0.grade, n ? n + ' 題' : '🔒 準備中'].filter(Boolean).join('・')}</small></button>`; }).join('') || '<span class="note">請先選擇版本</span>'}</div>
+        return `<button class="chip vchip ${sel.vols.includes(k) ? 'on' : ''} ${n ? '' : 'lock'}" data-v="${k}">${esc(v0.name)}<small>${[v0.grade, n ? n + ' 題' : lockTxt].filter(Boolean).join('・')}</small></button>`; }).join('') || '<span class="note">請先選擇版本</span>'}</div>
+      ${typed ? `<div class="lbl">🎯 題型 <span class="note">一次只練一種，答錯的地方就知道要加強哪一塊</span></div>
+      <div class="chips">${ETYPES.map(([t, nm, d]) => { const n = s.vols.filter(v => sel.pubs.includes(v.pub) && sel.vols.includes(v.v)).reduce((a, v) => a + v.units.reduce((b, u) => b + ((u.tc || {})[t] || 0), 0), 0);
+        return `<button class="chip tchip ${sel.t === t ? 'on' : ''}" data-t="${t}">${nm}<small>${d}・${n} 題</small></button>`; }).join('')}</div>
+      ${sel.t === 'ls' ? '<div class="note">🎧 目前只有「會考」考古題有聽力音檔：請在上面的版本勾選「會考・基測」。</div>' : ''}` : ''}
     </div>
     ${vols.length ? vols.map(v => volCard(v)).join('') : '<div class="panel empty">請先選擇版本和冊次</div>'}
     <div class="dock"><div class="in">
@@ -343,32 +355,33 @@ function subjectPage(sid) {
     $('va').onchange = e => { sel.vols = e.target.checked ? vkeys.slice() : []; save(); draw(); };
     document.querySelectorAll('.vchip').forEach(b => b.onclick = () => {
       const id = b.dataset.v; sel.vols = sel.vols.includes(id) ? sel.vols.filter(x => x !== id) : sel.vols.concat(id); save(); draw(); });
+    document.querySelectorAll('.tchip').forEach(b => b.onclick = () => { sel.t = b.dataset.t; save(); draw(); });
     document.querySelectorAll('[data-n]').forEach(b => b.onclick = () => { sel.n = +b.dataset.n; save(); draw(); });
     document.querySelectorAll('.unit input').forEach(c => c.onchange = () => {
       const k = c.dataset.u; sel.units = c.checked ? sel.units.concat(k) : sel.units.filter(x => x !== k); save(); draw(); });
     document.querySelectorAll('.gall').forEach(c => c.onchange = () => {
       const ks = c.dataset.k.split(','); sel.units = sel.units.filter(x => !ks.includes(x)); if (c.checked) sel.units.push(...ks); save(); draw(); });
     document.querySelectorAll('.vall').forEach(c => c.onchange = () => {
-      const v = vol(s, c.dataset.v), ks = v.units.filter(u => u.count).map(u => uKey(v.id, u.id));
+      const v = vol(s, c.dataset.v), ks = v.units.filter(u => uc(u)).map(u => uKey(v.id, u.id));
       sel.units = sel.units.filter(x => !ks.includes(x)); if (c.checked) sel.units.push(...ks); save(); draw(); });
-    $('go').onclick = () => startRound(s, vols.flatMap(v => v.units.filter(u => u.count && sel.units.includes(uKey(v.id, u.id))).map(u => [v, u])), sel.n);
-    $('wb').onclick = () => startWrong(s, sel.n);
+    $('go').onclick = () => startRound(s, vols.flatMap(v => v.units.filter(u => uc(u) && sel.units.includes(uKey(v.id, u.id))).map(u => [v, u])), sel.n, typed ? sel.t : null);
+    $('wb').onclick = () => startWrong(s, sel.n, typed ? sel.t : null);
   }
 
   function volCard(v) {
-    const us = v.units.filter(u => u.count);
+    const us = v.units.filter(u => uc(u));
     const meta = esc(v.grade || '');
     if (!us.length) return `<div class="panel vol"><h3>${esc(vLabel(s, v))} <span class="note">${meta}</span></h3><div class="empty">🔒 這一冊的關卡還在準備中</div></div>`;
     const all = us.every(u => sel.units.includes(uKey(v.id, u.id)));
     let lastG = null;
     const rows = '<div class="ulist">' + v.units.map(u => {
-      const k = uKey(v.id, u.id), st = stat[k], g = u.group && u.group !== lastG ? (() => { const ks = v.units.filter(x => x.group === u.group && x.count).map(x => uKey(v.id, x.id)); return `<label class="grp chk"><input type="checkbox" class="gall" data-k="${ks.join(',')}" ${ks.length && ks.every(x => sel.units.includes(x)) ? 'checked' : ''}> ${esc(u.group)}</label>`; })() : '';
+      const k = uKey(v.id, u.id), st = stat[k], g = u.group && u.group !== lastG ? (() => { const ks = v.units.filter(x => x.group === u.group && uc(x)).map(x => uKey(v.id, x.id)); return `<label class="grp chk"><input type="checkbox" class="gall" data-k="${ks.join(',')}" ${ks.length && ks.every(x => sel.units.includes(x)) ? 'checked' : ''}> ${esc(u.group)}</label>`; })() : '';
       lastG = u.group || lastG;
-      if (!u.count) return g + `<div class="unit off"><input type="checkbox" disabled><span class="nm">${esc(u.name)}</span><span class="meta">🔒 準備中</span></div>`;
+      if (!uc(u)) return g + `<div class="unit off"><input type="checkbox" disabled><span class="nm">${esc(u.name)}</span><span class="meta">${u.count ? '這個題型沒有題目' : '🔒 準備中'}</span></div>`;
       const done = st ? Math.min(st.seen || 0, u.count) : 0;
       return g + `<label class="unit"><input type="checkbox" data-u="${k}" ${sel.units.includes(k) ? 'checked' : ''}>
         <span class="nm">${esc(u.name)}</span>
-        <span class="meta">${stars(st, u.count)}<br>${u.count} 題${st && st.n ? `・答對 ${Math.round(st.c / st.n * 100)}%` : ''}<div class="mbar"><i style="width:${done / u.count * 100}%"></i></div></span></label>`;
+        <span class="meta">${stars(st, u.count)}<br>${uc(u)} 題${st && st.n ? `・答對 ${Math.round(st.c / st.n * 100)}%` : ''}<div class="mbar"><i style="width:${done / u.count * 100}%"></i></div></span></label>`;
     }).join('') + '</div>';
     return `<div class="panel vol"><h3>${esc(vLabel(s, v))} <span class="note">${meta}</span>
       <label class="chk" style="margin-left:auto"><input type="checkbox" class="vall" data-v="${v.id}" ${all ? 'checked' : ''}> 全選關卡</label></h3>${rows}</div>`;
@@ -377,10 +390,10 @@ function subjectPage(sid) {
 }
 
 /* ---------- 出題 ---------- */
-async function startRound(s, pairs, n) {
+async function startRound(s, pairs, n, t) {
   $('app').innerHTML = '<div class="panel">準備題目中…</div>';
   const seen = new Set(store.get(s.id + ':seen', []));
-  const banks = await Promise.all(pairs.map(([v, u]) => loadUnit(s.id, v.id, u.id)));
+  const banks = (await Promise.all(pairs.map(([v, u]) => loadUnit(s.id, v.id, u.id)))).map(b => t ? b.filter(q => eType(q) === t) : b);
   const pools = banks.filter(b => b.length).map(b => shuf(b.filter(q => !seen.has(qKey(q)))).concat(shuf(b.filter(q => seen.has(qKey(q))))));
   if (!pools.length) { $('app').innerHTML = '<div class="panel">題庫載入失敗，請重新整理。</div>'; return; }
   const list = [], used = new Set(); let order = [];
@@ -389,21 +402,21 @@ async function startRound(s, pairs, n) {
     const q = pools[order.pop()].shift();
     if (q && !used.has(qKey(q))) { used.add(qKey(q)); list.push(q); }
   }
-  begin(s, shuf(list), pairs, '修練');
+  begin(s, shuf(list), pairs, t ? '修練・' + eName(t) : '修練', t);
 }
-async function startWrong(s, n) {
+async function startWrong(s, n, t) {
   $('app').innerHTML = '<div class="panel">準備錯題中…</div>';
   const keys = Object.keys(store.get(s.id + ':wrong', {}));
   const units = [...new Set(keys.map(k => k.split('#')[0]))];
   const banks = await Promise.all(units.map(k => { const [v, u] = k.split('/'); return loadUnit(s.id, v, u); }));
   const ks = new Set(keys);
-  const list = shuf(banks.flat().filter(q => ks.has(qKey(q)))).slice(0, n);
-  if (!list.length) { subjectPage(s.id); return; }
+  const list = shuf(banks.flat().filter(q => ks.has(qKey(q)) && (!t || eType(q) === t))).slice(0, n);
+  if (!list.length) { if (t) alert('「' + eName(t) + '」目前沒有錯題，換個題型看看！'); subjectPage(s.id); return; }
   const pairs = units.map(k => { const [v, u] = k.split('/'); const V = vol(s, v); return [V, V && V.units.find(x => x.id === u)]; }).filter(p => p[0] && p[1]);
-  begin(s, list, pairs, '錯題特訓');
+  begin(s, list, pairs, t ? '錯題特訓・' + eName(t) : '錯題特訓', t);
 }
-function begin(s, list, pairs, label) {
-  S = {s, list, pairs, label, i: 0, score: 0, used: new Set(list.map(qKey)), seen: new Set(store.get(s.id + ':seen', [])),
+function begin(s, list, pairs, label, t) {
+  S = {s, list, pairs, label, t, i: 0, score: 0, used: new Set(list.map(qKey)), seen: new Set(store.get(s.id + ':seen', [])),
        weak: {}, log: [], cur: null, ans: false, phase: 'round', active: true, hash: '#/s/' + s.id + '/play',
        combo: 0, best: 0, xp: 0, grow: 0};
   if (location.hash === S.hash) history.replaceState(null, '', S.hash); else history.pushState(null, '', S.hash);
@@ -414,7 +427,7 @@ const uName = q => { const v = vol(S.s, q._v), u = v && v.units.find(x => x.id =
 const tag = q => (q.k && q.k[0]) || '本單元觀念';
 async function similar(c) {
   const bank = await loadUnit(S.s.id, c.v, c.u);
-  const cand = bank.filter(q => (q.k ? q.k.includes(c.tag) : c.tag === '本單元觀念') && !S.used.has(qKey(q)));
+  const cand = bank.filter(q => (q.k ? q.k.includes(c.tag) : c.tag === '本單元觀念') && !S.used.has(qKey(q)) && (!S.t || eType(q) === S.t));
   if (!cand.length) return null;
   const un = cand.filter(q => !S.seen.has(qKey(q)));
   return shuf(un.length ? un : cand)[0];
@@ -592,8 +605,8 @@ ${wrongs.map((x, n) => `${n + 1}. ${txt(x.q.s)}${x.q.img || /<img/.test(x.q.s + 
 }
 function again() {
   const s = S.s, sel = store.get(s.id + ':sel', {n: 10});
-  if (S.label === '錯題特訓') return startWrong(s, sel.n || 10);
-  startRound(s, S.pairs, sel.n || 10);
+  if (S.label.startsWith('錯題特訓')) return startWrong(s, sel.n || 10, S.t);
+  startRound(s, S.pairs, sel.n || 10, S.t);
 }
 function cp() {
   const t = $('tx'); t.select();
