@@ -1,16 +1,17 @@
 /* 寵物系統：用零用錢買寵物、餵食養大；太久沒餵會離家出走（可花錢找回）
    圖片：img/pets/<種類>_<階段 1~3>.png。還沒有圖的種類先用表情符號代替。 */
-const PET = {   // img = 有幾個階段的圖；ext = 圖檔格式（png 是去背的進化圖，jpg 是卡片圖）
-  zichen:   {name: '紫宸', kind: '靈貓',   e: '🐈‍⬛', price: 30,  img: 1, ext: 'jpg', xp: 1.1},
-  zhumo:    {name: '竹墨', kind: '食鐵獸', e: '🐼', price: 40,  img: 3, ext: 'png', xp: 1.15},
-  yuehe:    {name: '月鶴', kind: '仙鶴',   e: '🦢', price: 50,  img: 3, ext: 'png', xp: 1.2},
-  shuangli: {name: '霜璃', kind: '九尾狐', e: '🦊', price: 60,  img: 3, ext: 'png', xp: 1.25},
-  xuanyuan: {name: '玄淵', kind: '玄武',   e: '🐢', price: 80,  img: 3, ext: 'png', xp: 1.3},
-  xueling:  {name: '雪翎', kind: '麒麟',   e: '🦌', price: 100, img: 3, ext: 'png', xp: 1.4},
-  baixiao:  {name: '白嘯', kind: '白虎',   e: '🐯', price: 120, img: 3, ext: 'png', xp: 1.45},
-  yanhuang: {name: '焰凰', kind: '朱雀',   e: '🦚', price: 150, img: 3, ext: 'png', xp: 1.55},
-  yejin:    {name: '夜燼', kind: '幽龍',   e: '🐉', price: 180, img: 1, ext: 'jpg', xp: 1.65},
-  cangming: {name: '滄溟', kind: '青龍',   e: '🐲', price: 200, img: 3, ext: 'png', xp: 1.75}
+const PET = {   // gold = 答對零用錢加倍機率%、guard = 答錯不扣錢機率%（進化每階 +3%，肚子餓時不會發動）
+  // img = 有幾個階段的圖；ext = 圖檔格式（png 是去背的進化圖，jpg 是卡片圖）
+  zichen:   {name: '紫宸', kind: '靈貓',   e: '🐈‍⬛', price: 30,  img: 1, ext: 'jpg', xp: 1.1, gold: 8, guard: 8},
+  zhumo:    {name: '竹墨', kind: '食鐵獸', e: '🐼', price: 40,  img: 3, ext: 'png', xp: 1.15, gold: 6, guard: 12},
+  yuehe:    {name: '月鶴', kind: '仙鶴',   e: '🦢', price: 50,  img: 3, ext: 'png', xp: 1.2, gold: 12, guard: 6},
+  shuangli: {name: '霜璃', kind: '九尾狐', e: '🦊', price: 60,  img: 3, ext: 'png', xp: 1.25, gold: 15, guard: 8},
+  xuanyuan: {name: '玄淵', kind: '玄武',   e: '🐢', price: 80,  img: 3, ext: 'png', xp: 1.3, gold: 6, guard: 18},
+  xueling:  {name: '雪翎', kind: '麒麟',   e: '🦌', price: 100, img: 3, ext: 'png', xp: 1.4, gold: 14, guard: 14},
+  baixiao:  {name: '白嘯', kind: '白虎',   e: '🐯', price: 120, img: 3, ext: 'png', xp: 1.45, gold: 10, guard: 20},
+  yanhuang: {name: '焰凰', kind: '朱雀',   e: '🦚', price: 150, img: 3, ext: 'png', xp: 1.55, gold: 20, guard: 10},
+  yejin:    {name: '夜燼', kind: '幽龍',   e: '🐉', price: 180, img: 1, ext: 'jpg', xp: 1.65, gold: 18, guard: 18},
+  cangming: {name: '滄溟', kind: '青龍',   e: '🐲', price: 200, img: 3, ext: 'png', xp: 1.75, gold: 22, guard: 22}
 };
 const OLD_PET = {crane: 'yuehe', fox: 'shuangli', panda: 'zhumo', turtle: 'xuanyuan', tiger: 'baixiao', qilin: 'xueling', phoenix: 'yanhuang', dragon: 'cangming'};
 const PET_IDS = Object.keys(PET);
@@ -67,6 +68,10 @@ function checkPets() {
   if (gone.length) { if (gone.some(p => p.uid === d.active)) d.active = (d.list.find(p => !p.away) || {}).uid || ''; savePets(d); }
   return gone;
 }
+/* 寵物幸運技能：🍀 招財（答對零用錢加倍）、🛡️ 守護（答錯不扣錢） */
+const luckOf = p => { const sp = PET[p.sp], b = (stageOf(p) - 1) * 3; return {gold: (sp.gold || 0) + b, guard: (sp.guard || 0) + b}; };
+const luckOn = p => !p.away && fullNow(p) >= 25;
+const luckTxt = p => { const l = luckOf(p); return `<span class="luck" title="${luckOn(p) ? '答題時有機率發動' : '肚子餓了，技能沒力氣發動'}">🍀 招財 ${l.gold}%　🛡️ 守護 ${l.guard}%${p.fed && !luckOn(p) ? '（餓了，暫停）' : ''}</span>`; };
 const petXP = () => { const p = activePet(); return p ? PET[p.sp].xp : 1; };
 const activePet = () => { const d = pets(); return d.list.find(p => p.uid === d.active && !p.away) || null; };
 function petGrow(n) {  // 答對題目時，陪你修練的寵物也會成長
@@ -93,6 +98,7 @@ function petPage(msg) {
       <div class="pinfo">
         <div class="pname2"><b>${esc(p.name)}</b> <small>${PET[p.sp].kind}・${stageName(p)}</small> <span class="xpb">經驗值 ×${PET[p.sp].xp}</span></div>
         <div class="note">${me} ${mt}</div>
+        <div class="note">${luckTxt(p)}</div>
         <div class="bar2"><span>飽足</span><span class="meter"><i style="width:${f}%" class="${f < 25 ? 'low' : ''}"></i></span><em>${f}</em></div>
         <div class="bar2"><span>成長</span><span class="meter g"><i style="width:${nx ? Math.min(100, (p.grow || 0) / nx[0] * 100) : 100}%"></i></span><em>${nx ? `${p.grow || 0}/${nx[0]}` : '完全體'}</em></div>
         ${(p.gear || []).length ? `<div class="gears">${GEAR.filter(g => hasGear(p, g.id)).map(g => `<span title="${esc(g.desc)}">${g.e} ${g.name}</span>`).join('')}</div>` : ''}
@@ -115,7 +121,7 @@ function petPage(msg) {
       <button class="btn sm gold" onclick="findPet('${p.uid}')" ${bal < c ? 'disabled' : ''}>🔍 找回來 ${c}元</button></div>`; }).join('')}</div>` : ''}
   <div class="lbl">🏪 寵物商店</div>
   <div class="shop">${PET_IDS.map(id => { const sp = PET[id], own = d.list.filter(p => p.sp === id).length;
-    return `<div class="sitem">${petArt({sp: id, grow: 0, full: 100, fed: Date.now()})}${sp.img > 1 ? `<div class="evo">${[1, 2, 3].map(k => `<img src="img/pets/${id}_${k}.png" title="${STAGES[k - 1][1]}">`).join('<span>›</span>')}</div>` : '<div class="evo none">進化圖準備中</div>'}<b>${sp.name}</b><span class="xpb">經驗值 ×${sp.xp}</span><small>${sp.kind}・NT$ ${petPrice(id)}${own ? `・已有 ${own} 隻` : ''}</small>
+    return `<div class="sitem">${petArt({sp: id, grow: 0, full: 100, fed: Date.now()})}${sp.img > 1 ? `<div class="evo">${[1, 2, 3].map(k => `<img src="img/pets/${id}_${k}.png" title="${STAGES[k - 1][1]}">`).join('<span>›</span>')}</div>` : '<div class="evo none">進化圖準備中</div>'}<b>${sp.name}</b><span class="xpb">經驗值 ×${sp.xp}</span><span class="xpb">🍀 ${sp.gold}%・🛡️ ${sp.guard}%</span><small>${sp.kind}・NT$ ${petPrice(id)}${own ? `・已有 ${own} 隻` : ''}</small>
       <button class="btn sm gold" onclick="buyPet('${id}')" ${bal < petPrice(id) ? 'disabled' : ''}>購買</button></div>`; }).join('')}</div>
   <div class="acts"><a class="btn ghost" href="#/">⬅ 回首頁</a></div>`;
   scrollTo(0, 0);

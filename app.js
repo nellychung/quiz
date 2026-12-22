@@ -100,10 +100,16 @@ function moneyAnswer(ok) {
   const t = today(), d = Object.assign({r: 0, w: 0, nt: 0}, m.days[t]);
   ok ? d.r++ : d.w++;
   const before = d.nt;
-  d.nt += ok ? m.plus : -m.minus; if (m.cap > 0) d.nt = Math.min(d.nt, m.cap);
+  let delta = ok ? m.plus : -m.minus, luck = '';
+  const pt = m.petluck !== false && typeof activePet === 'function' ? activePet() : null;
+  if (pt && luckOn(pt)) { const l = luckOf(pt);
+    if (ok && m.plus > 0 && Math.random() * 100 < l.gold) { delta = m.plus * 2; luck = `🍀 ${pt.name} 招財！這題零用錢加倍`; }
+    if (!ok && m.minus > 0 && Math.random() * 100 < l.guard) { delta = 0; luck = `🛡️ ${pt.name} 護住零用錢，這題不扣錢！`; } }
+  d.nt += delta; if (m.cap > 0) d.nt = Math.min(d.nt, m.cap);
   m.days[t] = d; saveMoney(m);
-  const got = d.nt - before; if (S) S.nt = (S.nt || 0) + got;
+  const got = d.nt - before; if (S) { S.nt = (S.nt || 0) + got; S.lastLuck = luck; if (luck) S.luck = (S.luck || 0) + 1; }
   hud();
+  if (luck) { setTimeout(() => { floatText(ok ? '🍀 招財！' : '🛡️ 守護！', 'xp coin', $('mon')); shake('mon', 'hop'); }, 650); if (ok) setTimeout(() => SFX.lvup && SFX.lvup(), 650); }
   if (got) setTimeout(() => floatText(`💰 ${got > 0 ? '+' : ''}${got} 元`, got > 0 ? 'xp coin' : 'coin neg', $('hud')), 300);
   else if (ok && m.cap > 0 && d.nt >= m.cap) setTimeout(() => floatText('💰 今天已達上限', 'coin', $('hud')), 300);
 }
@@ -125,7 +131,7 @@ function moneyPage() {
       <div><span>今天賺到</span><b class="${t.nt < 0 ? 'neg' : ''}">NT$ ${t.nt}${lim ? ' / ' + m.cap : ''}</b></div>
     </div>
     ${lim ? `<div class="xpbar big"><i style="width:${Math.max(0, Math.min(100, t.nt / m.cap * 100))}%"></i><em>${full ? '今天已經賺到上限，明天再來！' : `今天答對 ${t.r} 題、答錯 ${t.w} 題，離上限還差 ${m.cap - t.nt} 元`}</em></div>` : `<p class="note">今天答對 ${t.r} 題、答錯 ${t.w} 題。</p>`}
-    <p class="note">規則：答對 1 題 +${m.plus} 元，答錯 1 題 −${m.minus} 元，${lim ? '每天最多賺 ' + m.cap + ' 元。' : '沒有每日上限，答越多賺越多！'}</p>
+    <p class="note">規則：答對 1 題 +${m.plus} 元，答錯 1 題 −${m.minus} 元，${lim ? '每天最多賺 ' + m.cap + ' 元。' : '沒有每日上限，答越多賺越多！'}${m.petluck !== false ? '<br>🐾 帶寵物修練：🍀 招財＝答對有機率零用錢加倍；🛡️ 守護＝答錯有機率不扣錢。寵物越大機率越高，肚子餓就不會發動。' : ''}</p>
   </div>
   <div class="panel"><div class="lbl" style="margin-top:0">📅 最近的紀錄</div>
     ${days.length ? `<table class="ledger"><tr><th>日期</th><th>答對</th><th>答錯</th><th>零用錢</th></tr>${days.map(k => `<tr><td>${k.slice(5).replace('-', '/')}</td><td>${m.days[k].r || 0}</td><td>${m.days[k].w || 0}</td><td>NT$ ${m.days[k].nt}</td></tr>`).join('')}</table>` : '<div class="empty">還沒有紀錄，去修練賺零用錢吧！</div>'}
@@ -169,6 +175,7 @@ function moneyAdmin() {
     <label class="arow"><span>答對 1 題賺幾元</span><input type="number" id="mon_plus" min="0" value="${m.plus}"></label>
     <label class="arow"><span>答錯 1 題扣幾元</span><input type="number" id="mon_minus" min="0" value="${m.minus}"></label>
     <label class="arow"><span>每天上限（0 = 不設上限）</span><input type="number" id="mon_cap" min="0" value="${m.cap}"></label>
+    <label class="arow"><span>寵物幸運技能（招財加倍／守護不扣錢）</span><input type="checkbox" id="mon_luck" ${m.petluck !== false ? 'checked' : ''}></label>
     <button class="btn gold" id="msave">儲存設定</button>
     <hr>${(m.req || []).length ? `<div class="lbl" style="margin-top:0">⏳ 孩子的提現申請</div>${m.req.map(r => `<div class="arow"><span>${r.d.slice(5).replace('-', '/')}　NT$ <b class="gold">${r.amt}</b></span><span><button class="btn sm gold" data-ok="${r.id}">核准發放</button> <button class="btn sm ghost" data-no="${r.id}">退回</button></span></div>`).join('')}<hr>` : ''}
     <div class="arow"><span>目前可以提現 <b class="gold">NT$ ${sm.bal}</b></span></div>
@@ -185,7 +192,7 @@ function moneyAdmin() {
     const q = money(), pl = parseInt(val('mon_plus').value), mi = parseInt(val('mon_minus').value), c = parseInt(val('mon_cap').value), np = val('mon_pin').value.trim();
     if (!(pl >= 0) || !(mi >= 0) || !(c >= 0)) return msg('請輸入正確的數字');
     if (np && !/^\d{4,8}$/.test(np)) return msg('新密碼請用 4～8 位數字');
-    q.on = val('mon_on').checked; q.plus = pl; q.minus = mi; q.cap = c; if (np) q.pin = np; saveMoney(q); hud(); msg('✅ 已儲存');
+    q.on = val('mon_on').checked; q.petluck = val('mon_luck').checked; q.plus = pl; q.minus = mi; q.cap = c; if (np) q.pin = np; saveMoney(q); hud(); msg('✅ 已儲存');
   };
   box.querySelectorAll('[data-ok],[data-no]').forEach(b => b.onclick = () => {
     const q = money(), id = b.dataset.ok || b.dataset.no, r = (q.req || []).find(x => x.id === id); if (!r) return;
@@ -475,7 +482,7 @@ function stopAu() { const a = $('au'); if (a) a.pause(); }
 function playAu() { const a = $('au'); if (!a) return; a.currentTime = 0; a.play().catch(() => {}); }
 function arena() {
   const p = player(), pt = activePet();
-  const right = pt ? `<div class="buddy"><div class="finfo"><b>${esc(pt.name)}</b><div class="note">${mood(pt)[0]} 陪你修練・經驗值 ×${PET[pt.sp].xp}</div></div><span id="mon">${petArt(pt, 'mini2')}</span></div>`
+  const right = pt ? `<div class="buddy"><div class="finfo"><b>${esc(pt.name)}</b><div class="note">${mood(pt)[0]} 陪你修練・經驗值 ×${PET[pt.sp].xp}${money().on && money().petluck !== false ? (luckOn(pt) ? `・🍀${luckOf(pt).gold}% 🛡️${luckOf(pt).guard}%` : '・😟 餓了，技能暫停') : ''}</div></div><span id="mon">${petArt(pt, 'mini2')}</span></div>`
     : `<a class="buddy none" href="#/pets"><div class="finfo"><b>還沒有寵物</b><div class="note">去寵物園買一隻陪你 →</div></div><span id="mon" class="pet emo">🥚</span></a>`;
   if (S.phase === 'round') return `<div class="arena">
       <div class="me"><span class="meav" id="meav">${avatar(p)}</span><div><b>${esc(p.name || CHARS[p.avatar].name)}</b><div class="note">${S.label} ${Math.min(S.i + 1, S.list.length)} / ${S.list.length}</div></div></div>
@@ -512,7 +519,7 @@ function record(q, ok) {
   const w = store.get(sid + ':wrong', {});
   if (ok) delete w[k]; else w[k] = 1;
   store.set(sid + ':wrong', w);
-  moneyAnswer(ok);
+  S.lastLuck = ''; moneyAnswer(ok);
   const p = player(); if (ok) p.right++; p.best = Math.max(p.best, S.combo); savePlayer(p);
 }
 function choose(i) {
@@ -557,7 +564,7 @@ function answer(i) {
   // 更新戰鬥區（血條、連擊）
   const ar = document.querySelector('.arena'); if (ar) { const t = document.createElement('div'); t.innerHTML = arena(); ar.replaceWith(t.firstElementChild); }
   const last = S.phase === 'round' && S.i >= S.list.length;
-  $('fb').innerHTML = `<div class="fb ${ok ? 'ok' : 'no'}"><strong>${ok ? (crit ? '⚡ 連對好厲害！答對了' : '✅ 答對了！') : '❌ 答錯了，正確答案是 ' + L[q.a]}</strong>${q.e ? '詳解：' + R(q, q.e) : ''}${q.e ? msg : msg.replace(/^<br>/, '')}</div>
+  $('fb').innerHTML = `<div class="fb ${ok ? 'ok' : 'no'}"><strong>${ok ? (crit ? '⚡ 連對好厲害！答對了' : '✅ 答對了！') : '❌ 答錯了，正確答案是 ' + L[q.a]}</strong>${q.e ? '詳解：' + R(q, q.e) : ''}${q.e ? msg : msg.replace(/^<br>/, '')}${S.lastLuck ? `<div class="lucky">${esc(S.lastLuck)}</div>` : ''}</div>
     <div class="acts"><button class="btn gold" onclick="next()">${last ? (Object.keys(S.weak).length ? '🧠 進入弱點特訓 →' : '🏆 看成果 →') : '下一題 ▶'}</button></div>`;
   $('fb').scrollIntoView({behavior: 'smooth', block: 'nearest'});
 }
@@ -589,6 +596,7 @@ ${wrongs.map((x, n) => `${n + 1}. ${txt(x.q.s)}${x.q.img || /<img/.test(x.q.s + 
       <div><span>最高連擊</span><b>🔥 ${S.best}</b></div>
       <div><span>精熟觀念</span><b>${okC.length} / ${W.length}</b></div>
       ${activePet() ? `<div><span>${esc(activePet().name)} 成長</span><b>🐾 +${S.grow}</b></div>` : ''}
+      ${S.luck ? `<div><span>寵物技能發動</span><b class="gold">🍀 ${S.luck} 次</b></div>` : ''}
       ${money().on ? `<div><span>零用錢</span><b class="${(S.nt || 0) < 0 ? 'neg' : 'gold'}">💰 ${(S.nt || 0) >= 0 ? '+' : ''}${S.nt || 0} 元</b></div>` : ''}
     </div>
     <div class="ptitle">Lv ${i.lv}・${title(i.lv)}</div>

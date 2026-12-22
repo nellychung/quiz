@@ -477,3 +477,6 @@ html{background:#120a26}.sitem:not(.away) .pet i{display:none}
 #inkbar .ink-b{font:inherit;font-size:1rem;font-weight:700;padding:.45rem .7rem;border-radius:.7rem;border:1.5px solid #a07d3e;background:#3b1f6e;color:#fde68a;cursor:pointer}
 #inkbar .ink-b.act{background:#f59e0b;color:#fff}
 #inkbar .ink-b.done{background:#16a34a;color:#fff;border-color:#15803d}
+/* 寵物幸運技能 */
+.lucky{margin-top:8px;padding:6px 10px;border-radius:10px;background:linear-gradient(90deg,#fff3c4,#ffe08a);color:#7a4a00;font-weight:700;animation:luckpop .5s ease}
+@keyframes luckpop{0%{transform:scale(.8);opacity:0}70%{transform:scale(1.05)}100%{transform:scale(1);opacity:1}}
