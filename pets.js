@@ -119,6 +119,7 @@ function petPage(msg) {
   ${home.length ? `<div class="lbl">🏡 我的寵物</div>${home.map(card).join('')}` : ''}
   ${away.length ? `<div class="lbl">💨 離家出走的寵物</div><div class="shop">${away.map(p => { const c = Math.ceil(petPrice(p.sp) / 2); return `<div class="sitem away">${petArt(p)}<b>${esc(p.name)}</b><small>${PET[p.sp].kind}</small>
       <button class="btn sm gold" onclick="findPet('${p.uid}')" ${bal < c ? 'disabled' : ''}>🔍 找回來 ${c}元</button></div>`; }).join('')}</div>` : ''}
+  <p class="note">🍙 帶寵物去修練，連對 5 題寵物會撿到飯糰、連對 10 題撿到大餐、連對 15 題以上每 5 題撿到一顆靈果，自己吃掉、自己長大！</p>
   <div class="lbl">🏪 寵物商店</div>
   <div class="shop">${PET_IDS.map(id => { const sp = PET[id], own = d.list.filter(p => p.sp === id).length;
     return `<div class="sitem">${petArt({sp: id, grow: 0, full: 100, fed: Date.now()})}${sp.img > 1 ? `<div class="evo">${[1, 2, 3].map(k => `<img src="img/pets/${id}_${k}.png" title="${STAGES[k - 1][1]}">`).join('<span>›</span>')}</div>` : '<div class="evo none">進化圖準備中</div>'}<b>${sp.name}</b><span class="xpb">經驗值 ×${sp.xp}</span><span class="xpb">🍀 ${sp.gold}%・🛡️ ${sp.guard}%</span><small>${sp.kind}・NT$ ${petPrice(id)}${own ? `・已有 ${own} 隻` : ''}</small>
@@ -142,6 +143,15 @@ function feed(uid, fid) {
   p.full = Math.min(100, fullNow(p) + fd.full); p.fed = Date.now(); p.grow = (p.grow || 0) + fd.grow; savePets(d);
   SFX.hit();
   petPage(stageOf(p) > before ? `✨ ${esc(p.name)} 長大了，變成「${stageName(p)}」！` : `${fd.e} ${esc(p.name)} 吃得好開心！`);
+}
+/* 連對撿食物：連對 5 題撿到飯糰、10 題大餐、15 題以上每 5 題一顆靈果，直接餵給陪修練的寵物 */
+function comboFood(combo) {
+  if (!combo || combo % 5) return null;
+  const fd = FOOD[Math.min(combo / 5, FOOD.length) - 1];
+  const d = pets(), p = d.list.find(x => x.uid === d.active && !x.away); if (!p) return null;
+  const before = stageOf(p);
+  p.full = Math.min(100, fullNow(p) + fd.full); p.fed = Date.now(); p.grow = (p.grow || 0) + fd.grow; savePets(d);
+  return {fd, p, up: stageOf(p) > before};
 }
 function findPet(uid) {
   const d = pets(), p = d.list.find(x => x.uid === uid), c = Math.ceil(petPrice(p.sp) / 2);

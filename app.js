@@ -519,7 +519,7 @@ function record(q, ok) {
   const w = store.get(sid + ':wrong', {});
   if (ok) delete w[k]; else w[k] = 1;
   store.set(sid + ':wrong', w);
-  S.lastLuck = ''; moneyAnswer(ok);
+  S.lastLuck = ''; S.lastFood = ''; moneyAnswer(ok);
   const p = player(); if (ok) p.right++; p.best = Math.max(p.best, S.combo); savePlayer(p);
 }
 function choose(i) {
@@ -545,6 +545,10 @@ function answer(i) {
     floatText(`+${got} XP`, 'xp', $('meav'));
     const up = petGrow(1); S.grow++;
     if (up) setTimeout(() => { SFX.lvup(); confetti(); floatText(`✨ ${up.name} 長大了！`, 'xp big'); }, 400);
+    const cf = comboFood(S.combo);
+    if (cf) { S.food = S.food || {}; S.food[cf.fd.id] = (S.food[cf.fd.id] || 0) + 1;
+      S.lastFood = `${cf.fd.e} 連對 ${S.combo} 題！${esc(cf.p.name)} 撿到一個「${cf.fd.name}」，吃得好開心（成長 +${cf.fd.grow}）` + (cf.up ? `<br>✨ ${esc(cf.p.name)} 長大了，變成「${stageName(cf.p)}」！` : '');
+      setTimeout(() => { floatText(`${cf.fd.e} 撿到${cf.fd.name}！`, 'xp coin', $('mon')); shake('mon', 'hop'); if (cf.up) { SFX.lvup(); confetti(); } }, 900); }
   } else { SFX.miss(); shake('meav', 'hurt'); shake('mon', 'hurt'); }
 
   if (S.phase === 'round') {
@@ -564,7 +568,7 @@ function answer(i) {
   // 更新戰鬥區（血條、連擊）
   const ar = document.querySelector('.arena'); if (ar) { const t = document.createElement('div'); t.innerHTML = arena(); ar.replaceWith(t.firstElementChild); }
   const last = S.phase === 'round' && S.i >= S.list.length;
-  $('fb').innerHTML = `<div class="fb ${ok ? 'ok' : 'no'}"><strong>${ok ? (crit ? '⚡ 連對好厲害！答對了' : '✅ 答對了！') : '❌ 答錯了，正確答案是 ' + L[q.a]}</strong>${q.e ? '詳解：' + R(q, q.e) : ''}${q.e ? msg : msg.replace(/^<br>/, '')}${S.lastLuck ? `<div class="lucky">${esc(S.lastLuck)}</div>` : ''}</div>
+  $('fb').innerHTML = `<div class="fb ${ok ? 'ok' : 'no'}"><strong>${ok ? (crit ? '⚡ 連對好厲害！答對了' : '✅ 答對了！') : '❌ 答錯了，正確答案是 ' + L[q.a]}</strong>${q.e ? '詳解：' + R(q, q.e) : ''}${q.e ? msg : msg.replace(/^<br>/, '')}${S.lastLuck ? `<div class="lucky">${esc(S.lastLuck)}</div>` : ''}${S.lastFood ? `<div class="lucky food">${S.lastFood}</div>` : ''}</div>
     <div class="acts"><button class="btn gold" onclick="next()">${last ? (Object.keys(S.weak).length ? '🧠 進入弱點特訓 →' : '🏆 看成果 →') : '下一題 ▶'}</button></div>`;
   $('fb').scrollIntoView({behavior: 'smooth', block: 'nearest'});
 }
@@ -596,6 +600,7 @@ ${wrongs.map((x, n) => `${n + 1}. ${txt(x.q.s)}${x.q.img || /<img/.test(x.q.s + 
       <div><span>最高連擊</span><b>🔥 ${S.best}</b></div>
       <div><span>精熟觀念</span><b>${okC.length} / ${W.length}</b></div>
       ${activePet() ? `<div><span>${esc(activePet().name)} 成長</span><b>🐾 +${S.grow}</b></div>` : ''}
+      ${S.food ? `<div><span>連對撿到食物</span><b>${FOOD.filter(f => S.food[f.id]).map(f => f.e + '×' + S.food[f.id]).join(' ')}</b></div>` : ''}
       ${S.luck ? `<div><span>寵物技能發動</span><b class="gold">🍀 ${S.luck} 次</b></div>` : ''}
       ${money().on ? `<div><span>零用錢</span><b class="${(S.nt || 0) < 0 ? 'neg' : 'gold'}">💰 ${(S.nt || 0) >= 0 ? '+' : ''}${S.nt || 0} 元</b></div>` : ''}
     </div>
