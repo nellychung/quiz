@@ -547,8 +547,8 @@ function answer(i) {
     if (up) setTimeout(() => { SFX.lvup(); confetti(); floatText(`✨ ${up.name} 長大了！`, 'xp big'); }, 400);
     const cf = comboFood(S.combo);
     if (cf) { S.food = S.food || {}; S.food[cf.fd.id] = (S.food[cf.fd.id] || 0) + 1;
-      S.lastFood = `${cf.fd.e} 連對 ${S.combo} 題！${esc(cf.p.name)} 撿到一個「${cf.fd.name}」，吃得好開心（成長 +${cf.fd.grow}）` + (cf.up ? `<br>✨ ${esc(cf.p.name)} 長大了，變成「${stageName(cf.p)}」！` : '');
-      setTimeout(() => { floatText(`${cf.fd.e} 撿到${cf.fd.name}！`, 'xp coin', $('mon')); shake('mon', 'hop'); if (cf.up) { SFX.lvup(); confetti(); } }, 900); }
+      S.lastFood = `${cf.fd.e} 連對 ${S.combo} 題！${esc(cf.p.name)} 撿到一個「${cf.fd.name}」，已放進 🎒 背包（現在有 ${cf.n} 個）。寵物餓的時候到寵物園餵牠吧！`;
+      setTimeout(() => { floatText(`${cf.fd.e} 撿到${cf.fd.name}！`, 'xp coin', $('mon')); shake('mon', 'hop'); }, 900); }
   } else { SFX.miss(); shake('meav', 'hurt'); shake('mon', 'hurt'); }
 
   if (S.phase === 'round') {
@@ -600,7 +600,7 @@ ${wrongs.map((x, n) => `${n + 1}. ${txt(x.q.s)}${x.q.img || /<img/.test(x.q.s + 
       <div><span>最高連擊</span><b>🔥 ${S.best}</b></div>
       <div><span>精熟觀念</span><b>${okC.length} / ${W.length}</b></div>
       ${activePet() ? `<div><span>${esc(activePet().name)} 成長</span><b>🐾 +${S.grow}</b></div>` : ''}
-      ${S.food ? `<div><span>連對撿到食物</span><b>${FOOD.filter(f => S.food[f.id]).map(f => f.e + '×' + S.food[f.id]).join(' ')}</b></div>` : ''}
+      ${S.food ? `<div><span>撿到食物（已放背包）</span><b>${FOOD.filter(f => S.food[f.id]).map(f => f.e + '×' + S.food[f.id]).join(' ')}</b></div>` : ''}
       ${S.luck ? `<div><span>寵物技能發動</span><b class="gold">🍀 ${S.luck} 次</b></div>` : ''}
       ${money().on ? `<div><span>零用錢</span><b class="${(S.nt || 0) < 0 ? 'neg' : 'gold'}">💰 ${(S.nt || 0) >= 0 ? '+' : ''}${S.nt || 0} 元</b></div>` : ''}
     </div>

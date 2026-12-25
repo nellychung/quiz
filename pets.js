@@ -90,7 +90,7 @@ function spend(amt, what) {
 function petPage(msg) {
   crumb('› 🐾 寵物園'); checkPets();
   const d = pets(), bal = moneySum(money()).bal, act = activePet();
-  const home = d.list.filter(p => !p.away), away = d.list.filter(p => p.away);
+  const home = d.list.filter(p => !p.away), away = d.list.filter(p => p.away), bg = bag();
   const card = p => {
     const f = fullNow(p), [me, mt] = mood(p), nx = nextStage(p);
     return `<div class="pcard ${p.uid === d.active ? 'on' : ''}">
@@ -102,6 +102,7 @@ function petPage(msg) {
         <div class="bar2"><span>飽足</span><span class="meter"><i style="width:${f}%" class="${f < 25 ? 'low' : ''}"></i></span><em>${f}</em></div>
         <div class="bar2"><span>成長</span><span class="meter g"><i style="width:${nx ? Math.min(100, (p.grow || 0) / nx[0] * 100) : 100}%"></i></span><em>${nx ? `${p.grow || 0}/${nx[0]}` : '完全體'}</em></div>
         ${(p.gear || []).length ? `<div class="gears">${GEAR.filter(g => hasGear(p, g.id)).map(g => `<span title="${esc(g.desc)}">${g.e} ${g.name}</span>`).join('')}</div>` : ''}
+        ${FOOD.some(fd => bg[fd.id] > 0) ? `<div class="pacts bagacts"><span class="note">🎒 背包：</span>${FOOD.filter(fd => bg[fd.id] > 0).map(fd => `<button class="btn sm gold" onclick="feed('${p.uid}','${fd.id}',1)" title="${fd.desc}（不用花錢）">${fd.e} 餵${fd.name}（剩 ${bg[fd.id]}）</button>`).join('')}</div>` : ''}
         <div class="pacts">${FOOD.map(fd => `<button class="btn sm" onclick="feed('${p.uid}','${fd.id}')" ${bal < foodPrice(fd) ? 'disabled' : ''} title="${fd.desc}">${fd.e} ${fd.name} ${foodPrice(fd)}元</button>`).join('')}
           <button class="btn sm gold" onclick="gearShop('${p.uid}')">🛡️ 配備</button>
           ${p.uid === d.active ? '<span class="tagon">⭐ 陪你修練中</span>' : `<button class="btn sm ghost" onclick="setActive('${p.uid}')">⭐ 帶去修練</button>`}
@@ -119,7 +120,7 @@ function petPage(msg) {
   ${home.length ? `<div class="lbl">🏡 我的寵物</div>${home.map(card).join('')}` : ''}
   ${away.length ? `<div class="lbl">💨 離家出走的寵物</div><div class="shop">${away.map(p => { const c = Math.ceil(petPrice(p.sp) / 2); return `<div class="sitem away">${petArt(p)}<b>${esc(p.name)}</b><small>${PET[p.sp].kind}</small>
       <button class="btn sm gold" onclick="findPet('${p.uid}')" ${bal < c ? 'disabled' : ''}>🔍 找回來 ${c}元</button></div>`; }).join('')}</div>` : ''}
-  <p class="note">🍙 帶寵物去修練，連對 5 題寵物會撿到飯糰、連對 10 題撿到大餐、連對 15 題以上每 5 題撿到一顆靈果，自己吃掉、自己長大！</p>
+  <p class="note">🍙 帶寵物去修練，連對 5 題寵物會撿到飯糰、連對 10 題撿到大餐、連對 15 題以上每 5 題撿到一顆靈果，都會放進 🎒 背包。等寵物肚子餓的時候，再從背包拿出來餵，不用花零用錢！<br>🎒 目前背包：${FOOD.map(fd => `${fd.e} ${fd.name} ×${bg[fd.id]}`).join('　')}</p>
   <div class="lbl">🏪 寵物商店</div>
   <div class="shop">${PET_IDS.map(id => { const sp = PET[id], own = d.list.filter(p => p.sp === id).length;
     return `<div class="sitem">${petArt({sp: id, grow: 0, full: 100, fed: Date.now()})}${sp.img > 1 ? `<div class="evo">${[1, 2, 3].map(k => `<img src="img/pets/${id}_${k}.png" title="${STAGES[k - 1][1]}">`).join('<span>›</span>')}</div>` : '<div class="evo none">進化圖準備中</div>'}<b>${sp.name}</b><span class="xpb">經驗值 ×${sp.xp}</span><span class="xpb">🍀 ${sp.gold}%・🛡️ ${sp.guard}%</span><small>${sp.kind}・NT$ ${petPrice(id)}${own ? `・已有 ${own} 隻` : ''}</small>
@@ -136,22 +137,26 @@ function buyPet(id) {
   d.list.push(p); if (!activePet()) d.active = p.uid; savePets(d);
   SFX.lvup(); confetti(); petPage(`🎉 歡迎新夥伴「${esc(sp.name)}」！記得幫牠取名字、按時餵牠。`);
 }
-function feed(uid, fid) {
+/* 背包：連對撿到的食物先放這裡，主人再拿出來餵 */
+const bag = () => Object.assign({snack: 0, meal: 0, fruit: 0}, store.get('bag', {}));
+const saveBag = b => store.set('bag', b);
+function feed(uid, fid, fromBag) {
   const fd = FOOD.find(f => f.id === fid), d = pets(), p = d.list.find(x => x.uid === uid);
-  if (!p || !spend(foodPrice(fd), `餵${p.name}：${fd.name}`)) return petPage('💸 零用錢不夠喔！');
+  if (!p) return petPage();
+  if (fromBag) { const b = bag(); if (!(b[fid] > 0)) return petPage('🎒 背包裡沒有這個食物了'); b[fid]--; saveBag(b); }
+  else if (!spend(foodPrice(fd), `餵${p.name}：${fd.name}`)) return petPage('💸 零用錢不夠喔！');
   const before = stageOf(p);
   p.full = Math.min(100, fullNow(p) + fd.full); p.fed = Date.now(); p.grow = (p.grow || 0) + fd.grow; savePets(d);
   SFX.hit();
   petPage(stageOf(p) > before ? `✨ ${esc(p.name)} 長大了，變成「${stageName(p)}」！` : `${fd.e} ${esc(p.name)} 吃得好開心！`);
 }
-/* 連對撿食物：連對 5 題撿到飯糰、10 題大餐、15 題以上每 5 題一顆靈果，直接餵給陪修練的寵物 */
+/* 連對撿食物：連對 5 題撿到飯糰、10 題大餐、15 題以上每 5 題一顆靈果，放進背包 */
 function comboFood(combo) {
   if (!combo || combo % 5) return null;
   const fd = FOOD[Math.min(combo / 5, FOOD.length) - 1];
-  const d = pets(), p = d.list.find(x => x.uid === d.active && !x.away); if (!p) return null;
-  const before = stageOf(p);
-  p.full = Math.min(100, fullNow(p) + fd.full); p.fed = Date.now(); p.grow = (p.grow || 0) + fd.grow; savePets(d);
-  return {fd, p, up: stageOf(p) > before};
+  const p = activePet(); if (!p) return null;
+  const b = bag(); b[fd.id] = (b[fd.id] || 0) + 1; saveBag(b);
+  return {fd, p, n: b[fd.id]};
 }
 function findPet(uid) {
   const d = pets(), p = d.list.find(x => x.uid === uid), c = Math.ceil(petPrice(p.sp) / 2);
