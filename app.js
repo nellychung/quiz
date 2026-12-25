@@ -425,7 +425,7 @@ async function startWrong(s, n, t) {
 function begin(s, list, pairs, label, t) {
   S = {s, list, pairs, label, t, i: 0, score: 0, used: new Set(list.map(qKey)), seen: new Set(store.get(s.id + ':seen', [])),
        weak: {}, log: [], cur: null, ans: false, phase: 'round', active: true, hash: '#/s/' + s.id + '/play',
-       combo: 0, best: 0, xp: 0, grow: 0};
+       combo: store.get('combo', 0), best: 0, xp: 0, grow: 0};  // 連對次數跨回合累計，答錯才歸零
   if (location.hash === S.hash) history.replaceState(null, '', S.hash); else history.pushState(null, '', S.hash);
   next();
 }
@@ -535,6 +535,7 @@ function answer(i) {
   document.querySelectorAll('.opt').forEach(b => b.disabled = true);
   $('o' + q.a).classList.add('ok'); if (!ok) $('o' + i).classList.add('no');
   if (ok) { S.combo++; S.best = Math.max(S.best, S.combo); } else S.combo = 0;
+  store.set('combo', S.combo);
   record(q, ok);
   S.log.push({q, pick: i, ok, phase: S.phase});
   let msg = '', got = 0;
